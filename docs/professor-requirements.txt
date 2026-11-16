@@ -1,0 +1,615 @@
+Chronos Nexus: Autonomous Interstellar Civilization Optimization
+
+Problem Description:
+Design and implement an autonomous algorithmic system capable of managing and optimizing an interstellar civilization distributed across a large, dynamic galaxy. The galaxy contains planets, colonies, space stations, spacecraft, fleets, resources, trade routes, wormholes, missions, and dynamically changing hazards.
+
+Each planet has a population, resource production and consumption, storage capacity, technological level, defense capability, and strategic importance. Spacecraft have limited fuel, cargo capacity, speed, reliability, and availability. Routes have distance, travel time, fuel consumption, capacity, and risk.
+
+The galaxy changes continuously. Wormholes may collapse, routes may become blocked, spacecraft may be destroyed, resource production may decrease, new colonies may appear, populations may change, and emergency missions may be generated.
+
+The objective is to design a computational system that continuously makes high-quality decisions for the civilization while minimizing computational cost. The system must determine how resources should be distributed, which planets should receive supplies, how spacecraft should be routed, which missions should be executed, which infrastructure should be constructed, and how the system should react to unexpected events.
+
+This is a complex optimization problem containing several computationally difficult and potentially NP-hard subproblems. A single algorithm is not expected to solve the entire problem optimally. Students must decompose the problem into subproblems and design an integrated algorithmic solution using multiple algorithms and optimization techniques.
+
+Requirements:
+1. Represent the galaxy as a large weighted dynamic graph.
+2. Model planets, colonies, stations, spacecraft, resources, routes, missions, and events.
+3. Implement efficient route planning between locations.
+4. Support multiple simultaneous objectives such as distance, fuel, time, risk, and reliability.
+5. Allocate limited resources among competing planets and colonies.
+6. Schedule multiple spacecraft and missions subject to capacity, availability, priority, and deadlines.
+7. Determine which infrastructure should be constructed using a limited budget.
+8. Handle dynamically changing routes, resources, spacecraft, and missions.
+9. Detect when previously generated decisions become invalid after an event.
+10. Recalculate affected decisions without unnecessarily recomputing the complete solution.
+11. Support prediction of future resource shortages and proactively schedule actions to prevent them.
+12. Handle uncertainty such as route failure probability and variable travel times.
+13. Implement at least three fundamentally different algorithmic techniques.
+14. At least one algorithm must be designed or significantly modified by the students.
+15. Provide theoretical time and space complexity analysis.
+16. Provide experimental analysis using datasets of increasing size.
+17. Implement search-space reduction, pruning, approximation, or heuristic techniques.
+18. Produce a solution within a predefined computational time and memory budget.
+
+Galaxy Representation:
+Represent the galaxy as a directed or undirected weighted graph G=(V,E).
+Each vertex represents a planet, colony, space station, or other relevant location.
+Each edge represents a possible travel route.
+
+Each route should contain at least:
+- Distance
+- Travel time
+- Fuel consumption
+- Risk level
+- Maximum capacity
+- Reliability or probability of failure
+- Current availability
+
+Routes may change during the simulation.
+
+Example:
+Planet A -> Planet B
+Distance: 15
+Travel Time: 10
+Fuel Cost: 25
+Risk: 0.10
+Capacity: 500
+Reliability: 0.97
+
+Planet Model:
+Each planet must contain at least:
+- Population
+- Resource production
+- Resource consumption
+- Storage capacity
+- Technology level
+- Defense level
+- Strategic importance
+- Current location in the galaxy
+
+Resources:
+The civilization manages multiple resource types, for example:
+- Food
+- Water
+- Energy
+- Fuel
+- Medicine
+- Rare Minerals
+- Construction Materials
+
+Each planet can produce, consume, store, and receive resources.
+
+The system must prevent critical resource shortages whenever possible.
+
+Resource Allocation:
+Determine how resources should be transported between planets.
+
+The objective is to minimize:
+Transportation Cost + Resource Shortage Penalty + Risk + Waste
+
+while satisfying as many planetary requirements as possible.
+
+Students may investigate:
+- Maximum Flow
+- Minimum-Cost Flow
+- Transportation Algorithms
+- Dynamic Programming
+- Greedy Algorithms
+- Network Optimization
+- Heuristic Optimization
+
+Multi-Objective Route Planning:
+A simple shortest-path algorithm is not sufficient.
+
+A route may be evaluated using:
+
+Cost = w1*Distance + w2*Fuel + w3*Time + w4*Risk
+
+Different missions may use different weights.
+
+For example, an emergency medical mission may prioritize time and safety, while a cargo mission may prioritize fuel consumption and transportation cost.
+
+Students should investigate appropriate algorithms such as:
+- Dijkstra
+- A*
+- Bidirectional Search
+- Multi-Objective Shortest Path
+- Pareto Optimization
+- Dynamic Shortest Path
+- Heuristic Search
+
+Mission Scheduling:
+The civilization may have thousands of simultaneous missions.
+
+Each mission contains:
+- Origin
+- Destination
+- Cargo type
+- Cargo amount
+- Deadline
+- Priority
+- Importance
+- Required spacecraft capabilities
+
+The algorithm must determine:
+- Which spacecraft performs the mission
+- Departure time
+- Route
+- Cargo
+- Mission priority
+- Whether the mission should be delayed
+- Whether another mission should be given priority
+
+Students may investigate:
+- Priority Scheduling
+- Interval Scheduling
+- Job-Shop Scheduling
+- Greedy Algorithms
+- Branch and Bound
+- Local Search
+- Genetic Algorithms
+- Constraint Optimization
+
+Spacecraft:
+Each spacecraft contains:
+- Current location
+- Maximum cargo capacity
+- Maximum fuel capacity
+- Speed
+- Current fuel
+- Availability time
+- Reliability
+- Operating cost
+
+The algorithm must ensure that spacecraft do not exceed their physical or operational constraints.
+
+Colony Development:
+The civilization has a limited construction budget.
+
+Possible infrastructure includes:
+- Energy Plants
+- Farms
+- Hospitals
+- Factories
+- Defense Systems
+- Research Stations
+- Spaceports
+- Mining Facilities
+
+Each facility has:
+- Construction cost
+- Resource impact
+- Population impact
+- Energy impact
+- Strategic value
+- Construction time
+
+The algorithm must determine which facilities should be constructed to maximize civilization development under the available budget.
+
+This component may be modeled using:
+- Knapsack
+- Facility Location
+- Integer Optimization
+- Dynamic Programming
+- Greedy Optimization
+- Branch and Bound
+
+Civilization Objective:
+The complete system should attempt to maximize:
+
+CivilizationScore =
+Population Survival
++ Resource Security
++ Economic Growth
++ Scientific Progress
++ Territorial Expansion
++ Mission Success
+
+while minimizing:
+
+Transportation Cost
++ Resource Waste
++ Mission Failures
++ Risk
++ Energy Consumption
++ Computational Cost
+
+Students must define the exact scoring function and justify the selected weights.
+
+Dynamic Events:
+During the simulation, unexpected events will occur.
+
+Examples:
+1. A wormhole collapses.
+2. A major route becomes unavailable.
+3. A pirate fleet blocks a route.
+4. A spacecraft is destroyed.
+5. A planet requests emergency medical supplies.
+6. Resource production on a planet decreases by 60%.
+7. A new colony is discovered.
+8. A planet's population increases significantly.
+9. A resource becomes temporarily unavailable.
+10. A new high-priority mission is generated.
+11. A route becomes significantly more dangerous.
+12. A spacecraft experiences a mechanical failure.
+
+The algorithm must react to these events and update its decisions.
+
+Dynamic Re-Planning:
+The system should not simply restart the complete optimization process after every event.
+
+Students must identify which parts of the current solution have become invalid and update only the affected portions whenever possible.
+
+The report must explain:
+- Which data structures support efficient updates.
+- Which decisions need to be recomputed.
+- Which decisions can remain unchanged.
+- The complexity of the re-planning process.
+
+Prediction:
+The system should be able to identify predictable future problems.
+
+Example:
+
+Planet A:
+Current Food = 10,000
+Daily Consumption = 700
+Daily Production = 300
+
+Net Daily Change = -400
+
+The system should predict that a shortage will occur in approximately:
+
+10,000 / 400 = 25 days
+
+The algorithm should attempt to schedule a delivery before the shortage occurs.
+
+The objective is to move from reactive optimization to proactive optimization.
+
+Uncertainty:
+Some information may be probabilistic.
+
+Example:
+
+Route R17:
+Expected travel time = 10 hours
+Possible travel time = 8-15 hours
+Failure probability = 4%
+Risk = 0.12
+
+The algorithm must consider uncertainty when selecting routes and assigning missions.
+
+State-Space:
+A possible system state may contain:
+
+State = (
+Current Planet,
+Time,
+Fuel,
+Resources,
+Spacecraft,
+Active Missions,
+Population,
+Risk,
+Available Routes
+)
+
+The state space can become extremely large.
+
+Students must implement techniques to avoid unnecessary exploration, such as:
+- Pruning
+- Memoization
+- State compression
+- Heuristics
+- Upper and lower bounds
+- Dominance rules
+- Beam search
+- Approximation
+- Duplicate-state elimination
+
+Input:
+The system receives:
+
+1. Galaxy Data:
+- Number of planets
+- Number of routes
+- Planet coordinates
+- Route information
+- Wormholes
+
+2. Planet Data:
+- Population
+- Resource production
+- Resource consumption
+- Storage capacity
+- Technology
+- Defense
+- Strategic priority
+
+3. Resource Data:
+- Resource type
+- Production rate
+- Consumption rate
+- Storage limit
+- Importance
+
+4. Spacecraft Data:
+- Capacity
+- Fuel capacity
+- Speed
+- Current location
+- Reliability
+- Availability
+- Operating cost
+
+5. Mission Data:
+- Origin
+- Destination
+- Cargo
+- Deadline
+- Priority
+- Importance
+
+6. Infrastructure Data:
+- Construction cost
+- Construction time
+- Resource impact
+- Strategic value
+
+7. Dynamic Event Data:
+- Event time
+- Event type
+- Affected object
+- Event severity
+
+Output:
+The system must produce:
+
+1. Civilization Plan
+2. Spacecraft assignments
+3. Resource allocation plan
+4. Mission schedule
+5. Route selections
+6. Infrastructure construction decisions
+7. Predicted future shortages
+8. Dynamic re-planning decisions
+9. Overall civilization score
+10. Detailed performance statistics
+
+Performance Statistics:
+The program must report:
+- Total civilization score
+- Population survival rate
+- Resources successfully delivered
+- Resource shortages
+- Resource waste
+- Number of completed missions
+- Number of failed missions
+- Total distance traveled
+- Total fuel consumed
+- Total transportation cost
+- Total risk
+- Number of graph nodes explored
+- Number of candidate solutions evaluated
+- Number of states explored
+- Search-space reduction percentage
+- Number of dynamic events handled
+- Average re-planning time
+- Total execution time
+- Peak memory consumption
+
+Datasets:
+The system must be tested using datasets of increasing complexity.
+
+Small:
+100 planets
+500 routes
+50 missions
+
+Medium:
+1,000 planets
+10,000 routes
+500 missions
+
+Large:
+10,000 planets
+100,000 routes
+5,000 missions
+
+Extreme:
+100,000+ planets
+1,000,000+ routes
+50,000+ missions
+
+The exact datasets used for final evaluation may be hidden.
+
+Algorithm Requirements:
+Each team must implement at least three different algorithmic techniques from the following categories:
+
+1. Dijkstra / A*
+2. Minimum-Cost Flow
+3. Dynamic Programming
+4. Branch and Bound
+5. Greedy Optimization
+6. Genetic Algorithm
+7. Simulated Annealing
+8. Local Search
+9. Multi-Objective Optimization
+10. Constraint Satisfaction
+11. Dynamic Graph Algorithms
+12. Heuristic Search
+
+The selected algorithms must solve meaningful components of the problem.
+
+Students must not simply call external optimization libraries and consider the problem solved. The core algorithms must be implemented and analyzed by the students.
+
+At least one algorithm must be designed or significantly modified by the students.
+
+Complexity Analysis:
+For each major algorithm, students must provide:
+- Best-case complexity
+- Average-case complexity where meaningful
+- Worst-case complexity
+- Space complexity
+- Practical performance measurements
+
+Students must distinguish between theoretical complexity and observed performance.
+
+Correctness:
+Students must provide correctness arguments for algorithms where correctness can be formally established.
+
+For heuristic or approximation algorithms, students must clearly explain:
+- What guarantees exist
+- What assumptions are made
+- Why the heuristic is expected to work
+- Cases where it may fail
+
+NP-Hard Components:
+Students must identify the parts of the system that are computationally difficult or NP-hard.
+
+For these components, students must explain why an exact algorithm may become impractical and justify the use of:
+- Approximation
+- Heuristics
+- Metaheuristics
+- Branch and Bound
+- Local Search
+- Randomized Algorithms
+- Hybrid Algorithms
+
+Advanced Challenge:
+Implement a Meta-Optimization Layer.
+
+Instead of manually selecting one algorithm for every situation, the system should dynamically determine which algorithm or combination of algorithms should be used.
+
+Example:
+
+GALACTIC OPTIMIZER
+|
+|-- Route Planning -> A*
+|
+|-- Resource Allocation -> Minimum-Cost Flow
+|
+|-- Mission Scheduling -> Genetic Algorithm
+|
+|-- Infrastructure -> Dynamic Programming
+|
+|-- Dynamic Event -> Incremental Re-Planning
+|
+|-- Global Optimization -> Hybrid Metaheuristic
+
+The algorithm selection may depend on:
+- Problem size
+- Urgency
+- Computational budget
+- Uncertainty
+- Current system state
+- Required solution quality
+
+Advanced Challenge 2:
+Develop a hybrid optimization algorithm combining multiple techniques.
+
+For example:
+
+Initial Solution
+-> Greedy Construction
+-> Genetic Algorithm
+-> Local Search
+-> Constraint Repair
+-> Dynamic Re-Planning
+-> Final Solution
+
+Students must demonstrate experimentally whether the hybrid approach improves:
+- Solution quality
+- Runtime
+- Memory usage
+- Convergence
+- Number of states explored
+
+Final Competition:
+For the final evaluation, each team will receive a previously unseen galaxy.
+
+Students will not know:
+- The optimal solution
+- The exact structure of the galaxy
+- Future dynamic events
+- The best route strategy
+- The expected resource distribution
+
+All teams will receive the same computational budget.
+
+The system will be evaluated automatically.
+
+Final Score:
+The final score will combine solution quality and computational efficiency.
+
+A possible scoring model is:
+
+Score = αQ - βT - γM - δR
+
+where:
+Q = Solution Quality
+T = Execution Time
+M = Memory Consumption
+R = Risk and Operational Cost
+
+The exact coefficients and evaluation procedure may be provided before the final competition.
+
+Deliverables:
+
+1. Source Code
+- Complete implementation
+- Modular architecture
+- Documentation
+- Build instructions
+- Execution instructions
+- Test cases
+
+2. Technical Report written in GitHub README file
+The report must include:
+- Formal problem definition
+- Assumptions
+- Mathematical formulation
+- Data structures
+- Algorithm design
+- Pseudocode
+- Correctness analysis
+- Complexity analysis
+- Optimization techniques
+- Search-space reduction
+- Experimental methodology
+- Results
+- Graphs and tables
+- Algorithm comparison
+- Scalability analysis
+- Limitations
+- Conclusions
+
+3. Experimental Evaluation
+You must demonstrate:
+- Performance on different dataset sizes
+- Comparison between algorithms
+- Scalability
+- Dynamic event handling
+- Re-planning performance
+- Optimization quality
+- Worst-case behavior
+- Effectiveness of pruning and heuristics
+
+
+The primary objective is to demonstrate the ability to:
+- Decompose a complex computational problem
+- Identify computationally difficult subproblems
+- Select appropriate algorithms
+- Design new algorithms
+- Select appropriate data structures
+- Analyze time and space complexity
+- Reduce search spaces
+- Optimize computational performance
+- Handle dynamic environments
+- Deal with uncertainty
+- Compare exact and heuristic approaches
+- Experimentally validate algorithmic decisions
+
+A visually impressive simulation with weak algorithms will not receive a high evaluation.
+
+The strongest solutions will be those that produce high-quality civilization decisions while exploring significantly fewer states and using significantly less computational time and memory than naïve approaches.

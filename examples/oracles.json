@@ -1,0 +1,24 @@
+{
+  "routing": {
+    "nodes": ["a", "b", "c", "isolated"],
+    "edges": [["a", "b", 2], ["b", "c", 3], ["a", "c", 9]],
+    "origin": "a", "destination": "c", "minimum_cost": 5,
+    "path": ["a", "b", "c"], "unreachable": "isolated"
+  },
+  "flow": {
+    "supplies": {"a": 4, "b": 0, "c": -4},
+    "edges": [["a", "b", 3, 1], ["b", "c", 3, 2], ["a", "c", 4, 5]],
+    "minimum_cost": 14, "edge_flows": [3, 3, 1]
+  },
+  "infrastructure": {
+    "budget": 5,
+    "projects": [{"id": "a", "cost": 3, "value": 5}, {"id": "b", "cost": 2, "value": 4}, {"id": "c", "cost": 5, "value": 8}],
+    "maximum_value": 9, "selected": ["a", "b"]
+  },
+  "scheduling": {
+    "assumptions": "One ship at depot, zero repositioning, no refueling, all jobs released at zero. Each duration includes return to depot. Nonpreemptive jobs; maximize completed importance by inclusive deadlines.",
+    "jobs": [{"id": "a", "duration": 2, "deadline": 2, "importance": 3}, {"id": "b", "duration": 2, "deadline": 4, "importance": 4}, {"id": "c", "duration": 3, "deadline": 3, "importance": 6}],
+    "maximum_importance": 7, "order": ["a", "b"]
+  },
+  "shortage": {"stock": 10000, "daily_production": 300, "daily_consumption": 700, "days_until_exhaustion": 25}
+}

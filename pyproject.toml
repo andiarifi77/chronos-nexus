@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chronos-nexus"
+version = "0.2.0"
+description = "Interstellar civilization algorithm project"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+chronos-nexus = "chronos_nexus.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["chronos_nexus*"]
