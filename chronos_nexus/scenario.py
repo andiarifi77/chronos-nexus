@@ -1,6 +1,7 @@
 """Cross-record validation for initial state and private event definitions."""
 
 from dataclasses import dataclass
+from fractions import Fraction
 from typing import Literal
 
 from .models import (Configuration, Count, Event, Fleet, Infrastructure, Location,
@@ -103,9 +104,13 @@ class Scenario(Model):
                 check(not (mapping.keys() - locations[facility.location].resources.keys()),
                       "infrastructure effects require existing storage entries")
             for r in set(facility.production_delta) | set(facility.consumption_delta):
-                inv = locations[facility.location].resources[r]
+                site = locations[facility.location]
+                inv = site.resources[r]
+                demand = inv.consumption.fraction
+                if site.population:
+                    demand *= Fraction(site.population + facility.population_impact, site.population)
                 check(inv.production.fraction + facility.production_delta.get(r, ZERO).fraction >= 0
-                      and inv.consumption.fraction + facility.consumption_delta.get(r, ZERO).fraction >= 0,
+                      and demand + facility.consumption_delta.get(r, ZERO).fraction >= 0,
                       "individual infrastructure effect creates negative rate")
         scales = self.configuration.score_scales
         resource_map(scales.resource_units, "score scales")

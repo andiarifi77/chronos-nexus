@@ -245,3 +245,4 @@ class Configuration(Model):
     budget: Budget = field(default_factory=Budget)
     mortality_per_day: Probability = 0.01
     refueling_minutes: PositiveInt = 1
+    loading_minutes: PositiveInt = 1

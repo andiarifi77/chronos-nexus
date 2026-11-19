@@ -3,8 +3,44 @@
 from dataclasses import dataclass, field
 from typing import Literal
 
-from .models import Count, ID, Nonnegative
+from .models import Count, ID, Nonnegative, Mission
 from .validation import Model, check
+
+
+@dataclass(frozen=True, slots=True)
+class ScheduleStep(Model):
+    kind: Literal["travel", "load", "refuel"]
+    start: Count
+    end: Count
+    location: ID
+    route_id: ID | None = None
+    fuel: dict[ID, Count] = field(default_factory=dict)
+
+    def _validate(self):
+        check(self.end > self.start, "schedule steps must take positive time")
+        check((self.kind == "travel") == (self.route_id is not None), "travel requires a route")
+        check(not self.fuel or self.kind == "refuel", "fuel transfer requires refueling")
+
+
+@dataclass(frozen=True, slots=True)
+class ScheduledJob(Model):
+    id: ID
+    spacecraft_ids: tuple[ID, ...]
+    cargo_assignments: dict[ID, ID]  # whole mission ID -> member spacecraft ID
+    steps: tuple[ScheduleStep, ...]
+    predecessors: tuple[ID, ...] = ()
+    fleet_id: ID | None = None
+
+    @property
+    def start(self): return self.steps[0].start
+
+    @property
+    def end(self): return self.steps[-1].end
+
+    def _validate(self):
+        check(bool(self.spacecraft_ids) and len(set(self.spacecraft_ids)) == len(self.spacecraft_ids), "invalid job members")
+        check(bool(self.cargo_assignments) and bool(self.steps), "empty scheduled job")
+        check(len(set(self.predecessors)) == len(self.predecessors), "duplicate predecessor")
 
 
 @dataclass(frozen=True, slots=True)
@@ -54,11 +90,64 @@ class Construction(Model):
 
 
 @dataclass(frozen=True, slots=True)
+class InfrastructureDecision(Model):
+    generated_at: Count
+    horizon_end: Count
+    algorithm: Literal["dp", "greedy"]
+    exact: bool
+    selected: tuple[ID, ...]
+    cost: Count
+    value: float
+    reason: str
+    candidates: Count
+    omitted: Count = 0
+
+    def _validate(self):
+        check(self.exact == (self.algorithm == "dp"), "only independent DP decisions are exact")
+        check(not self.exact or self.omitted == 0, "exact selection cannot omit candidates")
+        check(self.omitted <= self.candidates and self.horizon_end >= self.generated_at, "invalid infrastructure report")
+
+
+@dataclass(frozen=True, slots=True)
+class RefuelingRecord(Model):
+    spacecraft_id: ID
+    location: ID
+    start: Count
+    completion: Count
+    amount: Count
+
+    def _validate(self):
+        check(self.completion > self.start and self.amount > 0, "invalid refueling record")
+
+
+@dataclass(frozen=True, slots=True)
 class Shortage(Model):
     location: ID
     resource: ID
     time: Count | None
     assumptions: str
+    generated_at: Count = 0
+
+
+@dataclass(frozen=True, slots=True)
+class AllocationDemand(Model):
+    generated_at: Count
+    horizon_end: Count
+    location: ID
+    resource: ID
+    demand: Count
+    relaxed: Count
+    requested: Count
+    scheduled: Count
+    unmet: Count
+    covered_by_promises: Count = 0
+
+    def _validate(self):
+        check(self.scheduled + self.unmet == self.demand, "unmet demand must include unscheduled quantities")
+        check(self.scheduled <= self.requested <= self.relaxed <= self.demand,
+              "allocation stages must be nonincreasing")
+        check(self.covered_by_promises + self.relaxed <= self.demand,
+              "new allocation duplicates existing promise coverage")
 
 
 @dataclass(frozen=True, slots=True)
@@ -100,6 +189,12 @@ class Plan(Model):
     construction: tuple[Construction, ...] = ()
     predicted_shortages: tuple[Shortage, ...] = ()
     replanning: tuple[Replanning, ...] = ()
+    refueling: tuple[RefuelingRecord, ...] = ()
+    transport_requests: tuple[Mission, ...] = ()
+    allocation_demands: tuple[AllocationDemand, ...] = ()
+    jobs: tuple[ScheduledJob, ...] = ()
+    cancel_jobs: tuple[ID, ...] = ()
+    infrastructure_decisions: tuple[InfrastructureDecision, ...] = ()
 
     def _validate(self):
         ids = [a.mission_id for a in self.assignments]
@@ -115,6 +210,13 @@ class Result(Model):
     plan: Plan
     civilization_score: float | None
     statistics: dict[ID, Metric]
+    score_components: dict[ID, float] = field(default_factory=dict)
+    accounting: dict[ID, dict[ID, Nonnegative]] = field(default_factory=dict)
+    diagnostics: tuple[str, ...] = ()
+    routing_statistics: dict[ID, Count] = field(default_factory=dict)
+    allocation_statistics: dict[ID, Count] = field(default_factory=dict)
+    scheduling_statistics: dict[ID, Count] = field(default_factory=dict)
+    infrastructure_statistics: dict[ID, Count] = field(default_factory=dict)
 
     def _validate(self):
         check(self.statistics.keys() == METRIC_NAMES, "statistics must contain exactly all 19 metrics")

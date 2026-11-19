@@ -46,6 +46,10 @@ class DynamicGraph:
     def edge_count(self):
         return len(self._ids)
 
+    def node_ids(self):
+        """Read-only iteration of stable node identifiers, including isolated nodes."""
+        return iter(self._node_ids)
+
     def add_node(self, node_id):
         check(type(node_id) is str and bool(node_id.strip()), "node ID must be nonblank string")
         check(node_id not in self._nodes, "duplicate node ID")
