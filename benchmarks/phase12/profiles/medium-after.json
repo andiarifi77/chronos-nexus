@@ -1,0 +1,732 @@
+{
+  "kind": "load",
+  "revision": "optimized",
+  "input": "datasets\\phase12\\medium\\initial.json",
+  "seconds": 5.856666900101118,
+  "peak_bytes": 46473216,
+  "total_calls": 8332516,
+  "cumulative": [
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\io.py",
+      "line": 47,
+      "function": "load",
+      "primitive_calls": 1,
+      "calls": 1,
+      "own_seconds": 0.0095858,
+      "cumulative_seconds": 5.855231600000001
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\io.py",
+      "line": 24,
+      "function": "loads",
+      "primitive_calls": 1,
+      "calls": 1,
+      "own_seconds": 4.0300000000000004e-05,
+      "cumulative_seconds": 5.8337485000000004
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\validation.py",
+      "line": 36,
+      "function": "convert",
+      "primitive_calls": 1,
+      "calls": 1344556,
+      "own_seconds": 3.0890867,
+      "cumulative_seconds": 5.7310219
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\validation.py",
+      "line": 83,
+      "function": "<genexpr>",
+      "primitive_calls": 11781,
+      "calls": 22684,
+      "own_seconds": 0.0320225,
+      "cumulative_seconds": 4.2649485
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\validation.py",
+      "line": 122,
+      "function": "__post_init__",
+      "primitive_calls": 32841,
+      "calls": 32841,
+      "own_seconds": 0.0189287,
+      "cumulative_seconds": 3.6119280000000002
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\validation.py",
+      "line": 125,
+      "function": "validate",
+      "primitive_calls": 32841,
+      "calls": 100747,
+      "own_seconds": 0.7295895,
+      "cumulative_seconds": 3.5929993000000002
+    },
+    {
+      "file": "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\typing.py",
+      "line": 2178,
+      "function": "__eq__",
+      "primitive_calls": 1935020,
+      "calls": 1935020,
+      "own_seconds": 0.5767309,
+      "cumulative_seconds": 0.9073213000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.isinstance>",
+      "primitive_calls": 2197704,
+      "calls": 2197704,
+      "own_seconds": 0.38087180000000004,
+      "cumulative_seconds": 0.38103400000000004
+    },
+    {
+      "file": "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\typing.py",
+      "line": 2184,
+      "function": "__hash__",
+      "primitive_calls": 483770,
+      "calls": 483770,
+      "own_seconds": 0.1923159,
+      "cumulative_seconds": 0.2884879
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.getattr>",
+      "primitive_calls": 513847,
+      "calls": 513847,
+      "own_seconds": 0.11670610000000001,
+      "cumulative_seconds": 0.11670610000000001
+    },
+    {
+      "file": "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\dataclasses.py",
+      "line": 1468,
+      "function": "is_dataclass",
+      "primitive_calls": 100747,
+      "calls": 100747,
+      "own_seconds": 0.0638612,
+      "cumulative_seconds": 0.10737650000000001
+    },
+    {
+      "file": "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\json\\__init__.py",
+      "line": 304,
+      "function": "loads",
+      "primitive_calls": 1,
+      "calls": 1,
+      "own_seconds": 2.05e-05,
+      "cumulative_seconds": 0.10268630000000001
+    },
+    {
+      "file": "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\json\\decoder.py",
+      "line": 340,
+      "function": "decode",
+      "primitive_calls": 1,
+      "calls": 1,
+      "own_seconds": 2.1700000000000002e-05,
+      "cumulative_seconds": 0.1026489
+    },
+    {
+      "file": "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\json\\decoder.py",
+      "line": 351,
+      "function": "raw_decode",
+      "primitive_calls": 1,
+      "calls": 1,
+      "own_seconds": 0.0629291,
+      "cumulative_seconds": 0.10261060000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.hash>",
+      "primitive_calls": 487072,
+      "calls": 487072,
+      "own_seconds": 0.0969484,
+      "cumulative_seconds": 0.0969484
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\io.py",
+      "line": 11,
+      "function": "_pairs",
+      "primitive_calls": 35309,
+      "calls": 35309,
+      "own_seconds": 0.0396815,
+      "cumulative_seconds": 0.0396815
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'items' of 'dict' objects>",
+      "primitive_calls": 141193,
+      "calls": 141193,
+      "own_seconds": 0.035677400000000005,
+      "cumulative_seconds": 0.035677400000000005
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'keys' of 'dict' objects>",
+      "primitive_calls": 138902,
+      "calls": 138902,
+      "own_seconds": 0.033637400000000005,
+      "cumulative_seconds": 0.033637400000000005
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\validation.py",
+      "line": 31,
+      "function": "check",
+      "primitive_calls": 215614,
+      "calls": 215614,
+      "own_seconds": 0.033492600000000004,
+      "cumulative_seconds": 0.033492600000000004
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method math.isfinite>",
+      "primitive_calls": 113490,
+      "calls": 113490,
+      "own_seconds": 0.0326108,
+      "cumulative_seconds": 0.0326108
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'strip' of 'str' objects>",
+      "primitive_calls": 122573,
+      "calls": 122573,
+      "own_seconds": 0.0307855,
+      "cumulative_seconds": 0.0307855
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\scenario.py",
+      "line": 46,
+      "function": "_validate",
+      "primitive_calls": 1,
+      "calls": 1,
+      "own_seconds": 0.0045891000000000005,
+      "cumulative_seconds": 0.029027900000000002
+    },
+    {
+      "file": "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\typing.py",
+      "line": 1727,
+      "function": "__hash__",
+      "primitive_calls": 3302,
+      "calls": 3302,
+      "own_seconds": 0.013842700000000001,
+      "cumulative_seconds": 0.028212
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\models.py",
+      "line": 51,
+      "function": "_validate",
+      "primitive_calls": 21000,
+      "calls": 21000,
+      "own_seconds": 0.021599900000000002,
+      "cumulative_seconds": 0.027715600000000003
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.hasattr>",
+      "primitive_calls": 100749,
+      "calls": 100749,
+      "own_seconds": 0.025858100000000002,
+      "cumulative_seconds": 0.025858100000000002
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.sorted>",
+      "primitive_calls": 32842,
+      "calls": 32842,
+      "own_seconds": 0.0207618,
+      "cumulative_seconds": 0.0207618
+    },
+    {
+      "file": "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\pathlib\\__init__.py",
+      "line": 780,
+      "function": "read_text",
+      "primitive_calls": 1,
+      "calls": 1,
+      "own_seconds": 1.67e-05,
+      "cumulative_seconds": 0.0113731
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.len>",
+      "primitive_calls": 41700,
+      "calls": 41700,
+      "own_seconds": 0.0099054,
+      "cumulative_seconds": 0.0099054
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\validation.py",
+      "line": 130,
+      "function": "_validate",
+      "primitive_calls": 58411,
+      "calls": 58411,
+      "own_seconds": 0.0089414,
+      "cumulative_seconds": 0.0089414
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\validation.py",
+      "line": 89,
+      "function": "<genexpr>",
+      "primitive_calls": 4000,
+      "calls": 4000,
+      "own_seconds": 0.0044532,
+      "cumulative_seconds": 0.0084252
+    },
+    {
+      "file": "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\typing.py",
+      "line": 1721,
+      "function": "__eq__",
+      "primitive_calls": 13208,
+      "calls": 13208,
+      "own_seconds": 0.005850800000000001,
+      "cumulative_seconds": 0.0082086
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\validation.py",
+      "line": 70,
+      "function": "<genexpr>",
+      "primitive_calls": 7630,
+      "calls": 7630,
+      "own_seconds": 0.008108800000000001,
+      "cumulative_seconds": 0.008108800000000001
+    },
+    {
+      "file": "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\typing.py",
+      "line": 1717,
+      "function": "<genexpr>",
+      "primitive_calls": 17704,
+      "calls": 17704,
+      "own_seconds": 0.008012400000000001,
+      "cumulative_seconds": 0.008012400000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'read' of '_io.TextIOWrapper' objects>",
+      "primitive_calls": 1,
+      "calls": 1,
+      "own_seconds": 0.0060490000000000006,
+      "cumulative_seconds": 0.0074863
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\scenario.py",
+      "line": 12,
+      "function": "unique",
+      "primitive_calls": 8,
+      "calls": 8,
+      "own_seconds": 0.0055678,
+      "cumulative_seconds": 0.0065947
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\scenario.py",
+      "line": 68,
+      "function": "route_valid",
+      "primitive_calls": 10000,
+      "calls": 10000,
+      "own_seconds": 0.0050175,
+      "cumulative_seconds": 0.005902
+    },
+    {
+      "file": "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\typing.py",
+      "line": 1716,
+      "function": "_value_and_type_iter",
+      "primitive_calls": 3302,
+      "calls": 3302,
+      "own_seconds": 0.0055805,
+      "cumulative_seconds": 0.0055805
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\scenario.py",
+      "line": 62,
+      "function": "location_valid",
+      "primitive_calls": 1000,
+      "calls": 1000,
+      "own_seconds": 0.0016282,
+      "cumulative_seconds": 0.0052468
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\scenario.py",
+      "line": 59,
+      "function": "resource_map",
+      "primitive_calls": 2468,
+      "calls": 2468,
+      "own_seconds": 0.0033183,
+      "cumulative_seconds": 0.0045023
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\models.py",
+      "line": 97,
+      "function": "_validate",
+      "primitive_calls": 20000,
+      "calls": 20000,
+      "own_seconds": 0.0043994,
+      "cumulative_seconds": 0.0043994
+    }
+  ],
+  "own": [
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\validation.py",
+      "line": 36,
+      "function": "convert",
+      "primitive_calls": 1,
+      "calls": 1344556,
+      "own_seconds": 3.0890867,
+      "cumulative_seconds": 5.7310219
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\validation.py",
+      "line": 125,
+      "function": "validate",
+      "primitive_calls": 32841,
+      "calls": 100747,
+      "own_seconds": 0.7295895,
+      "cumulative_seconds": 3.5929993000000002
+    },
+    {
+      "file": "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\typing.py",
+      "line": 2178,
+      "function": "__eq__",
+      "primitive_calls": 1935020,
+      "calls": 1935020,
+      "own_seconds": 0.5767309,
+      "cumulative_seconds": 0.9073213000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.isinstance>",
+      "primitive_calls": 2197704,
+      "calls": 2197704,
+      "own_seconds": 0.38087180000000004,
+      "cumulative_seconds": 0.38103400000000004
+    },
+    {
+      "file": "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\typing.py",
+      "line": 2184,
+      "function": "__hash__",
+      "primitive_calls": 483770,
+      "calls": 483770,
+      "own_seconds": 0.1923159,
+      "cumulative_seconds": 0.2884879
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.getattr>",
+      "primitive_calls": 513847,
+      "calls": 513847,
+      "own_seconds": 0.11670610000000001,
+      "cumulative_seconds": 0.11670610000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.hash>",
+      "primitive_calls": 487072,
+      "calls": 487072,
+      "own_seconds": 0.0969484,
+      "cumulative_seconds": 0.0969484
+    },
+    {
+      "file": "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\dataclasses.py",
+      "line": 1468,
+      "function": "is_dataclass",
+      "primitive_calls": 100747,
+      "calls": 100747,
+      "own_seconds": 0.0638612,
+      "cumulative_seconds": 0.10737650000000001
+    },
+    {
+      "file": "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\json\\decoder.py",
+      "line": 351,
+      "function": "raw_decode",
+      "primitive_calls": 1,
+      "calls": 1,
+      "own_seconds": 0.0629291,
+      "cumulative_seconds": 0.10261060000000001
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\io.py",
+      "line": 11,
+      "function": "_pairs",
+      "primitive_calls": 35309,
+      "calls": 35309,
+      "own_seconds": 0.0396815,
+      "cumulative_seconds": 0.0396815
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'items' of 'dict' objects>",
+      "primitive_calls": 141193,
+      "calls": 141193,
+      "own_seconds": 0.035677400000000005,
+      "cumulative_seconds": 0.035677400000000005
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'keys' of 'dict' objects>",
+      "primitive_calls": 138902,
+      "calls": 138902,
+      "own_seconds": 0.033637400000000005,
+      "cumulative_seconds": 0.033637400000000005
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\validation.py",
+      "line": 31,
+      "function": "check",
+      "primitive_calls": 215614,
+      "calls": 215614,
+      "own_seconds": 0.033492600000000004,
+      "cumulative_seconds": 0.033492600000000004
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method math.isfinite>",
+      "primitive_calls": 113490,
+      "calls": 113490,
+      "own_seconds": 0.0326108,
+      "cumulative_seconds": 0.0326108
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\validation.py",
+      "line": 83,
+      "function": "<genexpr>",
+      "primitive_calls": 11781,
+      "calls": 22684,
+      "own_seconds": 0.0320225,
+      "cumulative_seconds": 4.2649485
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'strip' of 'str' objects>",
+      "primitive_calls": 122573,
+      "calls": 122573,
+      "own_seconds": 0.0307855,
+      "cumulative_seconds": 0.0307855
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.hasattr>",
+      "primitive_calls": 100749,
+      "calls": 100749,
+      "own_seconds": 0.025858100000000002,
+      "cumulative_seconds": 0.025858100000000002
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\models.py",
+      "line": 51,
+      "function": "_validate",
+      "primitive_calls": 21000,
+      "calls": 21000,
+      "own_seconds": 0.021599900000000002,
+      "cumulative_seconds": 0.027715600000000003
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.sorted>",
+      "primitive_calls": 32842,
+      "calls": 32842,
+      "own_seconds": 0.0207618,
+      "cumulative_seconds": 0.0207618
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\validation.py",
+      "line": 122,
+      "function": "__post_init__",
+      "primitive_calls": 32841,
+      "calls": 32841,
+      "own_seconds": 0.0189287,
+      "cumulative_seconds": 3.6119280000000002
+    },
+    {
+      "file": "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\typing.py",
+      "line": 1727,
+      "function": "__hash__",
+      "primitive_calls": 3302,
+      "calls": 3302,
+      "own_seconds": 0.013842700000000001,
+      "cumulative_seconds": 0.028212
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.len>",
+      "primitive_calls": 41700,
+      "calls": 41700,
+      "own_seconds": 0.0099054,
+      "cumulative_seconds": 0.0099054
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\io.py",
+      "line": 47,
+      "function": "load",
+      "primitive_calls": 1,
+      "calls": 1,
+      "own_seconds": 0.0095858,
+      "cumulative_seconds": 5.855231600000001
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\validation.py",
+      "line": 130,
+      "function": "_validate",
+      "primitive_calls": 58411,
+      "calls": 58411,
+      "own_seconds": 0.0089414,
+      "cumulative_seconds": 0.0089414
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\validation.py",
+      "line": 70,
+      "function": "<genexpr>",
+      "primitive_calls": 7630,
+      "calls": 7630,
+      "own_seconds": 0.008108800000000001,
+      "cumulative_seconds": 0.008108800000000001
+    },
+    {
+      "file": "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\typing.py",
+      "line": 1717,
+      "function": "<genexpr>",
+      "primitive_calls": 17704,
+      "calls": 17704,
+      "own_seconds": 0.008012400000000001,
+      "cumulative_seconds": 0.008012400000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'read' of '_io.TextIOWrapper' objects>",
+      "primitive_calls": 1,
+      "calls": 1,
+      "own_seconds": 0.0060490000000000006,
+      "cumulative_seconds": 0.0074863
+    },
+    {
+      "file": "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\typing.py",
+      "line": 1721,
+      "function": "__eq__",
+      "primitive_calls": 13208,
+      "calls": 13208,
+      "own_seconds": 0.005850800000000001,
+      "cumulative_seconds": 0.0082086
+    },
+    {
+      "file": "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\typing.py",
+      "line": 1716,
+      "function": "_value_and_type_iter",
+      "primitive_calls": 3302,
+      "calls": 3302,
+      "own_seconds": 0.0055805,
+      "cumulative_seconds": 0.0055805
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\scenario.py",
+      "line": 12,
+      "function": "unique",
+      "primitive_calls": 8,
+      "calls": 8,
+      "own_seconds": 0.0055678,
+      "cumulative_seconds": 0.0065947
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\scenario.py",
+      "line": 68,
+      "function": "route_valid",
+      "primitive_calls": 10000,
+      "calls": 10000,
+      "own_seconds": 0.0050175,
+      "cumulative_seconds": 0.005902
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\scenario.py",
+      "line": 46,
+      "function": "_validate",
+      "primitive_calls": 1,
+      "calls": 1,
+      "own_seconds": 0.0045891000000000005,
+      "cumulative_seconds": 0.029027900000000002
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\validation.py",
+      "line": 89,
+      "function": "<genexpr>",
+      "primitive_calls": 4000,
+      "calls": 4000,
+      "own_seconds": 0.0044532,
+      "cumulative_seconds": 0.0084252
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\models.py",
+      "line": 97,
+      "function": "_validate",
+      "primitive_calls": 20000,
+      "calls": 20000,
+      "own_seconds": 0.0043994,
+      "cumulative_seconds": 0.0043994
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\scenario.py",
+      "line": 59,
+      "function": "resource_map",
+      "primitive_calls": 2468,
+      "calls": 2468,
+      "own_seconds": 0.0033183,
+      "cumulative_seconds": 0.0045023
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\scenario.py",
+      "line": 62,
+      "function": "location_valid",
+      "primitive_calls": 1000,
+      "calls": 1000,
+      "own_seconds": 0.0016282,
+      "cumulative_seconds": 0.0052468
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method _io.open_code>",
+      "primitive_calls": 1,
+      "calls": 1,
+      "own_seconds": 0.0015446000000000001,
+      "cumulative_seconds": 0.0015446000000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method _codecs.utf_8_decode>",
+      "primitive_calls": 1,
+      "calls": 1,
+      "own_seconds": 0.001394,
+      "cumulative_seconds": 0.001394
+    },
+    {
+      "file": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\chronos_nexus\\scenario.py",
+      "line": 72,
+      "function": "mission_valid",
+      "primitive_calls": 500,
+      "calls": 500,
+      "own_seconds": 0.001057,
+      "cumulative_seconds": 0.0017166000000000002
+    },
+    {
+      "file": "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\fractions.py",
+      "line": 206,
+      "function": "__new__",
+      "primitive_calls": 320,
+      "calls": 320,
+      "own_seconds": 0.0009199000000000001,
+      "cumulative_seconds": 0.0011181000000000001
+    }
+  ]
+}

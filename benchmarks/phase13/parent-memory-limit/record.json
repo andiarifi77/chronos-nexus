@@ -1,0 +1,145 @@
+{
+  "command": [
+    "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase13\\runtime-env\\Scripts\\python.exe",
+    "-I",
+    "-m",
+    "chronos_nexus",
+    "simulate",
+    "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase13\\checks\\examples\\minimal.json",
+    "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\benchmarks\\phase13\\parent-memory-limit\\result.json",
+    "--memory-mib",
+    "0.001"
+  ],
+  "cwd": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase13\\checks",
+  "exit_code": 3,
+  "expected": [
+    3
+  ],
+  "passed": true,
+  "process_seconds": 1.2315136999823153,
+  "source_sha256": "a57eea670ff4d1f14d2aecffe9b6eabf67b074daee8c9bc7f4968681055722c8",
+  "status": "resource_limit",
+  "statistics": {
+    "search_space_reduction_percent": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "resource_shortages": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "fuel_consumed": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "dynamic_events_handled": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "civilization_score": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "average_replanning_seconds": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "resources_delivered": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "completed_missions": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "execution_seconds": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "states_explored": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "total_risk": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "distance_travelled": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "peak_memory_bytes": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "graph_nodes_explored": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "transportation_cost": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "population_survival_rate": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "candidate_solutions_evaluated": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "failed_missions": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "resource_waste": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    }
+  },
+  "score_components": {},
+  "diagnostics": [
+    "Resource limit during loading: supervisor resident memory already exceeds budget. No world feasibility or final score is certified."
+  ],
+  "runtime": {},
+  "control": {
+    "mode": "process",
+    "time_limit_seconds": 120.0,
+    "memory_limit_bytes": 1048,
+    "scope": "CLI entry through result publication; child startup, input and output included",
+    "outcome_stream_version": 2,
+    "outcome_seed": 0,
+    "planner_seed": 0,
+    "kernel_memory_limit": "not established",
+    "hard_worker_termination": false,
+    "validated_checkpoint": false,
+    "status": "resource_limit",
+    "reason": "supervisor resident memory already exceeds budget",
+    "elapsed_seconds": 0.18547359993681312,
+    "sampled_peak_tree_resident_bytes": 24199168,
+    "time_budget_met": true,
+    "sampled_resident_budget_met": false,
+    "output_bytes": 3834,
+    "score": null,
+    "local_evaluation_utility": null
+  }
+}

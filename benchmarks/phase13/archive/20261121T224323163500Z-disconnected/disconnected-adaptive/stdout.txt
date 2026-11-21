@@ -1,0 +1,1 @@
+Simulation completed: score=45.728; output=C:\Users\andia\Documents\ChatGPT\DAA\benchmarks\phase13\disconnected-adaptive\result.json; controls=C:\Users\andia\Documents\ChatGPT\DAA\benchmarks\phase13\disconnected-adaptive\result.json.control.json

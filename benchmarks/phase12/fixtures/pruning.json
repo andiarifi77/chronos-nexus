@@ -1,0 +1,1128 @@
+{
+  "schema_version": 1,
+  "planet_count": 1,
+  "route_count": 4,
+  "configuration": {
+    "score_scales": {
+      "cost": 1000,
+      "waste": 1000,
+      "risk": 1000,
+      "energy": 1000,
+      "economy": 100,
+      "science": 100,
+      "resource_units": {
+        "food": 1,
+        "fuel": 1
+      },
+      "economic_weights": {
+        "food": 1
+      },
+      "fuel_credit_price": 1
+    },
+    "construction_budget": 1000,
+    "horizon": 8,
+    "planning_horizon": 8,
+    "budget": {
+      "planning_seconds": 10,
+      "run_seconds": 120,
+      "memory_bytes": 536870912,
+      "output_reserve_fraction": 0.1
+    },
+    "mortality_per_day": 0,
+    "refueling_minutes": 1,
+    "loading_minutes": 1
+  },
+  "resources": [
+    {
+      "id": "food",
+      "unit": "unit",
+      "cargo_volume": 1,
+      "importance": 1,
+      "essential": true
+    },
+    {
+      "id": "fuel",
+      "unit": "unit",
+      "cargo_volume": 1,
+      "importance": 1,
+      "essential": false
+    }
+  ],
+  "locations": [
+    {
+      "id": "a",
+      "kind": "planet",
+      "coordinates": [
+        0,
+        0,
+        0
+      ],
+      "population": 100,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 1,
+      "strategic_importance": 1,
+      "refueling": true,
+      "startup_bundle": {}
+    },
+    {
+      "id": "b",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    },
+    {
+      "id": "c",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    }
+  ],
+  "routes": [
+    {
+      "id": "ab",
+      "origin": "a",
+      "destination": "b",
+      "distance": 1,
+      "travel_time": 1,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "ba",
+      "origin": "b",
+      "destination": "a",
+      "distance": 1,
+      "travel_time": 1,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "ac",
+      "origin": "a",
+      "destination": "c",
+      "distance": 5,
+      "travel_time": 5,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "ca",
+      "origin": "c",
+      "destination": "a",
+      "distance": 5,
+      "travel_time": 5,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    }
+  ],
+  "spacecraft": [
+    {
+      "id": "s",
+      "location": "a",
+      "cargo_capacity": 10,
+      "fuel_capacity": 0,
+      "speed": 1,
+      "current_fuel": 0,
+      "availability_time": 0,
+      "reliability": 1,
+      "operating_cost": 1,
+      "capabilities": [],
+      "cargo": {}
+    }
+  ],
+  "fleets": [],
+  "missions": [
+    {
+      "id": "m000",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m001",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 2,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m002",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 3,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m003",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 4,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m004",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m005",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 2,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m006",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 3,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m007",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 4,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m008",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m009",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 2,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m010",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 3,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m011",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 4,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m012",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m013",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 2,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m014",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 3,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m015",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 4,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m016",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m017",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 2,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m018",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 3,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m019",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 4,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m020",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m021",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 2,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m022",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 3,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m023",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 4,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m024",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m025",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 2,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m026",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 3,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m027",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 4,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m028",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m029",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 2,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m030",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 3,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m031",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 4,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m032",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m033",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 2,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m034",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 3,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m035",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 4,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m036",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m037",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 2,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m038",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 3,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m039",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 4,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m040",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m041",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 2,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m042",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 3,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m043",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 4,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m044",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m045",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 2,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m046",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 3,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m047",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 4,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m048",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m049",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 2,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m050",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 3,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m051",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 4,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m052",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m053",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 2,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m054",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 3,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m055",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 4,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m056",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m057",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 2,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m058",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 3,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m059",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 4,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m060",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m061",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 2,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m062",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 3,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m063",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 4,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m064",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m065",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 2,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m066",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 3,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m067",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 4,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m068",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m069",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 2,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m070",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 3,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m071",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 1,
+      "deadline": 8,
+      "priority": 4,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    }
+  ],
+  "infrastructure": [],
+  "events": []
+}

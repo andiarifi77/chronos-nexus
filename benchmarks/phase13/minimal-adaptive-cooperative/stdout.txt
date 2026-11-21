@@ -1,0 +1,1 @@
+Simulation completed: score=74.821; output=C:\Users\andia\Documents\ChatGPT\DAA\benchmarks\phase13\minimal-adaptive-cooperative\result.json; controls=C:\Users\andia\Documents\ChatGPT\DAA\benchmarks\phase13\minimal-adaptive-cooperative\result.json.control.json

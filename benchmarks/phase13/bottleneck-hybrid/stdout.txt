@@ -1,0 +1,1 @@
+Simulation completed: score=47.876; output=C:\Users\andia\Documents\ChatGPT\DAA\benchmarks\phase13\bottleneck-hybrid\result.json; controls=C:\Users\andia\Documents\ChatGPT\DAA\benchmarks\phase13\bottleneck-hybrid\result.json.control.json

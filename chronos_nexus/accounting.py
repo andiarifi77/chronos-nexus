@@ -3,6 +3,7 @@
 from dataclasses import dataclass, field
 from fractions import Fraction as F
 from collections import defaultdict
+from .search_budget import charge
 
 
 @dataclass
@@ -52,6 +53,7 @@ class Ledger:
         """Within each segment rates are constant; split at stock/full/death boundaries."""
         remaining = F(minutes)
         while remaining > 0:
+            charge("rollout_segments")
             dt, flows, unmet_max = remaining, {}, F(0)
             for r, stock in site.stock.items():
                 demand = max(F(0), stock.per_person * site.population + stock.fixed_consumption)

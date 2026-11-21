@@ -1,0 +1,26 @@
+{
+  "generator_version": 1,
+  "config": {
+    "planets": 12,
+    "routes": 36,
+    "missions": 6,
+    "ships": 4,
+    "events": 12,
+    "facilities": 8,
+    "seed": 13002,
+    "topology": "disconnected",
+    "shortages": true,
+    "tight_deadlines": false,
+    "event_seed": 23002
+  },
+  "files": {
+    "initial.json": {
+      "sha256": "87f49f9ce6e2934b5e908ea96434be93b1627bad87e57e6d6fe7cec30954b185",
+      "bytes": 27725
+    },
+    "events.private.jsonl": {
+      "sha256": "fbf3e65fb30394ee19369a73d18ac1b7cb572252b977a69eb8c94415e8bbafee",
+      "bytes": 4050
+    }
+  }
+}

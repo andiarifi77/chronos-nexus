@@ -1,0 +1,216 @@
+{
+  "case": "extreme",
+  "policy": "adaptive",
+  "repeat": 0,
+  "revision": "optimized",
+  "group": "scales",
+  "command": [
+    "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+    "-m",
+    "chronos_nexus",
+    "simulate",
+    "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase12\\extreme",
+    "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\benchmarks\\phase12\\scales\\extreme-adaptive-0-optimized\\result.json",
+    "--limits",
+    "process",
+    "--horizon",
+    "360",
+    "--planning-horizon",
+    "120",
+    "--run-seconds",
+    "30",
+    "--planning-seconds",
+    "0.25",
+    "--memory-mib",
+    "512",
+    "--outcome-seed",
+    "3201",
+    "--planner-seed",
+    "4201",
+    "--scheduler",
+    "adaptive",
+    "--uncertainty",
+    "aware"
+  ],
+  "cwd": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA",
+  "source_sha256": "f7e715ccf1ad503a99c1d42486cfbd770ed368fd4265b38742c1609c6f7af713",
+  "input": {
+    "manifest": {
+      "generator_version": 1,
+      "config": {
+        "planets": 100000,
+        "routes": 1000000,
+        "missions": 50000,
+        "ships": 16666,
+        "events": 10000,
+        "facilities": 10000,
+        "seed": 1201,
+        "topology": "connected",
+        "shortages": false,
+        "tight_deadlines": false,
+        "event_seed": 2201
+      },
+      "files": {
+        "initial.json": {
+          "sha256": "bb5802101a5c1b60dca836168cab41c8a52add58e2f04c948c3d2a6d08d2e08e",
+          "bytes": 361073675
+        },
+        "events.private.jsonl": {
+          "sha256": "41a14341cf62100d2a2c9728460a5611406b350c8d45337d6628d9af46d28e04",
+          "bytes": 3450062
+        }
+      }
+    },
+    "generation_seconds": 115.3035050999606,
+    "generator_process_peak_bytes": 30789632,
+    "generator_source": "772612256de87d5e84dc2a543a996abf614780fb6848d0e134abd5fe06c745f9"
+  },
+  "run_seconds": 30,
+  "planning_seconds": 0.25,
+  "memory_mib": 512,
+  "horizon": 360,
+  "planning_horizon": 120,
+  "world_seed": 1201,
+  "event_seed": 2201,
+  "outcome_seed": 3201,
+  "planner_seed": 4201,
+  "exit_code": 3,
+  "process_seconds": 2.0844316999427974,
+  "control": {
+    "mode": "process",
+    "time_limit_seconds": 30.0,
+    "memory_limit_bytes": 536870912,
+    "scope": "CLI entry through result publication; child startup, input and output included",
+    "outcome_stream_version": 2,
+    "outcome_seed": 3201,
+    "planner_seed": 4201,
+    "peak_worker_tree_commit_bytes": 379760640,
+    "kernel_memory_limit": "Windows job committed bytes",
+    "hard_worker_termination": true,
+    "validated_checkpoint": false,
+    "status": "resource_limit",
+    "reason": "MemoryError: ",
+    "elapsed_seconds": 1.3979793000034988,
+    "sampled_peak_tree_resident_bytes": 418787328,
+    "time_budget_met": true,
+    "sampled_resident_budget_met": true,
+    "output_bytes": 3798,
+    "score": null,
+    "local_evaluation_utility": null
+  },
+  "status": "resource_limit",
+  "observed_time": null,
+  "statistics": {
+    "states_explored": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "completed_missions": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "resources_delivered": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "civilization_score": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "average_replanning_seconds": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "resource_waste": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "fuel_consumed": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "total_risk": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "candidate_solutions_evaluated": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "search_space_reduction_percent": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "transportation_cost": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "graph_nodes_explored": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "failed_missions": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "population_survival_rate": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "dynamic_events_handled": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "execution_seconds": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "peak_memory_bytes": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "distance_travelled": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "resource_shortages": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    }
+  },
+  "score_components": {},
+  "diagnostics": [
+    "Resource limit during loading: MemoryError: . No world feasibility or final score is certified."
+  ],
+  "counters": {
+    "routing_statistics": {},
+    "allocation_statistics": {},
+    "scheduling_statistics": {},
+    "infrastructure_statistics": {},
+    "replanning_statistics": {},
+    "hybrid_statistics": {},
+    "control_statistics": {},
+    "uncertainty_statistics": {}
+  },
+  "hybrid_trace": [],
+  "control_trace": []
+}

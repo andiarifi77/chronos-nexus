@@ -1,0 +1,522 @@
+{
+  "case": "uncertain",
+  "policy": "adaptive",
+  "repeat": 0,
+  "revision": "optimized",
+  "group": "adversarial",
+  "command": [
+    "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+    "-m",
+    "chronos_nexus",
+    "simulate",
+    "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase12\\cases\\uncertain.json",
+    "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\benchmarks\\phase12\\adversarial\\uncertain-adaptive-0-optimized\\result.json",
+    "--limits",
+    "process",
+    "--horizon",
+    "16",
+    "--planning-horizon",
+    "120",
+    "--run-seconds",
+    "30",
+    "--planning-seconds",
+    "0.5",
+    "--memory-mib",
+    "512",
+    "--outcome-seed",
+    "3201",
+    "--planner-seed",
+    "4201",
+    "--scheduler",
+    "adaptive",
+    "--uncertainty",
+    "aware"
+  ],
+  "cwd": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA",
+  "source_sha256": "f7e715ccf1ad503a99c1d42486cfbd770ed368fd4265b38742c1609c6f7af713",
+  "input": {
+    "sha256": "69c5b05969189f591ea2e979abb8eec169bf274df2007791d62339462481a6a9"
+  },
+  "run_seconds": 30,
+  "planning_seconds": 0.5,
+  "memory_mib": 512,
+  "horizon": 16,
+  "planning_horizon": 120,
+  "world_seed": 1101,
+  "event_seed": 2201,
+  "outcome_seed": 3201,
+  "planner_seed": 4201,
+  "started_utc": "2026-11-21T11:47:19.749062+00:00",
+  "exit_code": 0,
+  "process_seconds": 3.0441223999951035,
+  "control": {
+    "mode": "process",
+    "time_limit_seconds": 30.0,
+    "memory_limit_bytes": 536870912,
+    "scope": "CLI entry through result publication; child startup, input and output included",
+    "outcome_stream_version": 2,
+    "outcome_seed": 3201,
+    "planner_seed": 4201,
+    "peak_worker_tree_commit_bytes": 20574208,
+    "kernel_memory_limit": "Windows job committed bytes",
+    "hard_worker_termination": true,
+    "validated_checkpoint": true,
+    "status": "completed",
+    "elapsed_seconds": 1.719364000018686,
+    "sampled_peak_tree_resident_bytes": 62607360,
+    "time_budget_met": true,
+    "sampled_resident_budget_met": true,
+    "output_bytes": 22892,
+    "score": 59.94499999999999,
+    "local_evaluation_utility": 59.59714514251177
+  },
+  "failure_reason": "",
+  "attempt_status": "completed",
+  "status": "completed",
+  "observed_time": 16,
+  "statistics": {
+    "states_explored": {
+      "value": 46,
+      "unit": "states",
+      "reason": ""
+    },
+    "completed_missions": {
+      "value": 2,
+      "unit": "missions",
+      "reason": ""
+    },
+    "resources_delivered": {
+      "value": {
+        "food": 3.0,
+        "fuel": 0.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    },
+    "civilization_score": {
+      "value": 59.94499999999999,
+      "unit": "points",
+      "reason": ""
+    },
+    "average_replanning_seconds": {
+      "value": 0.052091100020334125,
+      "unit": "seconds_per_planning_call",
+      "reason": ""
+    },
+    "resource_waste": {
+      "value": {
+        "food": 0.0,
+        "fuel": 0.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    },
+    "fuel_consumed": {
+      "value": 0,
+      "unit": "fuel_units",
+      "reason": ""
+    },
+    "total_risk": {
+      "value": 0.0,
+      "unit": "risk_ship_minutes",
+      "reason": ""
+    },
+    "candidate_solutions_evaluated": {
+      "value": 188,
+      "unit": "candidates",
+      "reason": ""
+    },
+    "search_space_reduction_percent": {
+      "value": null,
+      "unit": "percent",
+      "reason": "requires a paired search on the same observation with matching limits"
+    },
+    "transportation_cost": {
+      "value": 11.0,
+      "unit": "credits",
+      "reason": ""
+    },
+    "graph_nodes_explored": {
+      "value": 262,
+      "unit": "forward_and_heuristic_node_expansions",
+      "reason": ""
+    },
+    "failed_missions": {
+      "value": 5,
+      "unit": "missions",
+      "reason": ""
+    },
+    "population_survival_rate": {
+      "value": 1.0,
+      "unit": "fraction",
+      "reason": ""
+    },
+    "dynamic_events_handled": {
+      "value": 2,
+      "unit": "external_events",
+      "reason": ""
+    },
+    "execution_seconds": {
+      "value": 0.6041413000784814,
+      "unit": "simulation_seconds",
+      "reason": ""
+    },
+    "peak_memory_bytes": {
+      "value": 27897856,
+      "unit": "process_peak_resident_bytes",
+      "reason": ""
+    },
+    "distance_travelled": {
+      "value": 7.0,
+      "unit": "distance_units",
+      "reason": ""
+    },
+    "resource_shortages": {
+      "value": {
+        "food": 0.0,
+        "fuel": 0.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    }
+  },
+  "score_components": {
+    "survival": 1.0,
+    "resource_security": 1.0,
+    "economy": 0.0,
+    "science": 0.0,
+    "expansion": 0.0,
+    "mission_success": 0.25,
+    "mission_failure": 0.75,
+    "quality": 0.6375,
+    "admitted_population": 400,
+    "deaths": 0,
+    "final_population": 400,
+    "construction_spent": 0,
+    "construction_remaining": 1000,
+    "completed_facilities": 0,
+    "final_strategic_importance": 6,
+    "local_evaluation_utility": 59.73311463435801
+  },
+  "diagnostics": [
+    "Allocation is a priority-ordered, single-resource static flow relaxation; unmet demand includes requests without spacecraft assignments. Forecast rows are snapshots, not additive.",
+    "Hybrid/control acceptance uses a public nominal rollout with an optional reliability penalty, not expected nonlinear stochastic utility. Cooperative search budgets are not hard whole-run limits; trace score is not final realized score.",
+    "End-to-end process timing and budget compliance are reported in the adjacent .control.json file."
+  ],
+  "counters": {
+    "routing_statistics": {},
+    "allocation_statistics": {
+      "calls": 20,
+      "augmentations": 0,
+      "flow_nodes_expanded": 0,
+      "candidate_nodes": 0,
+      "candidate_edges": 0,
+      "reduced_calls": 0,
+      "requests": 0
+    },
+    "scheduling_statistics": {
+      "calls": 20,
+      "candidate_jobs": 188,
+      "path_expanded": 118,
+      "path_generated": 46,
+      "incomplete_paths": 0,
+      "local_trials": 30,
+      "accepted_moves": 1,
+      "rollbacks": 29,
+      "replacements": 0,
+      "candidate_reductions": 0,
+      "heuristic_nodes": 144,
+      "heuristic_edges": 294,
+      "allocation_candidates": 0,
+      "bound_signature_edges": 0,
+      "bound_invalidations": 0,
+      "reused_bounds": 0,
+      "retention_checks": 0
+    },
+    "infrastructure_statistics": {
+      "candidates": 0,
+      "states": 0,
+      "trials": 0,
+      "improvements": 0,
+      "omitted": 0,
+      "dp_calls": 0,
+      "greedy_calls": 0
+    },
+    "replanning_statistics": {
+      "batches": 6,
+      "changes": 18,
+      "affected_decisions": 4,
+      "validations": 1,
+      "invalidated_jobs": 1,
+      "invalidated_legacy": 0,
+      "retained_jobs": 0,
+      "opportunity_candidates": 0,
+      "opportunity_omitted": 0,
+      "index_updates": 141,
+      "dependency_links_visited": 10
+    },
+    "hybrid_statistics": {},
+    "control_statistics": {
+      "calls": 11,
+      "fast_completed": 10,
+      "accepted": 3,
+      "greedy_completed": 10,
+      "selected_greedy": 10,
+      "work_forecast_segments": 1269,
+      "work_screening": 88,
+      "work_evaluations": 31,
+      "work_rollout_segments": 214,
+      "work_schedule_candidates": 188,
+      "work_bound_nodes": 144,
+      "work_path_expanded": 118,
+      "work_path_generated": 46,
+      "work_uncertainty_states": 234,
+      "selected_hold": 1
+    },
+    "uncertainty_statistics": {
+      "duration_draws": 3,
+      "route_trials": 3,
+      "route_failures": 0,
+      "spacecraft_trials": 3,
+      "spacecraft_failures": 0,
+      "traversals": 3
+    }
+  },
+  "hybrid_trace": [],
+  "control_trace": [
+    {
+      "time": 0,
+      "algorithm": "greedy",
+      "reason": "uncertainty favors focused reliability-aware scheduling",
+      "allowance_seconds": 0.5,
+      "size": 20,
+      "urgency": 6,
+      "uncertainty": 0.63,
+      "memory_headroom": 0.9502334594726562,
+      "target_quality": 75,
+      "estimated_quality": 61.97724,
+      "elapsed_seconds": 0.11077520006801933,
+      "work": {
+        "forecast_segments": 120,
+        "screening": 8,
+        "evaluations": 3,
+        "rollout_segments": 23,
+        "schedule_candidates": 72,
+        "bound_nodes": 36,
+        "path_expanded": 74,
+        "path_generated": 36,
+        "uncertainty_states": 168
+      }
+    },
+    {
+      "time": 1,
+      "algorithm": "greedy",
+      "reason": "uncertainty favors focused reliability-aware scheduling",
+      "allowance_seconds": 0.5,
+      "size": 20,
+      "urgency": 3,
+      "uncertainty": 0.63,
+      "memory_headroom": 0.9502334594726562,
+      "target_quality": 75,
+      "estimated_quality": 62.333421052631586,
+      "elapsed_seconds": 0.04272210004273802,
+      "work": {
+        "forecast_segments": 145,
+        "screening": 8,
+        "evaluations": 3,
+        "rollout_segments": 27
+      }
+    },
+    {
+      "time": 2,
+      "algorithm": "greedy",
+      "reason": "uncertainty favors focused reliability-aware scheduling",
+      "allowance_seconds": 0.5,
+      "size": 18,
+      "urgency": 4,
+      "uncertainty": 0.63,
+      "memory_headroom": 0.9500503540039062,
+      "target_quality": 75,
+      "estimated_quality": 62.338421052631574,
+      "elapsed_seconds": 0.04702349996659905,
+      "work": {
+        "forecast_segments": 125,
+        "screening": 8,
+        "evaluations": 3,
+        "rollout_segments": 21,
+        "schedule_candidates": 24,
+        "bound_nodes": 22,
+        "path_expanded": 6
+      }
+    },
+    {
+      "time": 3,
+      "algorithm": "greedy",
+      "reason": "uncertainty favors focused reliability-aware scheduling",
+      "allowance_seconds": 0.5,
+      "size": 20,
+      "urgency": 5,
+      "uncertainty": 0.63,
+      "memory_headroom": 0.9495468139648438,
+      "target_quality": 75,
+      "estimated_quality": 60.803333333333335,
+      "elapsed_seconds": 0.04295619996264577,
+      "work": {
+        "forecast_segments": 125,
+        "screening": 8,
+        "evaluations": 3,
+        "rollout_segments": 21,
+        "schedule_candidates": 30,
+        "bound_nodes": 22,
+        "path_expanded": 6
+      }
+    },
+    {
+      "time": 4,
+      "algorithm": "greedy",
+      "reason": "uncertainty favors focused reliability-aware scheduling",
+      "allowance_seconds": 0.5,
+      "size": 18,
+      "urgency": 4,
+      "uncertainty": 0.63,
+      "memory_headroom": 0.9491958618164062,
+      "target_quality": 75,
+      "estimated_quality": 60.803333333333335,
+      "elapsed_seconds": 0.04584650008473545,
+      "work": {
+        "forecast_segments": 125,
+        "screening": 8,
+        "evaluations": 3,
+        "rollout_segments": 21,
+        "schedule_candidates": 24,
+        "bound_nodes": 22,
+        "path_expanded": 6
+      }
+    },
+    {
+      "time": 6,
+      "algorithm": "greedy",
+      "reason": "uncertainty favors focused reliability-aware scheduling",
+      "allowance_seconds": 0.5,
+      "size": 14,
+      "urgency": 3,
+      "uncertainty": 0.63,
+      "memory_headroom": 0.9487991333007812,
+      "target_quality": 75,
+      "estimated_quality": 59.650000000000006,
+      "elapsed_seconds": 0.0758521999232471,
+      "work": {
+        "forecast_segments": 120,
+        "screening": 8,
+        "evaluations": 3,
+        "rollout_segments": 20,
+        "schedule_candidates": 18,
+        "bound_nodes": 24,
+        "path_expanded": 18,
+        "path_generated": 6,
+        "uncertainty_states": 66
+      }
+    },
+    {
+      "time": 7,
+      "algorithm": "greedy",
+      "reason": "uncertainty favors focused reliability-aware scheduling",
+      "allowance_seconds": 0.5,
+      "size": 14,
+      "urgency": 2,
+      "uncertainty": 0.63,
+      "memory_headroom": 0.9483413696289062,
+      "target_quality": 75,
+      "estimated_quality": 59.96,
+      "elapsed_seconds": 0.040870700031518936,
+      "work": {
+        "forecast_segments": 125,
+        "screening": 8,
+        "evaluations": 3,
+        "rollout_segments": 21
+      }
+    },
+    {
+      "time": 8,
+      "algorithm": "greedy",
+      "reason": "uncertainty favors focused reliability-aware scheduling",
+      "allowance_seconds": 0.5,
+      "size": 14,
+      "urgency": 2,
+      "uncertainty": 0.63,
+      "memory_headroom": 0.9480514526367188,
+      "target_quality": 75,
+      "estimated_quality": 57.45500000000001,
+      "elapsed_seconds": 0.03688160004094243,
+      "work": {
+        "forecast_segments": 120,
+        "screening": 8,
+        "evaluations": 3,
+        "rollout_segments": 18
+      }
+    },
+    {
+      "time": 9,
+      "algorithm": "greedy",
+      "reason": "uncertainty favors focused reliability-aware scheduling",
+      "allowance_seconds": 0.5,
+      "size": 12,
+      "urgency": 2,
+      "uncertainty": 0.63,
+      "memory_headroom": 0.9480514526367188,
+      "target_quality": 75,
+      "estimated_quality": 59.94499999999999,
+      "elapsed_seconds": 0.03653690009377897,
+      "work": {
+        "forecast_segments": 120,
+        "screening": 8,
+        "evaluations": 3,
+        "rollout_segments": 18,
+        "schedule_candidates": 16,
+        "bound_nodes": 12,
+        "path_expanded": 8,
+        "path_generated": 4
+      }
+    },
+    {
+      "time": 12,
+      "algorithm": "greedy",
+      "reason": "uncertainty favors focused reliability-aware scheduling",
+      "allowance_seconds": 0.5,
+      "size": 10,
+      "urgency": 1,
+      "uncertainty": 0.63,
+      "memory_headroom": 0.9480361938476562,
+      "target_quality": 75,
+      "estimated_quality": 59.94499999999999,
+      "elapsed_seconds": 0.030845899949781597,
+      "work": {
+        "forecast_segments": 120,
+        "screening": 8,
+        "evaluations": 3,
+        "rollout_segments": 18,
+        "schedule_candidates": 4,
+        "bound_nodes": 6
+      }
+    },
+    {
+      "time": 14,
+      "algorithm": "hold",
+      "reason": "no public opportunities require search",
+      "allowance_seconds": 0.5,
+      "size": 8,
+      "urgency": 0,
+      "uncertainty": 0.63,
+      "memory_headroom": 0.9480361938476562,
+      "target_quality": 75,
+      "estimated_quality": 59.94499999999999,
+      "elapsed_seconds": 0.005327200051397085,
+      "work": {
+        "forecast_segments": 24,
+        "screening": 8,
+        "evaluations": 1,
+        "rollout_segments": 6
+      }
+    }
+  ]
+}

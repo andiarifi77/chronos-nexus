@@ -1,0 +1,1490 @@
+{
+  "case": "uncertain",
+  "policy": "hybrid",
+  "repeat": 0,
+  "revision": "optimized",
+  "group": "adversarial",
+  "command": [
+    "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+    "-m",
+    "chronos_nexus",
+    "simulate",
+    "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase12\\cases\\uncertain.json",
+    "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\benchmarks\\phase12\\adversarial\\uncertain-hybrid-0-optimized\\result.json",
+    "--limits",
+    "process",
+    "--horizon",
+    "16",
+    "--planning-horizon",
+    "120",
+    "--run-seconds",
+    "30",
+    "--planning-seconds",
+    "0.5",
+    "--memory-mib",
+    "512",
+    "--outcome-seed",
+    "3201",
+    "--planner-seed",
+    "4201",
+    "--scheduler",
+    "hybrid",
+    "--uncertainty",
+    "off",
+    "--hybrid-trials",
+    "12"
+  ],
+  "cwd": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA",
+  "source_sha256": "f7e715ccf1ad503a99c1d42486cfbd770ed368fd4265b38742c1609c6f7af713",
+  "input": {
+    "sha256": "69c5b05969189f591ea2e979abb8eec169bf274df2007791d62339462481a6a9"
+  },
+  "run_seconds": 30,
+  "planning_seconds": 0.5,
+  "memory_mib": 512,
+  "horizon": 16,
+  "planning_horizon": 120,
+  "world_seed": 1101,
+  "event_seed": 2201,
+  "outcome_seed": 3201,
+  "planner_seed": 4201,
+  "started_utc": "2026-11-21T11:47:16.012269+00:00",
+  "exit_code": 0,
+  "process_seconds": 3.6363490000367165,
+  "control": {
+    "mode": "process",
+    "time_limit_seconds": 30.0,
+    "memory_limit_bytes": 536870912,
+    "scope": "CLI entry through result publication; child startup, input and output included",
+    "outcome_stream_version": 2,
+    "outcome_seed": 3201,
+    "planner_seed": 4201,
+    "peak_worker_tree_commit_bytes": 19730432,
+    "kernel_memory_limit": "Windows job committed bytes",
+    "hard_worker_termination": true,
+    "validated_checkpoint": true,
+    "status": "completed",
+    "elapsed_seconds": 2.0467425999231637,
+    "sampled_peak_tree_resident_bytes": 63283200,
+    "time_budget_met": true,
+    "sampled_resident_budget_met": true,
+    "output_bytes": 46485,
+    "score": 67.47,
+    "local_evaluation_utility": 67.09780220232282
+  },
+  "failure_reason": "",
+  "attempt_status": "completed",
+  "status": "completed",
+  "observed_time": 16,
+  "statistics": {
+    "states_explored": {
+      "value": 87,
+      "unit": "states",
+      "reason": ""
+    },
+    "completed_missions": {
+      "value": 5,
+      "unit": "missions",
+      "reason": ""
+    },
+    "resources_delivered": {
+      "value": {
+        "food": 5.0,
+        "fuel": 0.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    },
+    "civilization_score": {
+      "value": 67.47,
+      "unit": "points",
+      "reason": ""
+    },
+    "average_replanning_seconds": {
+      "value": 0.0663972333422862,
+      "unit": "seconds_per_planning_call",
+      "reason": ""
+    },
+    "resource_waste": {
+      "value": {
+        "food": 0.0,
+        "fuel": 0.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    },
+    "fuel_consumed": {
+      "value": 0,
+      "unit": "fuel_units",
+      "reason": ""
+    },
+    "total_risk": {
+      "value": 0.0,
+      "unit": "risk_ship_minutes",
+      "reason": ""
+    },
+    "candidate_solutions_evaluated": {
+      "value": 237,
+      "unit": "candidates",
+      "reason": ""
+    },
+    "search_space_reduction_percent": {
+      "value": null,
+      "unit": "percent",
+      "reason": "requires a paired search on the same observation with matching limits"
+    },
+    "transportation_cost": {
+      "value": 6.0,
+      "unit": "credits",
+      "reason": ""
+    },
+    "graph_nodes_explored": {
+      "value": 237,
+      "unit": "forward_and_heuristic_node_expansions",
+      "reason": ""
+    },
+    "failed_missions": {
+      "value": 2,
+      "unit": "missions",
+      "reason": ""
+    },
+    "population_survival_rate": {
+      "value": 1.0,
+      "unit": "fraction",
+      "reason": ""
+    },
+    "dynamic_events_handled": {
+      "value": 2,
+      "unit": "external_events",
+      "reason": ""
+    },
+    "execution_seconds": {
+      "value": 0.8448836000170559,
+      "unit": "simulation_seconds",
+      "reason": ""
+    },
+    "peak_memory_bytes": {
+      "value": 28254208,
+      "unit": "process_peak_resident_bytes",
+      "reason": ""
+    },
+    "distance_travelled": {
+      "value": 5.0,
+      "unit": "distance_units",
+      "reason": ""
+    },
+    "resource_shortages": {
+      "value": {
+        "food": 0.0,
+        "fuel": 0.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    }
+  },
+  "score_components": {
+    "survival": 1.0,
+    "resource_security": 1.0,
+    "economy": 0.0,
+    "science": 0.0,
+    "expansion": 0.0,
+    "mission_success": 0.625,
+    "mission_failure": 0.375,
+    "quality": 0.69375,
+    "admitted_population": 400,
+    "deaths": 0,
+    "final_population": 400,
+    "construction_spent": 0,
+    "construction_remaining": 1000,
+    "completed_facilities": 0,
+    "final_strategic_importance": 6,
+    "local_evaluation_utility": 67.23605961971606
+  },
+  "diagnostics": [
+    "Allocation is a priority-ordered, single-resource static flow relaxation; unmet demand includes requests without spacecraft assignments. Forecast rows are snapshots, not additive.",
+    "Hybrid/control acceptance uses a public nominal rollout with an optional reliability penalty, not expected nonlinear stochastic utility. Cooperative search budgets are not hard whole-run limits; trace score is not final realized score.",
+    "End-to-end process timing and budget compliance are reported in the adjacent .control.json file."
+  ],
+  "counters": {
+    "routing_statistics": {
+      "queries": 0,
+      "expanded": 0,
+      "generated": 0,
+      "edge_checks": 0,
+      "dominated": 0,
+      "infeasible": 0,
+      "truncated": 0,
+      "heuristic_nodes": 0,
+      "heuristic_edges": 0,
+      "prepared_edges": 0,
+      "incomplete_searches": 0
+    },
+    "allocation_statistics": {
+      "calls": 49,
+      "augmentations": 0,
+      "flow_nodes_expanded": 0,
+      "candidate_nodes": 0,
+      "candidate_edges": 0,
+      "reduced_calls": 0,
+      "requests": 0
+    },
+    "scheduling_statistics": {
+      "calls": 12,
+      "candidate_jobs": 176,
+      "path_expanded": 201,
+      "path_generated": 87,
+      "incomplete_paths": 0,
+      "local_trials": 0,
+      "accepted_moves": 0,
+      "rollbacks": 0,
+      "replacements": 0,
+      "candidate_reductions": 0,
+      "heuristic_nodes": 36,
+      "heuristic_edges": 80,
+      "allocation_candidates": 0,
+      "bound_signature_edges": 0,
+      "bound_invalidations": 0,
+      "reused_bounds": 0,
+      "retention_checks": 0
+    },
+    "infrastructure_statistics": {
+      "candidates": 0,
+      "states": 0,
+      "trials": 0,
+      "improvements": 0,
+      "omitted": 0,
+      "dp_calls": 12,
+      "greedy_calls": 0
+    },
+    "replanning_statistics": {
+      "batches": 7,
+      "changes": 21,
+      "affected_decisions": 4,
+      "validations": 2,
+      "invalidated_jobs": 1,
+      "invalidated_legacy": 0,
+      "retained_jobs": 1,
+      "opportunity_candidates": 1,
+      "opportunity_omitted": 0,
+      "index_updates": 223,
+      "dependency_links_visited": 10
+    },
+    "hybrid_statistics": {
+      "calls": 12,
+      "facility_omissions": 0,
+      "screened_targets": 141,
+      "target_omissions": 0,
+      "evaluated_plans": 49,
+      "trials": 37,
+      "transport_trials": 37,
+      "accepted": 2,
+      "work_evaluations": 61,
+      "work_rollout_segments": 442,
+      "work_dp_cells": 0,
+      "work_forecast_segments": 2418,
+      "work_screening": 1183,
+      "work_schedule_candidates": 176,
+      "work_bound_nodes": 36,
+      "work_path_expanded": 201,
+      "work_path_generated": 87,
+      "impossible_targets": 51
+    },
+    "control_statistics": {
+      "work_evaluations": 61,
+      "work_rollout_segments": 442,
+      "work_dp_cells": 0,
+      "work_forecast_segments": 2418,
+      "work_screening": 1183,
+      "work_schedule_candidates": 176,
+      "work_bound_nodes": 36,
+      "work_path_expanded": 201,
+      "work_path_generated": 87
+    },
+    "uncertainty_statistics": {
+      "duration_draws": 5,
+      "route_trials": 5,
+      "route_failures": 0,
+      "spacecraft_trials": 5,
+      "spacecraft_failures": 0,
+      "traversals": 5
+    }
+  },
+  "hybrid_trace": [
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "fallback",
+      "elapsed": 0.005157800042070448,
+      "score": 54.99999999999999,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 6
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "seed",
+      "elapsed": 0.029155800002627075,
+      "score": 64.42368421052632,
+      "accepted": true,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 14,
+        "dp_cells": 0,
+        "forecast_segments": 48,
+        "screening": 38,
+        "schedule_candidates": 12,
+        "bound_nodes": 18,
+        "path_expanded": 12,
+        "path_generated": 6
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.046575200045481324,
+      "score": 64.42368421052632,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 22,
+        "dp_cells": 0,
+        "forecast_segments": 96,
+        "screening": 76,
+        "schedule_candidates": 24,
+        "bound_nodes": 18,
+        "path_expanded": 24,
+        "path_generated": 12
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.07294630003161728,
+      "score": 65.49131578947369,
+      "accepted": true,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 31,
+        "dp_cells": 0,
+        "forecast_segments": 144,
+        "screening": 114,
+        "schedule_candidates": 36,
+        "bound_nodes": 18,
+        "path_expanded": 38,
+        "path_generated": 18
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.08728640002664179,
+      "score": 65.49131578947369,
+      "accepted": false,
+      "work": {
+        "evaluations": 5,
+        "rollout_segments": 39,
+        "dp_cells": 0,
+        "forecast_segments": 192,
+        "screening": 152,
+        "schedule_candidates": 48,
+        "bound_nodes": 18,
+        "path_expanded": 50,
+        "path_generated": 24
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.10490479995496571,
+      "score": 65.49131578947369,
+      "accepted": false,
+      "work": {
+        "evaluations": 6,
+        "rollout_segments": 48,
+        "dp_cells": 0,
+        "forecast_segments": 240,
+        "screening": 190,
+        "schedule_candidates": 60,
+        "bound_nodes": 18,
+        "path_expanded": 64,
+        "path_generated": 30
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.12602590001188219,
+      "score": 65.49131578947369,
+      "accepted": false,
+      "work": {
+        "evaluations": 7,
+        "rollout_segments": 57,
+        "dp_cells": 0,
+        "forecast_segments": 288,
+        "screening": 228,
+        "schedule_candidates": 72,
+        "bound_nodes": 18,
+        "path_expanded": 76,
+        "path_generated": 36
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.1457438999786973,
+      "score": 65.50631578947369,
+      "accepted": true,
+      "work": {
+        "evaluations": 8,
+        "rollout_segments": 67,
+        "dp_cells": 0,
+        "forecast_segments": 336,
+        "screening": 266,
+        "schedule_candidates": 84,
+        "bound_nodes": 18,
+        "path_expanded": 92,
+        "path_generated": 42
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.17493730003479868,
+      "score": 65.50631578947369,
+      "accepted": false,
+      "work": {
+        "evaluations": 9,
+        "rollout_segments": 77,
+        "dp_cells": 0,
+        "forecast_segments": 384,
+        "screening": 304,
+        "schedule_candidates": 96,
+        "bound_nodes": 18,
+        "path_expanded": 108,
+        "path_generated": 48
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.19147319998592138,
+      "score": 65.50631578947369,
+      "accepted": false,
+      "work": {
+        "evaluations": 10,
+        "rollout_segments": 86,
+        "dp_cells": 0,
+        "forecast_segments": 432,
+        "screening": 342,
+        "schedule_candidates": 108,
+        "bound_nodes": 18,
+        "path_expanded": 122,
+        "path_generated": 54
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.21548789995722473,
+      "score": 65.50631578947369,
+      "accepted": false,
+      "work": {
+        "evaluations": 11,
+        "rollout_segments": 94,
+        "dp_cells": 0,
+        "forecast_segments": 480,
+        "screening": 380,
+        "schedule_candidates": 120,
+        "bound_nodes": 18,
+        "path_expanded": 134,
+        "path_generated": 60
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.2331624999642372,
+      "score": 65.50631578947369,
+      "accepted": false,
+      "work": {
+        "evaluations": 12,
+        "rollout_segments": 104,
+        "dp_cells": 0,
+        "forecast_segments": 528,
+        "screening": 418,
+        "schedule_candidates": 132,
+        "bound_nodes": 18,
+        "path_expanded": 148,
+        "path_generated": 66
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.2624134999932721,
+      "score": 65.50631578947369,
+      "accepted": false,
+      "work": {
+        "evaluations": 13,
+        "rollout_segments": 113,
+        "dp_cells": 0,
+        "forecast_segments": 576,
+        "screening": 456,
+        "schedule_candidates": 144,
+        "bound_nodes": 18,
+        "path_expanded": 160,
+        "path_generated": 72
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.28147060004994273,
+      "score": 65.50631578947369,
+      "accepted": false,
+      "work": {
+        "evaluations": 14,
+        "rollout_segments": 122,
+        "dp_cells": 0,
+        "forecast_segments": 624,
+        "screening": 494,
+        "schedule_candidates": 155,
+        "bound_nodes": 18,
+        "path_expanded": 174,
+        "path_generated": 78
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "return",
+      "elapsed": 0.28488809999544173,
+      "score": 65.50631578947369,
+      "accepted": false,
+      "work": {
+        "evaluations": 14,
+        "rollout_segments": 122,
+        "dp_cells": 0,
+        "forecast_segments": 624,
+        "screening": 494,
+        "schedule_candidates": 155,
+        "bound_nodes": 18,
+        "path_expanded": 174,
+        "path_generated": 78
+      }
+    },
+    {
+      "time": 1,
+      "call": 2,
+      "operator": "fallback",
+      "elapsed": 0.005407800083048642,
+      "score": 65.50631578947369,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 10
+      }
+    },
+    {
+      "time": 1,
+      "call": 2,
+      "operator": "seed",
+      "elapsed": 0.014778900076635182,
+      "score": 65.50631578947369,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 20,
+        "dp_cells": 0,
+        "forecast_segments": 64,
+        "screening": 24
+      }
+    },
+    {
+      "time": 1,
+      "call": 2,
+      "operator": "transport",
+      "elapsed": 0.02680530003271997,
+      "score": 65.50631578947369,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 30,
+        "dp_cells": 0,
+        "forecast_segments": 128,
+        "screening": 48
+      }
+    },
+    {
+      "time": 1,
+      "call": 2,
+      "operator": "transport",
+      "elapsed": 0.034423100063577294,
+      "score": 65.50631578947369,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 40,
+        "dp_cells": 0,
+        "forecast_segments": 192,
+        "screening": 72
+      }
+    },
+    {
+      "time": 1,
+      "call": 2,
+      "operator": "return",
+      "elapsed": 0.03579670004546642,
+      "score": 65.50631578947369,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 40,
+        "dp_cells": 0,
+        "forecast_segments": 192,
+        "screening": 72
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "fallback",
+      "elapsed": 0.005682699964381754,
+      "score": 62.353421052631575,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 7
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "seed",
+      "elapsed": 0.018877599970437586,
+      "score": 62.353421052631575,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 14,
+        "dp_cells": 0,
+        "forecast_segments": 48,
+        "screening": 32,
+        "schedule_candidates": 2,
+        "bound_nodes": 6,
+        "path_expanded": 3,
+        "path_generated": 1
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "transport",
+      "elapsed": 0.029910899931564927,
+      "score": 62.353421052631575,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 20,
+        "dp_cells": 0,
+        "forecast_segments": 96,
+        "screening": 64,
+        "schedule_candidates": 3,
+        "bound_nodes": 6,
+        "path_expanded": 3,
+        "path_generated": 1
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "transport",
+      "elapsed": 0.042642499902285635,
+      "score": 62.353421052631575,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 27,
+        "dp_cells": 0,
+        "forecast_segments": 144,
+        "screening": 96,
+        "schedule_candidates": 5,
+        "bound_nodes": 6,
+        "path_expanded": 6,
+        "path_generated": 2
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "transport",
+      "elapsed": 0.052652699989266694,
+      "score": 62.353421052631575,
+      "accepted": false,
+      "work": {
+        "evaluations": 5,
+        "rollout_segments": 34,
+        "dp_cells": 0,
+        "forecast_segments": 192,
+        "screening": 128,
+        "schedule_candidates": 7,
+        "bound_nodes": 6,
+        "path_expanded": 9,
+        "path_generated": 3
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "return",
+      "elapsed": 0.053492399980314076,
+      "score": 62.353421052631575,
+      "accepted": false,
+      "work": {
+        "evaluations": 5,
+        "rollout_segments": 34,
+        "dp_cells": 0,
+        "forecast_segments": 192,
+        "screening": 128,
+        "schedule_candidates": 7,
+        "bound_nodes": 6,
+        "path_expanded": 9,
+        "path_generated": 3
+      }
+    },
+    {
+      "time": 3,
+      "call": 4,
+      "operator": "fallback",
+      "elapsed": 0.004211199935525656,
+      "score": 60.81833333333333,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 7
+      }
+    },
+    {
+      "time": 3,
+      "call": 4,
+      "operator": "seed",
+      "elapsed": 0.012281099916435778,
+      "score": 60.81833333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 14,
+        "dp_cells": 0,
+        "forecast_segments": 50,
+        "screening": 32
+      }
+    },
+    {
+      "time": 3,
+      "call": 4,
+      "operator": "transport",
+      "elapsed": 0.022928199963644147,
+      "score": 60.81833333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 21,
+        "dp_cells": 0,
+        "forecast_segments": 100,
+        "screening": 64
+      }
+    },
+    {
+      "time": 3,
+      "call": 4,
+      "operator": "transport",
+      "elapsed": 0.030530399992130697,
+      "score": 60.81833333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 28,
+        "dp_cells": 0,
+        "forecast_segments": 150,
+        "screening": 96
+      }
+    },
+    {
+      "time": 3,
+      "call": 4,
+      "operator": "return",
+      "elapsed": 0.0313554999884218,
+      "score": 60.81833333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 28,
+        "dp_cells": 0,
+        "forecast_segments": 150,
+        "screening": 96
+      }
+    },
+    {
+      "time": 4,
+      "call": 5,
+      "operator": "fallback",
+      "elapsed": 0.0033988000359386206,
+      "score": 60.81833333333333,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 6
+      }
+    },
+    {
+      "time": 4,
+      "call": 5,
+      "operator": "seed",
+      "elapsed": 0.013261400046758354,
+      "score": 64.97999999999999,
+      "accepted": true,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 13,
+        "dp_cells": 0,
+        "forecast_segments": 48,
+        "screening": 32,
+        "schedule_candidates": 2,
+        "bound_nodes": 6,
+        "path_expanded": 3,
+        "path_generated": 1
+      }
+    },
+    {
+      "time": 4,
+      "call": 5,
+      "operator": "transport",
+      "elapsed": 0.020303400000557303,
+      "score": 64.97999999999999,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 19,
+        "dp_cells": 0,
+        "forecast_segments": 96,
+        "screening": 64,
+        "schedule_candidates": 3,
+        "bound_nodes": 6,
+        "path_expanded": 3,
+        "path_generated": 1
+      }
+    },
+    {
+      "time": 4,
+      "call": 5,
+      "operator": "transport",
+      "elapsed": 0.030262800049968064,
+      "score": 64.97999999999999,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 26,
+        "dp_cells": 0,
+        "forecast_segments": 144,
+        "screening": 96,
+        "schedule_candidates": 5,
+        "bound_nodes": 6,
+        "path_expanded": 6,
+        "path_generated": 2
+      }
+    },
+    {
+      "time": 4,
+      "call": 5,
+      "operator": "transport",
+      "elapsed": 0.042973099974915385,
+      "score": 64.97999999999999,
+      "accepted": false,
+      "work": {
+        "evaluations": 5,
+        "rollout_segments": 33,
+        "dp_cells": 0,
+        "forecast_segments": 192,
+        "screening": 128,
+        "schedule_candidates": 7,
+        "bound_nodes": 6,
+        "path_expanded": 9,
+        "path_generated": 3
+      }
+    },
+    {
+      "time": 4,
+      "call": 5,
+      "operator": "return",
+      "elapsed": 0.04401239997241646,
+      "score": 64.97999999999999,
+      "accepted": false,
+      "work": {
+        "evaluations": 5,
+        "rollout_segments": 33,
+        "dp_cells": 0,
+        "forecast_segments": 192,
+        "screening": 128,
+        "schedule_candidates": 7,
+        "bound_nodes": 6,
+        "path_expanded": 9,
+        "path_generated": 3
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "fallback",
+      "elapsed": 0.004177800030447543,
+      "score": 64.97999999999999,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 7
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "seed",
+      "elapsed": 0.0128456000238657,
+      "score": 64.97999999999999,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 14,
+        "dp_cells": 0,
+        "forecast_segments": 50,
+        "screening": 27
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "transport",
+      "elapsed": 0.019343100022524595,
+      "score": 64.97999999999999,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 21,
+        "dp_cells": 0,
+        "forecast_segments": 100,
+        "screening": 54
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "transport",
+      "elapsed": 0.028029299923218787,
+      "score": 64.97999999999999,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 28,
+        "dp_cells": 0,
+        "forecast_segments": 150,
+        "screening": 81
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "return",
+      "elapsed": 0.028946699923835695,
+      "score": 64.97999999999999,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 28,
+        "dp_cells": 0,
+        "forecast_segments": 150,
+        "screening": 81
+      }
+    },
+    {
+      "time": 6,
+      "call": 7,
+      "operator": "fallback",
+      "elapsed": 0.0032664999598637223,
+      "score": 64.97999999999999,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 6
+      }
+    },
+    {
+      "time": 6,
+      "call": 7,
+      "operator": "seed",
+      "elapsed": 0.01526619994547218,
+      "score": 67.475,
+      "accepted": true,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 13,
+        "dp_cells": 0,
+        "forecast_segments": 48,
+        "screening": 16,
+        "schedule_candidates": 2,
+        "bound_nodes": 6,
+        "path_expanded": 3,
+        "path_generated": 1
+      }
+    },
+    {
+      "time": 6,
+      "call": 7,
+      "operator": "transport",
+      "elapsed": 0.02334269997663796,
+      "score": 67.475,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 19,
+        "dp_cells": 0,
+        "forecast_segments": 96,
+        "screening": 32,
+        "schedule_candidates": 3,
+        "bound_nodes": 6,
+        "path_expanded": 3,
+        "path_generated": 1
+      }
+    },
+    {
+      "time": 6,
+      "call": 7,
+      "operator": "transport",
+      "elapsed": 0.03194230003282428,
+      "score": 67.475,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 26,
+        "dp_cells": 0,
+        "forecast_segments": 144,
+        "screening": 48,
+        "schedule_candidates": 5,
+        "bound_nodes": 6,
+        "path_expanded": 6,
+        "path_generated": 2
+      }
+    },
+    {
+      "time": 6,
+      "call": 7,
+      "operator": "transport",
+      "elapsed": 0.041331800050102174,
+      "score": 67.475,
+      "accepted": false,
+      "work": {
+        "evaluations": 5,
+        "rollout_segments": 33,
+        "dp_cells": 0,
+        "forecast_segments": 192,
+        "screening": 64,
+        "schedule_candidates": 7,
+        "bound_nodes": 6,
+        "path_expanded": 9,
+        "path_generated": 3
+      }
+    },
+    {
+      "time": 6,
+      "call": 7,
+      "operator": "return",
+      "elapsed": 0.042393999989144504,
+      "score": 67.475,
+      "accepted": false,
+      "work": {
+        "evaluations": 5,
+        "rollout_segments": 33,
+        "dp_cells": 0,
+        "forecast_segments": 192,
+        "screening": 64,
+        "schedule_candidates": 7,
+        "bound_nodes": 6,
+        "path_expanded": 9,
+        "path_generated": 3
+      }
+    },
+    {
+      "time": 7,
+      "call": 8,
+      "operator": "fallback",
+      "elapsed": 0.003792799892835319,
+      "score": 67.475,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 7
+      }
+    },
+    {
+      "time": 7,
+      "call": 8,
+      "operator": "seed",
+      "elapsed": 0.016211999929510057,
+      "score": 67.475,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 14,
+        "dp_cells": 0,
+        "forecast_segments": 50,
+        "screening": 8
+      }
+    },
+    {
+      "time": 7,
+      "call": 8,
+      "operator": "transport",
+      "elapsed": 0.025321499910205603,
+      "score": 67.475,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 21,
+        "dp_cells": 0,
+        "forecast_segments": 100,
+        "screening": 16
+      }
+    },
+    {
+      "time": 7,
+      "call": 8,
+      "operator": "transport",
+      "elapsed": 0.03282299998681992,
+      "score": 67.475,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 28,
+        "dp_cells": 0,
+        "forecast_segments": 150,
+        "screening": 24
+      }
+    },
+    {
+      "time": 7,
+      "call": 8,
+      "operator": "return",
+      "elapsed": 0.03429479990154505,
+      "score": 67.475,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 28,
+        "dp_cells": 0,
+        "forecast_segments": 150,
+        "screening": 24
+      }
+    },
+    {
+      "time": 8,
+      "call": 9,
+      "operator": "fallback",
+      "elapsed": 0.004635000019334257,
+      "score": 64.975,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 6
+      }
+    },
+    {
+      "time": 8,
+      "call": 9,
+      "operator": "seed",
+      "elapsed": 0.016524099977687,
+      "score": 64.975,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 12,
+        "dp_cells": 0,
+        "forecast_segments": 48,
+        "screening": 8
+      }
+    },
+    {
+      "time": 8,
+      "call": 9,
+      "operator": "transport",
+      "elapsed": 0.024762299959547818,
+      "score": 64.975,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 18,
+        "dp_cells": 0,
+        "forecast_segments": 96,
+        "screening": 16
+      }
+    },
+    {
+      "time": 8,
+      "call": 9,
+      "operator": "transport",
+      "elapsed": 0.0330991999944672,
+      "score": 64.975,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 24,
+        "dp_cells": 0,
+        "forecast_segments": 144,
+        "screening": 24
+      }
+    },
+    {
+      "time": 8,
+      "call": 9,
+      "operator": "return",
+      "elapsed": 0.034090799978002906,
+      "score": 64.975,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 24,
+        "dp_cells": 0,
+        "forecast_segments": 144,
+        "screening": 24
+      }
+    },
+    {
+      "time": 9,
+      "call": 10,
+      "operator": "fallback",
+      "elapsed": 0.004000300075858831,
+      "score": 67.47,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 6
+      }
+    },
+    {
+      "time": 9,
+      "call": 10,
+      "operator": "seed",
+      "elapsed": 0.01618830009829253,
+      "score": 67.47,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 12,
+        "dp_cells": 0,
+        "forecast_segments": 48,
+        "screening": 8
+      }
+    },
+    {
+      "time": 9,
+      "call": 10,
+      "operator": "transport",
+      "elapsed": 0.026143299997784197,
+      "score": 67.47,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 18,
+        "dp_cells": 0,
+        "forecast_segments": 96,
+        "screening": 16
+      }
+    },
+    {
+      "time": 9,
+      "call": 10,
+      "operator": "transport",
+      "elapsed": 0.03705630009062588,
+      "score": 67.47,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 24,
+        "dp_cells": 0,
+        "forecast_segments": 144,
+        "screening": 24
+      }
+    },
+    {
+      "time": 9,
+      "call": 10,
+      "operator": "return",
+      "elapsed": 0.03860900003928691,
+      "score": 67.47,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 24,
+        "dp_cells": 0,
+        "forecast_segments": 144,
+        "screening": 24
+      }
+    },
+    {
+      "time": 12,
+      "call": 11,
+      "operator": "fallback",
+      "elapsed": 0.013194800005294383,
+      "score": 67.47,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 6
+      }
+    },
+    {
+      "time": 12,
+      "call": 11,
+      "operator": "seed",
+      "elapsed": 0.024930500076152384,
+      "score": 67.47,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 12,
+        "dp_cells": 0,
+        "forecast_segments": 48,
+        "screening": 8
+      }
+    },
+    {
+      "time": 12,
+      "call": 11,
+      "operator": "transport",
+      "elapsed": 0.031133800046518445,
+      "score": 67.47,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 18,
+        "dp_cells": 0,
+        "forecast_segments": 96,
+        "screening": 16
+      }
+    },
+    {
+      "time": 12,
+      "call": 11,
+      "operator": "transport",
+      "elapsed": 0.03787600004579872,
+      "score": 67.47,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 24,
+        "dp_cells": 0,
+        "forecast_segments": 144,
+        "screening": 24
+      }
+    },
+    {
+      "time": 12,
+      "call": 11,
+      "operator": "return",
+      "elapsed": 0.038728500017896295,
+      "score": 67.47,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 24,
+        "dp_cells": 0,
+        "forecast_segments": 144,
+        "screening": 24
+      }
+    },
+    {
+      "time": 14,
+      "call": 12,
+      "operator": "fallback",
+      "elapsed": 0.007052100030705333,
+      "score": 67.47,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 6
+      }
+    },
+    {
+      "time": 14,
+      "call": 12,
+      "operator": "seed",
+      "elapsed": 0.016298700007610023,
+      "score": 67.47,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 12,
+        "dp_cells": 0,
+        "forecast_segments": 48,
+        "screening": 8
+      }
+    },
+    {
+      "time": 14,
+      "call": 12,
+      "operator": "transport",
+      "elapsed": 0.02260929998010397,
+      "score": 67.47,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 18,
+        "dp_cells": 0,
+        "forecast_segments": 96,
+        "screening": 16
+      }
+    },
+    {
+      "time": 14,
+      "call": 12,
+      "operator": "transport",
+      "elapsed": 0.029407499940134585,
+      "score": 67.47,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 24,
+        "dp_cells": 0,
+        "forecast_segments": 144,
+        "screening": 24
+      }
+    },
+    {
+      "time": 14,
+      "call": 12,
+      "operator": "return",
+      "elapsed": 0.030184400035068393,
+      "score": 67.47,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 24,
+        "dp_cells": 0,
+        "forecast_segments": 144,
+        "screening": 24
+      }
+    }
+  ],
+  "control_trace": []
+}

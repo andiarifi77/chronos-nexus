@@ -1,0 +1,3403 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "plan": {
+    "world_version": 10,
+    "generated_at": 0,
+    "assignments": [
+      {
+        "mission_id": "m003",
+        "spacecraft_id": "s",
+        "departure": 0,
+        "arrival": 2,
+        "route_ids": [
+          "ab"
+        ],
+        "cargo_type": "food",
+        "cargo_amount": 1
+      },
+      {
+        "mission_id": "m007",
+        "spacecraft_id": "s",
+        "departure": 3,
+        "arrival": 5,
+        "route_ids": [
+          "ab"
+        ],
+        "cargo_type": "food",
+        "cargo_amount": 1
+      },
+      {
+        "mission_id": "m011",
+        "spacecraft_id": "s",
+        "departure": 6,
+        "arrival": 8,
+        "route_ids": [
+          "ab"
+        ],
+        "cargo_type": "food",
+        "cargo_amount": 1
+      }
+    ],
+    "allocations": [
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 1,
+        "unmet": 0
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 1,
+        "unmet": 0
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 1,
+        "unmet": 0
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 1,
+        "scheduled": 0,
+        "unmet": 1
+      }
+    ],
+    "mission_schedule": [
+      {
+        "mission_id": "m000",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m001",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m002",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m003",
+        "status": "completed",
+        "reason": "delivered"
+      },
+      {
+        "mission_id": "m004",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m005",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m006",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m007",
+        "status": "completed",
+        "reason": "delivered"
+      },
+      {
+        "mission_id": "m008",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m009",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m010",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m011",
+        "status": "completed",
+        "reason": "delivered"
+      },
+      {
+        "mission_id": "m012",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m013",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m014",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m015",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m016",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m017",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m018",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m019",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m020",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m021",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m022",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m023",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m024",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m025",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m026",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m027",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m028",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m029",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m030",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m031",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m032",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m033",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m034",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m035",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m036",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m037",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m038",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m039",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m040",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m041",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m042",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m043",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m044",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m045",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m046",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m047",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m048",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m049",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m050",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m051",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m052",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m053",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m054",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m055",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m056",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m057",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m058",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m059",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m060",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m061",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m062",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m063",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m064",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m065",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m066",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m067",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m068",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m069",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m070",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m071",
+        "status": "failed",
+        "reason": "deadline expired"
+      }
+    ],
+    "construction": [],
+    "predicted_shortages": [],
+    "replanning": [
+      {
+        "event_id": "release:m000:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m001:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m002:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m003:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m004:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m005:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m006:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m007:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m008:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m009:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m010:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m011:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m012:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m013:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m014:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m015:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m016:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m017:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m018:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m019:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m020:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m021:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m022:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m023:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m024:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m025:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m026:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m027:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m028:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m029:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m030:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m031:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m032:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m033:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m034:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m035:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m036:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m037:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m038:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m039:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m040:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m041:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m042:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m043:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m044:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m045:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m046:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m047:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m048:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m049:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m050:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m051:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m052:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m053:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m054:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m055:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m056:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m057:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m058:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m059:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m060:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m061:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m062:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m063:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m064:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m065:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m066:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m067:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m068:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m069:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m070:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m071:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m003",
+          "m007",
+          "m011"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "delivery:m003:2",
+        "invalidated": [],
+        "retained": [
+          "m007",
+          "m011"
+        ],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (delivery)"
+      },
+      {
+        "event_id": "available:schedule:1:m003:s:2",
+        "invalidated": [],
+        "retained": [
+          "m007",
+          "m011"
+        ],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (ship_available)"
+      },
+      {
+        "event_id": "delivery:m007:5",
+        "invalidated": [],
+        "retained": [
+          "m011"
+        ],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (delivery)"
+      },
+      {
+        "event_id": "available:schedule:1:m007:s:5",
+        "invalidated": [],
+        "retained": [
+          "m011"
+        ],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (ship_available)"
+      },
+      {
+        "event_id": "delivery:m011:8",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (delivery)"
+      },
+      {
+        "event_id": "available:schedule:1:m011:s:8",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (ship_available)"
+      }
+    ],
+    "refueling": [],
+    "transport_requests": [],
+    "allocation_demands": [],
+    "jobs": [
+      {
+        "id": "schedule:1:m003:s",
+        "spacecraft_ids": [
+          "s"
+        ],
+        "cargo_assignments": {
+          "m003": "s"
+        },
+        "steps": [
+          {
+            "kind": "load",
+            "start": 0,
+            "end": 1,
+            "location": "a",
+            "route_id": null,
+            "fuel": {}
+          },
+          {
+            "kind": "travel",
+            "start": 1,
+            "end": 2,
+            "location": "a",
+            "route_id": "ab",
+            "fuel": {}
+          }
+        ],
+        "predecessors": [],
+        "fleet_id": null
+      },
+      {
+        "id": "schedule:1:m007:s",
+        "spacecraft_ids": [
+          "s"
+        ],
+        "cargo_assignments": {
+          "m007": "s"
+        },
+        "steps": [
+          {
+            "kind": "travel",
+            "start": 2,
+            "end": 3,
+            "location": "b",
+            "route_id": "ba",
+            "fuel": {}
+          },
+          {
+            "kind": "load",
+            "start": 3,
+            "end": 4,
+            "location": "a",
+            "route_id": null,
+            "fuel": {}
+          },
+          {
+            "kind": "travel",
+            "start": 4,
+            "end": 5,
+            "location": "a",
+            "route_id": "ab",
+            "fuel": {}
+          }
+        ],
+        "predecessors": [
+          "schedule:1:m003:s"
+        ],
+        "fleet_id": null
+      },
+      {
+        "id": "schedule:1:m011:s",
+        "spacecraft_ids": [
+          "s"
+        ],
+        "cargo_assignments": {
+          "m011": "s"
+        },
+        "steps": [
+          {
+            "kind": "travel",
+            "start": 5,
+            "end": 6,
+            "location": "b",
+            "route_id": "ba",
+            "fuel": {}
+          },
+          {
+            "kind": "load",
+            "start": 6,
+            "end": 7,
+            "location": "a",
+            "route_id": null,
+            "fuel": {}
+          },
+          {
+            "kind": "travel",
+            "start": 7,
+            "end": 8,
+            "location": "a",
+            "route_id": "ab",
+            "fuel": {}
+          }
+        ],
+        "predecessors": [
+          "schedule:1:m007:s"
+        ],
+        "fleet_id": null
+      }
+    ],
+    "cancel_jobs": [],
+    "infrastructure_decisions": []
+  },
+  "civilization_score": 56.30833333333334,
+  "statistics": {
+    "states_explored": {
+      "value": 141,
+      "unit": "states",
+      "reason": ""
+    },
+    "completed_missions": {
+      "value": 3,
+      "unit": "missions",
+      "reason": ""
+    },
+    "resources_delivered": {
+      "value": {
+        "food": 3.0,
+        "fuel": 0.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    },
+    "civilization_score": {
+      "value": 56.30833333333334,
+      "unit": "points",
+      "reason": ""
+    },
+    "average_replanning_seconds": {
+      "value": 0.1087114125257358,
+      "unit": "seconds_per_planning_call",
+      "reason": ""
+    },
+    "resource_waste": {
+      "value": {
+        "food": 0.0,
+        "fuel": 0.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    },
+    "fuel_consumed": {
+      "value": 0,
+      "unit": "fuel_units",
+      "reason": ""
+    },
+    "total_risk": {
+      "value": 0.0,
+      "unit": "risk_ship_minutes",
+      "reason": ""
+    },
+    "candidate_solutions_evaluated": {
+      "value": 2754,
+      "unit": "candidates",
+      "reason": ""
+    },
+    "search_space_reduction_percent": {
+      "value": null,
+      "unit": "percent",
+      "reason": "requires a paired search on the same observation with matching limits"
+    },
+    "transportation_cost": {
+      "value": 5.0,
+      "unit": "credits",
+      "reason": ""
+    },
+    "graph_nodes_explored": {
+      "value": 313,
+      "unit": "forward_and_heuristic_node_expansions",
+      "reason": ""
+    },
+    "failed_missions": {
+      "value": 69,
+      "unit": "missions",
+      "reason": ""
+    },
+    "population_survival_rate": {
+      "value": 1.0,
+      "unit": "fraction",
+      "reason": ""
+    },
+    "dynamic_events_handled": {
+      "value": 0,
+      "unit": "external_events",
+      "reason": ""
+    },
+    "execution_seconds": {
+      "value": 0.9348969999700785,
+      "unit": "simulation_seconds",
+      "reason": ""
+    },
+    "peak_memory_bytes": {
+      "value": 28196864,
+      "unit": "process_peak_resident_bytes",
+      "reason": ""
+    },
+    "distance_travelled": {
+      "value": 5.0,
+      "unit": "distance_units",
+      "reason": ""
+    },
+    "resource_shortages": {
+      "value": {
+        "food": 0.0,
+        "fuel": 0.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    }
+  },
+  "score_components": {
+    "survival": 1.0,
+    "resource_security": 1.0,
+    "economy": 0.0,
+    "science": 0.0,
+    "expansion": 0.0,
+    "mission_success": 0.06666666666666667,
+    "mission_failure": 0.9333333333333333,
+    "quality": 0.61,
+    "admitted_population": 200,
+    "deaths": 0,
+    "final_population": 200,
+    "construction_spent": 0,
+    "construction_remaining": 1000,
+    "completed_facilities": 0,
+    "final_strategic_importance": 3,
+    "local_evaluation_utility": 56.07309583609459
+  },
+  "accounting": {
+    "initial": {
+      "food": 300.0,
+      "fuel": 300.0
+    },
+    "introduced": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "produced": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "consumed": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "requested": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "shortage": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "waste": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "lost": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "delivered": {
+      "food": 3.0,
+      "fuel": 0.0
+    },
+    "materials": {
+      "food": 0.0,
+      "fuel": 0.0
+    }
+  },
+  "diagnostics": [
+    "Allocation is a priority-ordered, single-resource static flow relaxation; unmet demand includes requests without spacecraft assignments. Forecast rows are snapshots, not additive.",
+    "Hybrid/control acceptance uses a public nominal rollout with an optional reliability penalty, not expected nonlinear stochastic utility. Cooperative search budgets are not hard whole-run limits; trace score is not final realized score.",
+    "End-to-end process timing and budget compliance are reported in the adjacent .control.json file."
+  ],
+  "routing_statistics": {
+    "queries": 0,
+    "expanded": 0,
+    "generated": 0,
+    "edge_checks": 0,
+    "dominated": 0,
+    "infeasible": 0,
+    "truncated": 0,
+    "heuristic_nodes": 0,
+    "heuristic_edges": 0,
+    "prepared_edges": 0,
+    "incomplete_searches": 0
+  },
+  "allocation_statistics": {
+    "calls": 53,
+    "augmentations": 0,
+    "flow_nodes_expanded": 0,
+    "candidate_nodes": 0,
+    "candidate_edges": 0,
+    "reduced_calls": 0,
+    "requests": 0
+  },
+  "scheduling_statistics": {
+    "calls": 8,
+    "candidate_jobs": 2693,
+    "path_expanded": 295,
+    "path_generated": 141,
+    "incomplete_paths": 0,
+    "local_trials": 0,
+    "accepted_moves": 0,
+    "rollbacks": 0,
+    "replacements": 0,
+    "candidate_reductions": 0,
+    "heuristic_nodes": 18,
+    "heuristic_edges": 36,
+    "allocation_candidates": 0,
+    "bound_signature_edges": 0,
+    "bound_invalidations": 0,
+    "reused_bounds": 0,
+    "retention_checks": 0
+  },
+  "infrastructure_statistics": {
+    "candidates": 0,
+    "states": 0,
+    "trials": 0,
+    "improvements": 0,
+    "omitted": 0,
+    "dp_calls": 8,
+    "greedy_calls": 0
+  },
+  "replanning_statistics": {
+    "batches": 4,
+    "changes": 78,
+    "affected_decisions": 3,
+    "validations": 3,
+    "invalidated_jobs": 0,
+    "invalidated_legacy": 0,
+    "retained_jobs": 3,
+    "opportunity_candidates": 3,
+    "opportunity_omitted": 0,
+    "index_updates": 186,
+    "dependency_links_visited": 8
+  },
+  "hybrid_statistics": {
+    "calls": 8,
+    "facility_omissions": 0,
+    "screened_targets": 3734,
+    "target_omissions": 0,
+    "evaluated_plans": 53,
+    "trials": 45,
+    "transport_trials": 45,
+    "work_evaluations": 61,
+    "work_rollout_segments": 322,
+    "work_dp_cells": 0,
+    "work_forecast_segments": 1374,
+    "work_screening": 4264,
+    "work_schedule_candidates": 2693,
+    "work_bound_nodes": 18,
+    "work_path_expanded": 295,
+    "work_path_generated": 141,
+    "impossible_targets": 1035
+  },
+  "hybrid_trace": [
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "fallback",
+      "elapsed": 0.0033617999870330095,
+      "score": 54.99999999999999,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 3
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "seed",
+      "elapsed": 0.023852899903431535,
+      "score": 56.30833333333334,
+      "accepted": true,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 10,
+        "dp_cells": 0,
+        "forecast_segments": 24,
+        "screening": 82,
+        "schedule_candidates": 72,
+        "bound_nodes": 6,
+        "path_expanded": 11,
+        "path_generated": 5
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.0459484999300912,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 17,
+        "dp_cells": 0,
+        "forecast_segments": 48,
+        "screening": 164,
+        "schedule_candidates": 144,
+        "bound_nodes": 6,
+        "path_expanded": 22,
+        "path_generated": 10
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.06933059997390956,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 24,
+        "dp_cells": 0,
+        "forecast_segments": 72,
+        "screening": 246,
+        "schedule_candidates": 216,
+        "bound_nodes": 6,
+        "path_expanded": 33,
+        "path_generated": 15
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.09240079997107387,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 5,
+        "rollout_segments": 31,
+        "dp_cells": 0,
+        "forecast_segments": 96,
+        "screening": 328,
+        "schedule_candidates": 288,
+        "bound_nodes": 6,
+        "path_expanded": 44,
+        "path_generated": 20
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.11387309990823269,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 6,
+        "rollout_segments": 38,
+        "dp_cells": 0,
+        "forecast_segments": 120,
+        "screening": 410,
+        "schedule_candidates": 360,
+        "bound_nodes": 6,
+        "path_expanded": 55,
+        "path_generated": 25
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.13846779998857528,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 7,
+        "rollout_segments": 45,
+        "dp_cells": 0,
+        "forecast_segments": 144,
+        "screening": 492,
+        "schedule_candidates": 432,
+        "bound_nodes": 6,
+        "path_expanded": 66,
+        "path_generated": 30
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.15597179997712374,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 8,
+        "rollout_segments": 52,
+        "dp_cells": 0,
+        "forecast_segments": 168,
+        "screening": 574,
+        "schedule_candidates": 504,
+        "bound_nodes": 6,
+        "path_expanded": 77,
+        "path_generated": 35
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.17697759997099638,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 9,
+        "rollout_segments": 59,
+        "dp_cells": 0,
+        "forecast_segments": 192,
+        "screening": 656,
+        "schedule_candidates": 576,
+        "bound_nodes": 6,
+        "path_expanded": 88,
+        "path_generated": 40
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.19302229990717024,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 10,
+        "rollout_segments": 66,
+        "dp_cells": 0,
+        "forecast_segments": 216,
+        "screening": 738,
+        "schedule_candidates": 648,
+        "bound_nodes": 6,
+        "path_expanded": 99,
+        "path_generated": 45
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.21010279993060976,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 11,
+        "rollout_segments": 73,
+        "dp_cells": 0,
+        "forecast_segments": 240,
+        "screening": 820,
+        "schedule_candidates": 719,
+        "bound_nodes": 6,
+        "path_expanded": 110,
+        "path_generated": 50
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.22818969993386418,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 12,
+        "rollout_segments": 80,
+        "dp_cells": 0,
+        "forecast_segments": 264,
+        "screening": 902,
+        "schedule_candidates": 790,
+        "bound_nodes": 6,
+        "path_expanded": 121,
+        "path_generated": 55
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.24569419992621988,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 13,
+        "rollout_segments": 87,
+        "dp_cells": 0,
+        "forecast_segments": 288,
+        "screening": 984,
+        "schedule_candidates": 861,
+        "bound_nodes": 6,
+        "path_expanded": 132,
+        "path_generated": 60
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.2634220999898389,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 14,
+        "rollout_segments": 94,
+        "dp_cells": 0,
+        "forecast_segments": 312,
+        "screening": 1066,
+        "schedule_candidates": 933,
+        "bound_nodes": 6,
+        "path_expanded": 143,
+        "path_generated": 65
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "return",
+      "elapsed": 0.26489699992816895,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 14,
+        "rollout_segments": 94,
+        "dp_cells": 0,
+        "forecast_segments": 312,
+        "screening": 1066,
+        "schedule_candidates": 933,
+        "bound_nodes": 6,
+        "path_expanded": 143,
+        "path_generated": 65
+      }
+    },
+    {
+      "time": 1,
+      "call": 2,
+      "operator": "fallback",
+      "elapsed": 0.00271140004042536,
+      "score": 56.30833333333334,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 7
+      }
+    },
+    {
+      "time": 1,
+      "call": 2,
+      "operator": "seed",
+      "elapsed": 0.008756599971093237,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 14,
+        "dp_cells": 0,
+        "forecast_segments": 38,
+        "screening": 79
+      }
+    },
+    {
+      "time": 1,
+      "call": 2,
+      "operator": "transport",
+      "elapsed": 0.013985899975523353,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 21,
+        "dp_cells": 0,
+        "forecast_segments": 76,
+        "screening": 158
+      }
+    },
+    {
+      "time": 1,
+      "call": 2,
+      "operator": "transport",
+      "elapsed": 0.020104900002479553,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 28,
+        "dp_cells": 0,
+        "forecast_segments": 114,
+        "screening": 237
+      }
+    },
+    {
+      "time": 1,
+      "call": 2,
+      "operator": "return",
+      "elapsed": 0.020961200003512204,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 28,
+        "dp_cells": 0,
+        "forecast_segments": 114,
+        "screening": 237
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "fallback",
+      "elapsed": 0.005606899969279766,
+      "score": 56.30833333333334,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 6
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "seed",
+      "elapsed": 0.020147299976088107,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 12,
+        "dp_cells": 0,
+        "forecast_segments": 24,
+        "screening": 81,
+        "schedule_candidates": 71,
+        "bound_nodes": 6,
+        "path_expanded": 8,
+        "path_generated": 4
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "transport",
+      "elapsed": 0.04157839994877577,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 18,
+        "dp_cells": 0,
+        "forecast_segments": 48,
+        "screening": 162,
+        "schedule_candidates": 142,
+        "bound_nodes": 6,
+        "path_expanded": 16,
+        "path_generated": 8
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "transport",
+      "elapsed": 0.0631883000023663,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 24,
+        "dp_cells": 0,
+        "forecast_segments": 72,
+        "screening": 243,
+        "schedule_candidates": 213,
+        "bound_nodes": 6,
+        "path_expanded": 24,
+        "path_generated": 12
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "transport",
+      "elapsed": 0.08300310000777245,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 5,
+        "rollout_segments": 30,
+        "dp_cells": 0,
+        "forecast_segments": 96,
+        "screening": 324,
+        "schedule_candidates": 284,
+        "bound_nodes": 6,
+        "path_expanded": 32,
+        "path_generated": 16
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "transport",
+      "elapsed": 0.10282219992950559,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 6,
+        "rollout_segments": 36,
+        "dp_cells": 0,
+        "forecast_segments": 120,
+        "screening": 405,
+        "schedule_candidates": 355,
+        "bound_nodes": 6,
+        "path_expanded": 40,
+        "path_generated": 20
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "transport",
+      "elapsed": 0.11923650000244379,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 7,
+        "rollout_segments": 42,
+        "dp_cells": 0,
+        "forecast_segments": 144,
+        "screening": 486,
+        "schedule_candidates": 426,
+        "bound_nodes": 6,
+        "path_expanded": 48,
+        "path_generated": 24
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "transport",
+      "elapsed": 0.14208459993824363,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 8,
+        "rollout_segments": 48,
+        "dp_cells": 0,
+        "forecast_segments": 168,
+        "screening": 567,
+        "schedule_candidates": 497,
+        "bound_nodes": 6,
+        "path_expanded": 56,
+        "path_generated": 28
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "transport",
+      "elapsed": 0.1566449999809265,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 9,
+        "rollout_segments": 54,
+        "dp_cells": 0,
+        "forecast_segments": 192,
+        "screening": 648,
+        "schedule_candidates": 568,
+        "bound_nodes": 6,
+        "path_expanded": 64,
+        "path_generated": 32
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "transport",
+      "elapsed": 0.17652300000190735,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 10,
+        "rollout_segments": 60,
+        "dp_cells": 0,
+        "forecast_segments": 216,
+        "screening": 729,
+        "schedule_candidates": 639,
+        "bound_nodes": 6,
+        "path_expanded": 72,
+        "path_generated": 36
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "transport",
+      "elapsed": 0.19538259995169938,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 11,
+        "rollout_segments": 66,
+        "dp_cells": 0,
+        "forecast_segments": 240,
+        "screening": 810,
+        "schedule_candidates": 709,
+        "bound_nodes": 6,
+        "path_expanded": 80,
+        "path_generated": 40
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "transport",
+      "elapsed": 0.21178649994544685,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 12,
+        "rollout_segments": 72,
+        "dp_cells": 0,
+        "forecast_segments": 264,
+        "screening": 891,
+        "schedule_candidates": 779,
+        "bound_nodes": 6,
+        "path_expanded": 88,
+        "path_generated": 44
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "transport",
+      "elapsed": 0.23781349998898804,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 13,
+        "rollout_segments": 78,
+        "dp_cells": 0,
+        "forecast_segments": 288,
+        "screening": 972,
+        "schedule_candidates": 850,
+        "bound_nodes": 6,
+        "path_expanded": 96,
+        "path_generated": 48
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "transport",
+      "elapsed": 0.2535898999776691,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 14,
+        "rollout_segments": 84,
+        "dp_cells": 0,
+        "forecast_segments": 312,
+        "screening": 1053,
+        "schedule_candidates": 921,
+        "bound_nodes": 6,
+        "path_expanded": 104,
+        "path_generated": 52
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "return",
+      "elapsed": 0.2542700000340119,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 14,
+        "rollout_segments": 84,
+        "dp_cells": 0,
+        "forecast_segments": 312,
+        "screening": 1053,
+        "schedule_candidates": 921,
+        "bound_nodes": 6,
+        "path_expanded": 104,
+        "path_generated": 52
+      }
+    },
+    {
+      "time": 3,
+      "call": 4,
+      "operator": "fallback",
+      "elapsed": 0.002410299959592521,
+      "score": 56.30833333333334,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 5
+      }
+    },
+    {
+      "time": 3,
+      "call": 4,
+      "operator": "seed",
+      "elapsed": 0.008711599977687001,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 10,
+        "dp_cells": 0,
+        "forecast_segments": 32,
+        "screening": 79
+      }
+    },
+    {
+      "time": 3,
+      "call": 4,
+      "operator": "transport",
+      "elapsed": 0.01563249994069338,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 15,
+        "dp_cells": 0,
+        "forecast_segments": 64,
+        "screening": 158
+      }
+    },
+    {
+      "time": 3,
+      "call": 4,
+      "operator": "transport",
+      "elapsed": 0.02691520005464554,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 20,
+        "dp_cells": 0,
+        "forecast_segments": 96,
+        "screening": 237
+      }
+    },
+    {
+      "time": 3,
+      "call": 4,
+      "operator": "return",
+      "elapsed": 0.02802159998100251,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 20,
+        "dp_cells": 0,
+        "forecast_segments": 96,
+        "screening": 237
+      }
+    },
+    {
+      "time": 4,
+      "call": 5,
+      "operator": "fallback",
+      "elapsed": 0.0028164000250399113,
+      "score": 56.30833333333334,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 5
+      }
+    },
+    {
+      "time": 4,
+      "call": 5,
+      "operator": "seed",
+      "elapsed": 0.008206199971027672,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 10,
+        "dp_cells": 0,
+        "forecast_segments": 32,
+        "screening": 79
+      }
+    },
+    {
+      "time": 4,
+      "call": 5,
+      "operator": "transport",
+      "elapsed": 0.014370399992913008,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 15,
+        "dp_cells": 0,
+        "forecast_segments": 64,
+        "screening": 158
+      }
+    },
+    {
+      "time": 4,
+      "call": 5,
+      "operator": "transport",
+      "elapsed": 0.020143099944107234,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 20,
+        "dp_cells": 0,
+        "forecast_segments": 96,
+        "screening": 237
+      }
+    },
+    {
+      "time": 4,
+      "call": 5,
+      "operator": "return",
+      "elapsed": 0.021090999944135547,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 20,
+        "dp_cells": 0,
+        "forecast_segments": 96,
+        "screening": 237
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "fallback",
+      "elapsed": 0.006278199958615005,
+      "score": 56.30833333333334,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 4
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "seed",
+      "elapsed": 0.020088799996301532,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 8,
+        "dp_cells": 0,
+        "forecast_segments": 24,
+        "screening": 80,
+        "schedule_candidates": 70,
+        "bound_nodes": 6,
+        "path_expanded": 4,
+        "path_generated": 2
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "transport",
+      "elapsed": 0.03663460002280772,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 12,
+        "dp_cells": 0,
+        "forecast_segments": 48,
+        "screening": 160,
+        "schedule_candidates": 140,
+        "bound_nodes": 6,
+        "path_expanded": 8,
+        "path_generated": 4
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "transport",
+      "elapsed": 0.05469799996353686,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 16,
+        "dp_cells": 0,
+        "forecast_segments": 72,
+        "screening": 240,
+        "schedule_candidates": 210,
+        "bound_nodes": 6,
+        "path_expanded": 12,
+        "path_generated": 6
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "transport",
+      "elapsed": 0.06971499999053776,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 5,
+        "rollout_segments": 20,
+        "dp_cells": 0,
+        "forecast_segments": 96,
+        "screening": 320,
+        "schedule_candidates": 280,
+        "bound_nodes": 6,
+        "path_expanded": 16,
+        "path_generated": 8
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "transport",
+      "elapsed": 0.08223149995319545,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 6,
+        "rollout_segments": 24,
+        "dp_cells": 0,
+        "forecast_segments": 120,
+        "screening": 400,
+        "schedule_candidates": 350,
+        "bound_nodes": 6,
+        "path_expanded": 20,
+        "path_generated": 10
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "transport",
+      "elapsed": 0.10186739999335259,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 7,
+        "rollout_segments": 28,
+        "dp_cells": 0,
+        "forecast_segments": 144,
+        "screening": 480,
+        "schedule_candidates": 420,
+        "bound_nodes": 6,
+        "path_expanded": 24,
+        "path_generated": 12
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "transport",
+      "elapsed": 0.11687050003092736,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 8,
+        "rollout_segments": 32,
+        "dp_cells": 0,
+        "forecast_segments": 168,
+        "screening": 560,
+        "schedule_candidates": 490,
+        "bound_nodes": 6,
+        "path_expanded": 28,
+        "path_generated": 14
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "transport",
+      "elapsed": 0.1286227999953553,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 9,
+        "rollout_segments": 36,
+        "dp_cells": 0,
+        "forecast_segments": 192,
+        "screening": 640,
+        "schedule_candidates": 560,
+        "bound_nodes": 6,
+        "path_expanded": 32,
+        "path_generated": 16
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "transport",
+      "elapsed": 0.14189560001250356,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 10,
+        "rollout_segments": 40,
+        "dp_cells": 0,
+        "forecast_segments": 216,
+        "screening": 720,
+        "schedule_candidates": 630,
+        "bound_nodes": 6,
+        "path_expanded": 36,
+        "path_generated": 18
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "transport",
+      "elapsed": 0.15576039999723434,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 11,
+        "rollout_segments": 44,
+        "dp_cells": 0,
+        "forecast_segments": 240,
+        "screening": 800,
+        "schedule_candidates": 699,
+        "bound_nodes": 6,
+        "path_expanded": 40,
+        "path_generated": 20
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "transport",
+      "elapsed": 0.16733690002001822,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 12,
+        "rollout_segments": 48,
+        "dp_cells": 0,
+        "forecast_segments": 264,
+        "screening": 880,
+        "schedule_candidates": 769,
+        "bound_nodes": 6,
+        "path_expanded": 44,
+        "path_generated": 22
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "transport",
+      "elapsed": 0.1785635999403894,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 13,
+        "rollout_segments": 52,
+        "dp_cells": 0,
+        "forecast_segments": 288,
+        "screening": 960,
+        "schedule_candidates": 839,
+        "bound_nodes": 6,
+        "path_expanded": 48,
+        "path_generated": 24
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "return",
+      "elapsed": 0.17917509994003922,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 13,
+        "rollout_segments": 52,
+        "dp_cells": 0,
+        "forecast_segments": 288,
+        "screening": 960,
+        "schedule_candidates": 839,
+        "bound_nodes": 6,
+        "path_expanded": 48,
+        "path_generated": 24
+      }
+    },
+    {
+      "time": 6,
+      "call": 7,
+      "operator": "fallback",
+      "elapsed": 0.0029281999450176954,
+      "score": 56.30833333333334,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 3
+      }
+    },
+    {
+      "time": 6,
+      "call": 7,
+      "operator": "seed",
+      "elapsed": 0.009542700019665062,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 6,
+        "dp_cells": 0,
+        "forecast_segments": 26,
+        "screening": 79
+      }
+    },
+    {
+      "time": 6,
+      "call": 7,
+      "operator": "transport",
+      "elapsed": 0.014580199960619211,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 9,
+        "dp_cells": 0,
+        "forecast_segments": 52,
+        "screening": 158
+      }
+    },
+    {
+      "time": 6,
+      "call": 7,
+      "operator": "transport",
+      "elapsed": 0.019652799936011434,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 12,
+        "dp_cells": 0,
+        "forecast_segments": 78,
+        "screening": 237
+      }
+    },
+    {
+      "time": 6,
+      "call": 7,
+      "operator": "return",
+      "elapsed": 0.02018499991390854,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 12,
+        "dp_cells": 0,
+        "forecast_segments": 78,
+        "screening": 237
+      }
+    },
+    {
+      "time": 7,
+      "call": 8,
+      "operator": "fallback",
+      "elapsed": 0.0021513999672606587,
+      "score": 56.30833333333334,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 3
+      }
+    },
+    {
+      "time": 7,
+      "call": 8,
+      "operator": "seed",
+      "elapsed": 0.007305099978111684,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 6,
+        "dp_cells": 0,
+        "forecast_segments": 26,
+        "screening": 79
+      }
+    },
+    {
+      "time": 7,
+      "call": 8,
+      "operator": "transport",
+      "elapsed": 0.011469700024463236,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 9,
+        "dp_cells": 0,
+        "forecast_segments": 52,
+        "screening": 158
+      }
+    },
+    {
+      "time": 7,
+      "call": 8,
+      "operator": "transport",
+      "elapsed": 0.015520600019954145,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 12,
+        "dp_cells": 0,
+        "forecast_segments": 78,
+        "screening": 237
+      }
+    },
+    {
+      "time": 7,
+      "call": 8,
+      "operator": "return",
+      "elapsed": 0.016047799959778786,
+      "score": 56.30833333333334,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 12,
+        "dp_cells": 0,
+        "forecast_segments": 78,
+        "screening": 237
+      }
+    }
+  ],
+  "uncertainty_statistics": {
+    "route_trials": 5,
+    "route_failures": 0,
+    "spacecraft_trials": 5,
+    "spacecraft_failures": 0,
+    "traversals": 5
+  },
+  "control_statistics": {
+    "work_evaluations": 61,
+    "work_rollout_segments": 322,
+    "work_dp_cells": 0,
+    "work_forecast_segments": 1374,
+    "work_screening": 4264,
+    "work_schedule_candidates": 2693,
+    "work_bound_nodes": 18,
+    "work_path_expanded": 295,
+    "work_path_generated": 141
+  },
+  "control_trace": [],
+  "runtime_statistics": {
+    "elapsed_seconds": 1.9529398999875411,
+    "memory_limit_bytes": 536870912,
+    "time_limit_seconds": 30.0,
+    "observed_simulation_time": 8,
+    "worker_peak_resident_bytes": 28196864,
+    "requested_horizon": 8
+  }
+}

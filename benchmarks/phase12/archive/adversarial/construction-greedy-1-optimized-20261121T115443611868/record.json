@@ -1,0 +1,195 @@
+{
+  "case": "construction",
+  "policy": "greedy",
+  "repeat": 1,
+  "revision": "optimized",
+  "group": "adversarial",
+  "command": [
+    "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+    "-m",
+    "chronos_nexus",
+    "simulate",
+    "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase12\\cases\\construction.json",
+    "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\benchmarks\\phase12\\adversarial\\construction-greedy-1-optimized\\result.json",
+    "--limits",
+    "process",
+    "--horizon",
+    "10",
+    "--planning-horizon",
+    "120",
+    "--run-seconds",
+    "30",
+    "--planning-seconds",
+    "0.5",
+    "--memory-mib",
+    "512",
+    "--outcome-seed",
+    "3202",
+    "--planner-seed",
+    "4202",
+    "--scheduler",
+    "greedy",
+    "--uncertainty",
+    "off",
+    "--infrastructure",
+    "auto",
+    "--allocation",
+    "flow"
+  ],
+  "cwd": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA",
+  "source_sha256": "f7e715ccf1ad503a99c1d42486cfbd770ed368fd4265b38742c1609c6f7af713",
+  "input": {
+    "sha256": "f60f487e9a88a1ab990f92b921dd9f20359cf24cca90f84c2233a4249a262f64"
+  },
+  "run_seconds": 30,
+  "planning_seconds": 0.5,
+  "memory_mib": 512,
+  "horizon": 10,
+  "planning_horizon": 120,
+  "world_seed": null,
+  "event_seed": null,
+  "outcome_seed": 3202,
+  "planner_seed": 4202,
+  "started_utc": "2026-11-21T10:36:50.208346+00:00",
+  "exit_code": 124,
+  "process_seconds": 1091.8476989000337,
+  "control": {
+    "mode": "process",
+    "time_limit_seconds": 30.0,
+    "memory_limit_bytes": 536870912,
+    "scope": "CLI entry through result publication; child startup, input and output included",
+    "outcome_stream_version": 2,
+    "outcome_seed": 3202,
+    "planner_seed": 4202,
+    "peak_worker_tree_commit_bytes": 15986688,
+    "kernel_memory_limit": "Windows job committed bytes",
+    "hard_worker_termination": true,
+    "validated_checkpoint": false,
+    "status": "resource_limit",
+    "reason": "independent wall-time watchdog",
+    "elapsed_seconds": 1091.0978054000298,
+    "sampled_peak_tree_resident_bytes": 56635392,
+    "time_budget_met": false,
+    "sampled_resident_budget_met": true,
+    "output_bytes": 3815,
+    "score": null,
+    "local_evaluation_utility": null
+  },
+  "failure_reason": "independent wall-time watchdog",
+  "attempt_status": "error",
+  "status": "resource_limit",
+  "observed_time": null,
+  "statistics": {
+    "states_explored": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "completed_missions": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "resources_delivered": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "civilization_score": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "average_replanning_seconds": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "resource_waste": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "fuel_consumed": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "total_risk": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "candidate_solutions_evaluated": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "search_space_reduction_percent": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "transportation_cost": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "graph_nodes_explored": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "failed_missions": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "population_survival_rate": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "dynamic_events_handled": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "execution_seconds": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "peak_memory_bytes": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "distance_travelled": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "resource_shortages": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    }
+  },
+  "score_components": {},
+  "diagnostics": [
+    "Resource limit during loading: independent wall-time watchdog. No world feasibility or final score is certified."
+  ],
+  "counters": {
+    "routing_statistics": {},
+    "allocation_statistics": {},
+    "scheduling_statistics": {},
+    "infrastructure_statistics": {},
+    "replanning_statistics": {},
+    "hybrid_statistics": {},
+    "control_statistics": {},
+    "uncertainty_statistics": {}
+  },
+  "hybrid_trace": [],
+  "control_trace": []
+}

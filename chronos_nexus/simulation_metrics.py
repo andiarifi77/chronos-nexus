@@ -1,8 +1,27 @@
 """Measured outcomes and the provisional A9 scoring formula."""
 
 import sys
+from fractions import Fraction as F
 
-from .output import Allocation, Metric, MissionStatus, Plan, Result, METRIC_NAMES
+from .output import Allocation, Metric, MissionStatus, Plan, Result, METRIC_NAMES, HybridTrace
+
+
+def mission_weight(mission):
+    """Normalize only after multiplying finite decimal mission weights exactly."""
+    return F(str(mission.priority))*F(str(mission.importance))
+
+
+def resource_total(row, resources, scales):
+    return sum((F(q)*F(str(resources[r].importance))/F(str(scales.resource_units[r]))
+                for r,q in row.items()),F(0))
+
+
+def score_formula(survival, security, economy, science, expansion, success,
+                  cost, waste, failure, risk, energy):
+    """Shared A9 weights; inputs for penalties are already normalized."""
+    clip = lambda x: float(min(1, max(0, x)))
+    quality = .35*survival + .25*security + .1*economy + .1*science + .05*expansion + .15*success
+    return quality, 100*(quality-.05*clip(cost)-.03*clip(waste)-.05*failure-.04*clip(risk)-.03*clip(energy))
 
 
 def peak_memory_bytes():
@@ -34,16 +53,15 @@ def make_result(sim, elapsed, planner):
     rows, scales = sim.ledger.rows, sim.config.score_scales
     clip = lambda x: min(1., max(0., float(x)))
     def weighted(row):
-        return sum(float(rows[row][r]) * sim.resources[r].importance / scales.resource_units[r]
-                   for r in sim.resources)
+        return resource_total(rows[row],sim.resources,scales)
     survival = 1 - sim.ledger.deaths / sim.ledger.admitted if sim.ledger.admitted else 1.
     demand = weighted("requested")
-    security = 1 - weighted("shortage") / demand if demand else 1.
+    security = float(1 - weighted("shortage") / demand) if demand else 1.
     due = [m for m in sim.missions.values() if m.deadline <= sim.time and m.id not in sim.generated_missions]
-    weight = lambda m: m.priority * m.importance
+    weight = mission_weight
     total = sum(weight(m) for m in due)
-    success = sum(weight(m) for m in due if sim.status[m.id] == "completed") / total if total else 1.
-    failure = sum(weight(m) for m in due if sim.status[m.id] != "completed") / total if total else 0.
+    success = float(sum(weight(m) for m in due if sim.status[m.id] == "completed") / total) if total else 1.
+    failure = float(sum(weight(m) for m in due if sim.status[m.id] != "completed") / total) if total else 0.
     economy = clip((sim._economy() - sim._initial_economy) / scales.economy)
     science = clip((sum(v.technology for v in sim.sites.values()) - sim._initial_science) / scales.science)
     supplied = sum(bool(sim.sites[v].model.startup_bundle) and
@@ -51,10 +69,10 @@ def make_result(sim, elapsed, planner):
                    for v in sim.discovered)
     expansion = supplied / len(sim.discovered) if sim.discovered else 0.
     transport = sim.operating_cost + sim.fuel_burned * scales.fuel_credit_price
-    quality = .35*survival + .25*security + .1*economy + .1*science + .05*expansion + .15*success
-    score = 100*(quality - .05*clip(transport/scales.cost) - .03*clip(weighted("waste")/scales.waste)
-                 - .05*failure - .04*clip(sim.risk/scales.risk) - .03*clip(rows["consumed"].get("energy",0)/scales.energy))
-    stats = {k: Metric(None, "not_measured", "not implemented in this phase") for k in METRIC_NAMES}
+    quality, score = score_formula(survival, security, economy, science, expansion, success,
+        transport/scales.cost, weighted("waste")/F(str(scales.waste)), failure,
+        sim.risk/scales.risk, rows["consumed"].get("energy",0)/F(str(scales.energy)))
+    stats = {k: Metric(None, "not_measured", "not collected for this run") for k in METRIC_NAMES}
     def metric(k,v,unit): stats[k] = Metric(v,unit)
     metric("civilization_score",score,"points")
     metric("population_survival_rate",survival,"fraction")
@@ -68,15 +86,15 @@ def make_result(sim, elapsed, planner):
     metric("total_risk",sim.risk,"risk_ship_minutes")
     if hasattr(planner,"graph_nodes"):
         metric("graph_nodes_explored",planner.graph_nodes,"forward_and_heuristic_node_expansions")
-    for name,attr in (("candidate_solutions_evaluated","candidates"),("states_explored","states")):
-        if hasattr(planner,attr): metric(name,getattr(planner,attr),"candidates")
+    for name,attr,unit in (("candidate_solutions_evaluated","candidates","candidates"),("states_explored","states","states")):
+        if hasattr(planner,attr): metric(name,getattr(planner,attr),unit)
     metric("dynamic_events_handled",sim.events_handled,"external_events")
     if sim.replan_seconds:
         metric("average_replanning_seconds",sum(sim.replan_seconds)/len(sim.replan_seconds),"seconds_per_planning_call")
     metric("execution_seconds",elapsed,"simulation_seconds")
     memory = peak_memory_bytes()
     if memory is not None: metric("peak_memory_bytes",memory,"process_peak_resident_bytes")
-    stats["search_space_reduction_percent"] = Metric(None,"percent","no comparable unpruned run in Phase 4")
+    stats["search_space_reduction_percent"] = Metric(None,"percent","requires a paired search on the same observation with matching limits")
     departed = {event[2] for event in sim.audit if event[1] == "departure"}
     scheduled = {mid for j,_ in sim.scheduling.pending.values() for mid in j.cargo_assignments}
     assignments = {a.mission_id:a for a in sim.history if a.mission_id in departed or a.mission_id in sim.pending or a.mission_id in scheduled}
@@ -108,8 +126,17 @@ def make_result(sim, elapsed, planner):
             diagnostics += ("Allocation candidate limits omitted options; unmet demand is not proof of infeasibility.",)
     if getattr(planner,"scheduling_statistics",{}).get("incomplete_paths",0):
         diagnostics += ("Scheduling path limits discarded alternatives; missing schedules do not prove infeasibility.",)
+    if hasattr(planner, "hybrid_statistics"):
+        diagnostics += ("Hybrid/control acceptance uses a public nominal rollout with an optional reliability penalty, not expected nonlinear stochastic utility. "
+                        "Cooperative search budgets are not hard whole-run limits; trace score is not final realized score.",)
     return Result(1,"completed",plan,score,stats,components,
                   {name:{r:float(q) for r,q in row.items()} for name,row in rows.items()},diagnostics,
                   dict(getattr(planner,"routing_stats",{})),dict(getattr(planner,"allocation_statistics",{})),
                   dict(getattr(planner,"scheduling_statistics",{})),
-                  dict(getattr(planner,"infrastructure_statistics",{})))
+                  dict(getattr(planner,"infrastructure_statistics",{})),
+                  dict(sim.repair.statistics,index_updates=sim.repair.index.updates,
+                       dependency_links_visited=sim.repair.index.links_visited),
+                  dict(getattr(planner,"hybrid_statistics",{})),
+                  tuple(HybridTrace(**row) for row in getattr(planner,"hybrid_trace",())),
+                  dict(sim._outcomes.statistics),dict(getattr(planner,"control_statistics",{})),
+                  tuple(getattr(planner,"control_trace",())))

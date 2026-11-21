@@ -55,6 +55,11 @@ class Observation:
     building_facilities: tuple = ()  # (public facility definition, completion minute)
     consumption_basis: tuple = ()  # (site, resource, per-person rate, fixed adjustment)
     resource_scales: tuple = ()
+    active_progress: tuple = ()  # (job, step index, in_step, loaded), no sampled duration
+    unavailable_ships: frozenset[str] = frozenset()
+    observed_changes: tuple = ()
+    reconsider_jobs: frozenset[str] = frozenset()
+    scoring: object = None  # detached revealed history/configuration for nominal evaluation
     # No event queue, outcome seed, RNG, sampled duration, or actual future arrival.
 
 

@@ -6,7 +6,6 @@ from dataclasses import dataclass, replace
 from fractions import Fraction as F
 import heapq
 from math import ceil
-import random
 from time import perf_counter
 
 from .accounting import Ledger, Site
@@ -32,7 +31,7 @@ class Trip:
 
 
 class Simulator:
-    def __init__(self, scenario, *, private_events=None, outcome_seed=0):
+    def __init__(self, scenario, *, private_events=None, outcome_seed=0, replanning_mode="incremental"):
         scenario.validate()
         self.config = deepcopy(scenario.configuration)
         self.resources = {r.id: r for r in scenario.resources}
@@ -48,7 +47,8 @@ class Simulator:
         self.missions, self.status, self.reasons = {}, {}, {}
         self.queue, self._serial = [], 0
         self.time, self.version = 0, 0
-        self._rng = random.Random(outcome_seed)
+        from .uncertainty import OutcomeStreams
+        self._outcomes = OutcomeStreams(outcome_seed)
         self.reservations = Reservations()
         self.pending, self.trips = {}, {}
         self.scheduling = ScheduleExecution(self)
@@ -77,6 +77,8 @@ class Simulator:
         self.events_handled = 0
         self.replan_seconds = []
         self._has_run = False
+        from .replanning import RepairManager
+        self.repair = RepairManager(self,replanning_mode)
         self._initial_economy = self._economy()
         self._initial_science = sum(v.technology for v in self.sites.values())
         self.discovered = set()
@@ -109,6 +111,7 @@ class Simulator:
                    for r, w in self.config.score_scales.economic_weights.items() if r in v.stock)
 
     def observation(self):
+        from .horizon import public_score
         locations = []
         reserved = defaultdict(int)
         for a in self.pending.values(): reserved[a_origin(self, a), a.cargo_type] += a.cargo_amount
@@ -122,7 +125,8 @@ class Simulator:
                                          Rate(consumption.numerator, consumption.denominator), x.available)
             locations.append(replace(site.model, population=site.population, resources=inventory,
                                      technology=site.technology, defense=site.defense, refueling=site.refueling,
-                                     strategic_importance=site.strategic_importance))
+                                     strategic_importance=site.strategic_importance,
+                                     startup_bundle=dict(site.model.startup_bundle)))
         busy = frozenset(self.destroyed | self.disabled | self.refueling | set(self.trips) |
                          {a.spacecraft_id for a in self.pending.values()})
         fixed_busy = busy | self.scheduling.active_ships()
@@ -135,7 +139,12 @@ class Simulator:
         for r in self.scheduling.active.values():
             if r.edge is not None:
                 occupancy[r.edge.id] += sum(self._volume(s) for s in self.scheduling.members(r))
-        # All nested dictionaries are detached copies. Mutation cannot reach world state.
+        # Fresh locations already own every nested mapping. Route/resource/mission/
+        # fleet records contain only frozen records, scalars and immutable tuples.
+        # Reuse those proven detached/immutable values; deepcopy every other field,
+        # including cargo, facility effects, schedule fuel and score configuration.
+        memo = {id(x):x for group in (locations,self.routes.values(),self.resources.values(),
+                                     available_missions,self.fleets) for x in group}
         return deepcopy(Observation(self.time, self.version, tuple(locations), tuple(self.routes.values()),
                                     tuple(self.resources.values()), tuple(s for k, s in self.ships.items() if k not in self.destroyed),
                                     available_missions, tuple(self.facilities.values()), busy,
@@ -143,13 +152,12 @@ class Simulator:
                                     frozenset(self.started), self.budget, self.config.refueling_minutes,
                                     self.coordinated_members,
                                     tuple(self.pending.values()) + tuple(t.assignment for t in self.trips.values()),
-                                    tuple(self.reservations.entries),
+                                    self._observed_reservations(),
                                     tuple((v.model.id,r,x.amount) for v in self.sites.values() for r,x in v.stock.items()),
                                     tuple(DeliveryPromise(a.mission_id, self.missions[a.mission_id].origin,
                                                           self.missions[a.mission_id].destination, a.cargo_type,
                                                           a.cargo_amount, a.departure,
-                                                          a.arrival if a.arrival >= self.time
-                                                          and a.spacecraft_id not in self.disabled else None, loaded)
+                                                          self._promise_eta(a,loaded), loaded)
                                           for a,loaded in [(a,False) for a in self.pending.values()]
                                           + [(t.assignment,True) for t in self.trips.values()]) + self.scheduling.promises(),
                                     tuple(occupancy.items()),
@@ -162,7 +170,42 @@ class Simulator:
                                           for c in self.construction_history if c.infrastructure_id not in self.finished),
                                     tuple((v.model.id, r, x.per_person, x.fixed_consumption)
                                           for v in self.sites.values() for r, x in v.stock.items()),
-                                    tuple(self.config.score_scales.resource_units.items())))
+                                    tuple(self.config.score_scales.resource_units.items()),
+                                    tuple((r.job,r.index,r.in_step,r.loaded) for r in self.scheduling.active.values()
+                                          if r.index<len(r.job.steps)),
+                                    frozenset(self.disabled | self.destroyed | self.refueling),
+                                    self.repair.public_changes,self.repair.reconsider,public_score(self)),memo)
+
+    def _promise_eta(self, assignment, loaded):
+        """Nominal ETA becomes unknown after observable delay or a future block."""
+        if assignment.arrival<self.time or assignment.spacecraft_id in self.disabled: return None
+        first = 0
+        if loaded:
+            trip = self.trips[assignment.spacecraft_id]
+            first = trip.leg + int(trip.edge is not None)
+            boundary = assignment.departure + sum(duration(self.routes[e],self.ships[assignment.spacecraft_id])
+                                                    for e in assignment.route_ids[:first])
+            if (self.time>=boundary if trip.edge is not None else self.time>boundary): return None
+        if any(not self.routes[e].available for e in assignment.route_ids[first:]): return None
+        return assignment.arrival
+
+    def _observed_reservations(self):
+        """Unknown occupied-until times block new entries until observed release."""
+        from .reservations import Reservation
+        entries = list(self.reservations.entries)
+        guards = []
+        for r in self.scheduling.active.values():
+            if r.edge is not None and (set(r.job.spacecraft_ids)&self.disabled or self.time>=r.job.steps[r.index].end):
+                guards.append((r.job.id,r.edge.id,sum(self._volume(s) for s in self.scheduling.members(r))))
+        for sid,t in self.trips.items():
+            nominal = t.assignment.departure + sum(duration(self.routes[e],self.ships[sid])
+                                                    for e in t.assignment.route_ids[:t.leg+1])
+            if t.edge is not None and (sid in self.disabled or self.time>=nominal):
+                guards.append((t.assignment.mission_id,t.edge.id,self._volume(sid)))
+        for owner,edge,volume in guards:
+            entries = [r for r in entries if (r.owner,r.edge)!=(owner,edge)]
+            entries.append(Reservation(owner,edge,self.time,max(self.time+1,self.config.horizon+1),volume))
+        return tuple(entries)
 
     def submit(self, proposal):
         """Atomic preflight then commit. Future execution still rechecks physical truth."""
@@ -171,7 +214,8 @@ class Simulator:
             schedule = validate_schedule(self.observation(),proposal)
             additions = ()
         else:
-            additions = validate_proposal(self.observation(), proposal, self.reservations.entries)
+            observed = self.observation()
+            additions = validate_proposal(observed, proposal, observed.route_reservations)
         for m in proposal.plan.transport_requests:
             check(m.id not in self.missions and m.id not in self._unreleased, "transport request ID already exists")
         for m in proposal.plan.transport_requests:
@@ -188,6 +232,7 @@ class Simulator:
             self.status[a.mission_id] = "scheduled"
             self.history.append(a)
             self._push(a.departure, 5, a.mission_id, "depart", a.mission_id)
+            self.repair.track_legacy(a)
         for item in proposal.plan.construction:
             f = self.facilities[item.infrastructure_id]
             self.budget -= f.construction_cost
@@ -198,6 +243,7 @@ class Simulator:
             self.construction_history.append(item)
             self.build_due[item.completion].append(f.id)
             self._push(item.completion, 1, f.id, "build", f.id)
+            self.repair.track_build(f)
         for item in proposal.refuels:
             s = self.ships[item.spacecraft_id]
             self.sites[s.location].stock["fuel"].amount -= item.amount
@@ -210,6 +256,7 @@ class Simulator:
             self.audit.append((self.time, "refuel", s.id))
         if proposal.plan.assignments or proposal.plan.construction or proposal.refuels or proposal.plan.transport_requests or schedule is not None:
             self.version += 1
+        self.repair.accepted(proposal)
 
     def cancel(self, mission_id, reason="cancelled by planner"):
         if self.scheduling.cancel_mission(mission_id,reason):
@@ -218,13 +265,16 @@ class Simulator:
         check(mission_id in self.pending, "only unstarted missions can be cancelled")
         self.pending.pop(mission_id)
         self.reservations.release(mission_id)
+        self.repair.remove("legacy",mission_id)
         self.status[mission_id] = "cancelled"
         self.reasons[mission_id] = reason
         self.version += 1
 
     def _invalidate(self, mid, reason):
+        if mid in self.pending: self.repair.statistics["invalidated_legacy"] += 1
         self.pending.pop(mid, None)
         self.reservations.release(mid)
+        self.repair.remove("legacy",mid)
         if self.status.get(mid) not in ("failed", "cancelled"):
             self.status[mid] = "pending"
         self.reasons[mid] = reason
@@ -278,21 +328,17 @@ class Simulator:
         self.ships[sid] = replace(ship, current_fuel=ship.current_fuel - edge.fuel)
         self.fuel_burned += edge.fuel
         if edge.fuel: self.ledger.add("consumed", "fuel", edge.fuel)
-        multiplier = F(1)
-        if edge.travel_distribution:
-            u, cumulative = self._rng.random(), 0
-            for outcome in edge.travel_distribution:
-                cumulative += float(outcome.probability.fraction)
-                if u < cumulative:
-                    multiplier = outcome.multiplier.fraction
-                    break
-        trip.total = trip.remaining = max(1, ceil(edge.travel_time * multiplier / F(str(ship.speed))))
+        travel, alive, reason = self._outcomes.traversal(edge, ship)
+        trip.total = trip.remaining = travel
         trip.edge = edge
         trip.token += 1
-        if self._rng.random() >= edge.reliability * ship.reliability:
-            self._destroy(sid, "transit failure")
+        if not alive:
+            self._destroy(sid, reason)
             return
         self._push(self.time + trip.remaining, 1, sid, "arrive", (sid, trip.token))
+        nominal = trip.assignment.departure + sum(duration(self.routes[e],ship)
+                                                  for e in trip.assignment.route_ids[:trip.leg+1])
+        if nominal>self.time: self._push(nominal, 1, sid, "nominal_legacy", (sid,trip.token))
         self.audit.append((self.time, "entry", edge.id, sid, self._used(edge.id)))
 
     def _arrive(self, sid, token):
@@ -321,6 +367,9 @@ class Simulator:
             self.status[m.id] = "completed" if self.time <= m.deadline and accepted == m.cargo_amount else "failed"
         self.reasons[m.id] = "delivered" if self.status[m.id] == "completed" else "late or insufficient accepted delivery"
         self.reservations.release(m.id)
+        self.repair.remove("legacy",m.id)
+        self.repair.note(f"delivery:{m.id}:{self.time}","delivery",
+                         (("ship",sid),("inventory",(m.destination,m.cargo_type))),opportunity=True,global_opportunity=True)
         self.audit.append((self.time, "delivery", m.id, accepted))
 
     def _destroy(self, sid, reason):
@@ -330,21 +379,29 @@ class Simulator:
         for r,q in s.cargo.items(): self.ledger.add("lost", r, q)
         if s.current_fuel: self.ledger.add("lost", "fuel", s.current_fuel)
         self.ships[sid] = replace(s, cargo={}, current_fuel=0)
-        self.scheduling.destroyed(sid)
+        self.scheduling.destroyed(sid,s)
         trip = self.trips.pop(sid, None)
         if trip:
             mid = trip.assignment.mission_id
             self.status[mid], self.reasons[mid] = "failed", reason
             self.reservations.release(mid)
-        for mid,a in list(self.pending.items()):
-            if a.spacecraft_id == sid: self._invalidate(mid, reason)
+            self.repair.remove("legacy",mid)
+        for kind,mid in self.repair.index.affected((("ship",sid),)):
+            if kind=="legacy" and mid in self.pending: self._invalidate(mid, reason)
 
     def _integrate(self, until):
         elapsed = until - self.time
         self.scheduling.integrate(elapsed)
         essential = {r for r,x in self.resources.items() if x.essential}
         for site in self.sites.values():
+            before = {r:x.amount for r,x in site.stock.items()}
+            population = site.population
             self.ledger.integrate(site, elapsed, essential, F(str(self.config.mortality_per_day)))
+            keys = [("inventory",(site.model.id,r)) for r,x in site.stock.items() if int(x.amount)>int(before[r])]
+            if population!=site.population: keys.append(("location",site.model.id))
+            if keys:
+                self.repair.note(f"inventory:{site.model.id}:{until}","inventory_growth",keys,
+                                 opportunity=True,global_opportunity=True)
         for sid, trip in self.trips.items():
             if trip.edge is not None:
                 self.operating_cost += elapsed * self.ships[sid].operating_cost
@@ -370,10 +427,24 @@ class Simulator:
                 self.ledger.admitted += f.population_impact
                 self.finished.add(f.id)
                 self.audit.append((self.time, "construction_complete", f.id))
+                self.repair.remove("build",f.id)
+            self.repair.note(f"construction:{location}:{self.time}","construction_complete",
+                             (("location",location),),opportunity=True,global_opportunity=True)
 
     def _external(self, e):
         self.events_handled += 1
-        before = tuple(self.pending)
+        if e.kind in ("route_unavailable","pirate_blockade","wormhole_collapse","route_danger_increase"):
+            keys = (("route",e.target),("occupancy",e.target))
+        elif e.kind in ("spacecraft_destroyed","mechanical_failure"):
+            keys = [("ship",e.target)]
+            keys.extend(("occupancy",r.edge.id) for r in self.scheduling.active.values()
+                        if e.target in r.job.spacecraft_ids and r.edge is not None)
+            if e.target in self.trips and self.trips[e.target].edge is not None:
+                keys.append(("occupancy",self.trips[e.target].edge.id))
+        elif e.resource is not None: keys = (("inventory",(e.target,e.resource)),)
+        else: keys = (("location",e.target),)
+        self.repair.note(e.id,e.kind,keys,opportunity=e.kind in ("route_danger_increase","new_colony"),
+                         global_opportunity=e.kind=="new_colony")
         if e.kind in ("route_unavailable", "pirate_blockade", "wormhole_collapse"):
             self.blocks[("route", e.target)].add(e.id)
             self.routes[e.target] = replace(self.routes[e.target], available=False)
@@ -404,11 +475,6 @@ class Simulator:
             for r,x in self.sites[e.target].stock.items(): self.ledger.add("introduced", r, x.amount)
             for route in e.routes: self.routes[route.id] = route
         elif e.mission is not None: self._schedule_mission(e.mission)
-        # Conservative baseline: cancel all unstarted commitments after a world event.
-        # Dependency-selective repair is Phase 9.
-        for mid in list(self.pending): self._invalidate(mid, f"revalidate after {e.id}")
-        self.scheduling.invalidate(tuple(self.scheduling.pending),f"revalidate after {e.id}")
-        self.replanning.append(Replanning(e.id, before, (), (), "baseline invalidates unstarted commitments"))
         self.audit.append((self.time, "external", e.id))
 
     def _recover(self, kind, target, eid):
@@ -424,6 +490,9 @@ class Simulator:
             if trip and trip.edge is not None:
                 trip.token += 1
                 self._push(self.time + trip.remaining, 1, target, "arrive", (target,trip.token))
+        key = ("inventory",target) if kind=="resource" else (kind,target)
+        self.repair.note(f"recovery:{eid}:{self.time}","recovery",(key,),opportunity=True,
+                         global_opportunity=kind in ("route","resource"))
 
     def _handle(self, kind, payload):
         if kind == "external": self._external(payload)
@@ -431,6 +500,9 @@ class Simulator:
         elif kind == "release":
             m = self._unreleased.pop(payload)
             self.missions[m.id], self.status[m.id] = m, "pending"
+            self.repair.note(f"release:{m.id}:{self.time}","mission_release",
+                             (("location",m.origin),("location",m.destination)),
+                             opportunity=True,global_opportunity=True)
         elif kind == "arrive": self._arrive(*payload)
         elif kind == "build": self._complete_build(payload)
         elif kind == "refueled": self.refueling.discard(payload)
@@ -445,18 +517,34 @@ class Simulator:
         elif kind == "job_resume":
             if self.scheduling.live(kind,payload): self.scheduling.begin(self.scheduling.active[payload[0]])
 
-    def run(self, planner=None):
+    def run(self, planner=None, *, control=None, checkpoint=None):
+        from .runtime import RunGuard, RunLimit
         check(not self._has_run, "simulator instances can run only once")
         self._has_run = True
         start = perf_counter()
         planner = BaselinePlanner(allocation=True) if planner is None else planner
+        if control is None and hasattr(planner,"bind_run"):
+            control = RunGuard(self.config.budget.run_seconds,self.config.budget.memory_bytes,
+                               self.config.budget.output_reserve_fraction,start=start)
+        if hasattr(planner,"bind_run"): planner.bind_run(control)
+        limited = ""
+        self.repair.mode = getattr(planner,"replanning_mode",self.repair.mode)
+        self.repair.opportunity_limit = getattr(planner,"opportunity_limit",self.repair.opportunity_limit)
         if getattr(planner, "allocation", False):
             interval = min(self.config.planning_horizon,
                            getattr(planner.allocation_policy, "horizon", self.config.planning_horizon))
             # A single rolling public wakeup keeps a quiet galaxy proactive.
             if self.time + interval < self.config.horizon:
                 self._push(self.time + interval, 1, "forecast", "forecast", interval)
-        while self.queue:
+        if checkpoint is not None:
+            try: checkpoint(self,planner)
+            except RunLimit as exc: limited = str(exc)
+        while self.queue and not limited:
+            if control is not None:
+                try: control.check("simulation")
+                except RunLimit as exc:
+                    limited = str(exc)
+                    break
             # Cancelled private arrival times must not trigger observable planner calls.
             while self.queue and not self._live(self.queue[0]): heapq.heappop(self.queue)
             if not self.queue or self.queue[0][0] > self.config.horizon: break
@@ -472,6 +560,7 @@ class Simulator:
                 for sid in sorted(tuple(self.trips)):
                     if self.trips[sid].edge is None: self._enter(sid)
                 begin = perf_counter()
+                self.repair.process()
                 proposal = planner(self.observation())
                 try:
                     self.submit(proposal)
@@ -482,14 +571,33 @@ class Simulator:
                     _, _, _, _, kind, payload = heapq.heappop(self.queue)
                     self._handle(kind,payload)
             else:
+                self.repair.process()
                 break
+            if checkpoint is not None:
+                try: checkpoint(self,planner)
+                except RunLimit as exc: limited = str(exc)
         self.assert_conservation()
-        return self.result(perf_counter() - start, planner)
+        result = self.result(perf_counter() - start, planner)
+        if control is not None:
+            result = control.annotate(result,"resource_limit" if limited else None)
+            result = replace(result,runtime_statistics=dict(result.runtime_statistics,
+                observed_simulation_time=self.time,requested_horizon=self.config.horizon))
+        if limited:
+            result = replace(result,diagnostics=(*result.diagnostics,
+                f"Stopped at a consistent simulation boundary ({limited}); score covers only minute {self.time}."))
+        return result
 
     def _live(self, event):
         time, _, _, _, kind, payload = event
         if kind in ("job_start","job_done","job_resume"):
             return self.scheduling.live(kind,payload)
+        if kind=="nominal_job":
+            jid,generation,index = payload
+            r = self.scheduling.active.get(jid)
+            return r is not None and r.generation==generation and r.index==index
+        if kind=="nominal_legacy":
+            sid,token = payload
+            return sid in self.trips and self.trips[sid].token==token and self.trips[sid].edge is not None
         if kind == "arrive":
             sid,token = payload
             return sid in self.trips and self.trips[sid].token == token and sid not in self.disabled

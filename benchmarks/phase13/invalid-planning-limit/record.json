@@ -1,0 +1,21 @@
+{
+  "command": [
+    "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase13\\runtime-env\\Scripts\\python.exe",
+    "-I",
+    "-m",
+    "chronos_nexus",
+    "simulate",
+    "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase13\\checks\\examples\\minimal.json",
+    "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\benchmarks\\phase13\\invalid-planning-limit\\result.json",
+    "--planning-seconds",
+    "nan"
+  ],
+  "cwd": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase13\\checks",
+  "exit_code": 2,
+  "expected": [
+    2
+  ],
+  "passed": true,
+  "process_seconds": 4.169709400041029,
+  "source_sha256": "a57eea670ff4d1f14d2aecffe9b6eabf67b074daee8c9bc7f4968681055722c8"
+}

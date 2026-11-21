@@ -7,6 +7,7 @@ from math import ceil
 
 from .output import Shortage
 from .validation import check
+from .search_budget import charge
 
 
 @dataclass(frozen=True)
@@ -51,6 +52,7 @@ def _project(initial, capacity, production, consumption, available, now, end, ev
     timeline += [(t, 0, 0, (p, c)) for t, p, c in rate_events if now <= t <= end]
     timeline.append((end, 2, 0, None))
     for at, _, change, rates in sorted(timeline):
+        charge("forecast_segments")
         dt = at - time
         net = production - consumption if available else production
         if not available:

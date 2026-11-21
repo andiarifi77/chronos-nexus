@@ -1,0 +1,1885 @@
+{
+  "schema_version": 1,
+  "planet_count": 8,
+  "route_count": 24,
+  "configuration": {
+    "score_scales": {
+      "cost": 8000,
+      "waste": 8000,
+      "risk": 8000,
+      "energy": 8000,
+      "economy": 8000,
+      "science": 8000,
+      "resource_units": {
+        "food": 1,
+        "water": 1,
+        "energy": 1,
+        "fuel": 1,
+        "medicine": 1,
+        "rare_minerals": 1,
+        "construction_materials": 1
+      },
+      "economic_weights": {
+        "rare_minerals": 1
+      },
+      "fuel_credit_price": 1
+    },
+    "construction_budget": 800,
+    "horizon": 180,
+    "planning_horizon": 120,
+    "budget": {
+      "planning_seconds": 10,
+      "run_seconds": 120,
+      "memory_bytes": 536870912,
+      "output_reserve_fraction": 0.1
+    },
+    "mortality_per_day": 0.01,
+    "refueling_minutes": 1,
+    "loading_minutes": 1
+  },
+  "resources": [
+    {
+      "id": "food",
+      "unit": "unit",
+      "cargo_volume": 1,
+      "importance": 3,
+      "essential": true
+    },
+    {
+      "id": "water",
+      "unit": "unit",
+      "cargo_volume": 1,
+      "importance": 3,
+      "essential": true
+    },
+    {
+      "id": "energy",
+      "unit": "unit",
+      "cargo_volume": 1,
+      "importance": 1,
+      "essential": false
+    },
+    {
+      "id": "fuel",
+      "unit": "unit",
+      "cargo_volume": 1,
+      "importance": 1,
+      "essential": false
+    },
+    {
+      "id": "medicine",
+      "unit": "unit",
+      "cargo_volume": 1,
+      "importance": 3,
+      "essential": false
+    },
+    {
+      "id": "rare_minerals",
+      "unit": "unit",
+      "cargo_volume": 1,
+      "importance": 1,
+      "essential": false
+    },
+    {
+      "id": "construction_materials",
+      "unit": "unit",
+      "cargo_volume": 1,
+      "importance": 1,
+      "essential": false
+    }
+  ],
+  "locations": [
+    {
+      "id": "p0",
+      "kind": "planet",
+      "coordinates": [
+        2270,
+        6348,
+        2717
+      ],
+      "population": 806,
+      "resources": {
+        "food": {
+          "stock": 762,
+          "capacity": 2000,
+          "production": {
+            "numerator": 5,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 2,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "water": {
+          "stock": 715,
+          "capacity": 2000,
+          "production": {
+            "numerator": 4,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "energy": {
+          "stock": 606,
+          "capacity": 2000,
+          "production": {
+            "numerator": 7,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 5,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 437,
+          "capacity": 2000,
+          "production": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 3,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "medicine": {
+          "stock": 724,
+          "capacity": 2000,
+          "production": {
+            "numerator": 5,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 5,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "rare_minerals": {
+          "stock": 514,
+          "capacity": 2000,
+          "production": {
+            "numerator": 4,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 4,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "construction_materials": {
+          "stock": 278,
+          "capacity": 2000,
+          "production": {
+            "numerator": 2,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 2,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 3,
+      "defense": 0,
+      "strategic_importance": 5,
+      "refueling": true,
+      "startup_bundle": {}
+    },
+    {
+      "id": "p1",
+      "kind": "planet",
+      "coordinates": [
+        111,
+        77,
+        1229
+      ],
+      "population": 467,
+      "resources": {
+        "food": {
+          "stock": 341,
+          "capacity": 2000,
+          "production": {
+            "numerator": 7,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 5,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "water": {
+          "stock": 611,
+          "capacity": 2000,
+          "production": {
+            "numerator": 3,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 4,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "energy": {
+          "stock": 735,
+          "capacity": 2000,
+          "production": {
+            "numerator": 2,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 518,
+          "capacity": 2000,
+          "production": {
+            "numerator": 3,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 4,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "medicine": {
+          "stock": 366,
+          "capacity": 2000,
+          "production": {
+            "numerator": 5,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 2,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "rare_minerals": {
+          "stock": 665,
+          "capacity": 2000,
+          "production": {
+            "numerator": 3,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 2,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "construction_materials": {
+          "stock": 298,
+          "capacity": 2000,
+          "production": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 2,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 3,
+      "defense": 0,
+      "strategic_importance": 5,
+      "refueling": true,
+      "startup_bundle": {}
+    },
+    {
+      "id": "p2",
+      "kind": "planet",
+      "coordinates": [
+        2463,
+        6380,
+        3354
+      ],
+      "population": 741,
+      "resources": {
+        "food": {
+          "stock": 476,
+          "capacity": 2000,
+          "production": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 5,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "water": {
+          "stock": 371,
+          "capacity": 2000,
+          "production": {
+            "numerator": 8,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 3,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "energy": {
+          "stock": 308,
+          "capacity": 2000,
+          "production": {
+            "numerator": 8,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 4,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 781,
+          "capacity": 2000,
+          "production": {
+            "numerator": 2,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 5,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "medicine": {
+          "stock": 667,
+          "capacity": 2000,
+          "production": {
+            "numerator": 6,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 4,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "rare_minerals": {
+          "stock": 506,
+          "capacity": 2000,
+          "production": {
+            "numerator": 2,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 3,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "construction_materials": {
+          "stock": 407,
+          "capacity": 2000,
+          "production": {
+            "numerator": 8,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 4,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 4,
+      "defense": 0,
+      "strategic_importance": 5,
+      "refueling": true,
+      "startup_bundle": {}
+    },
+    {
+      "id": "p3",
+      "kind": "planet",
+      "coordinates": [
+        4025,
+        1663,
+        6719
+      ],
+      "population": 249,
+      "resources": {
+        "food": {
+          "stock": 423,
+          "capacity": 2000,
+          "production": {
+            "numerator": 6,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "water": {
+          "stock": 358,
+          "capacity": 2000,
+          "production": {
+            "numerator": 5,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 3,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "energy": {
+          "stock": 698,
+          "capacity": 2000,
+          "production": {
+            "numerator": 5,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 4,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 624,
+          "capacity": 2000,
+          "production": {
+            "numerator": 6,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 5,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "medicine": {
+          "stock": 703,
+          "capacity": 2000,
+          "production": {
+            "numerator": 8,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 2,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "rare_minerals": {
+          "stock": 503,
+          "capacity": 2000,
+          "production": {
+            "numerator": 4,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 2,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "construction_materials": {
+          "stock": 578,
+          "capacity": 2000,
+          "production": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 4,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 5,
+      "strategic_importance": 1,
+      "refueling": true,
+      "startup_bundle": {}
+    },
+    {
+      "id": "p4",
+      "kind": "planet",
+      "coordinates": [
+        9742,
+        9479,
+        3139
+      ],
+      "population": 113,
+      "resources": {
+        "food": {
+          "stock": 246,
+          "capacity": 2000,
+          "production": {
+            "numerator": 4,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 3,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "water": {
+          "stock": 459,
+          "capacity": 2000,
+          "production": {
+            "numerator": 7,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "energy": {
+          "stock": 215,
+          "capacity": 2000,
+          "production": {
+            "numerator": 6,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 689,
+          "capacity": 2000,
+          "production": {
+            "numerator": 3,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "medicine": {
+          "stock": 696,
+          "capacity": 2000,
+          "production": {
+            "numerator": 2,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 4,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "rare_minerals": {
+          "stock": 490,
+          "capacity": 2000,
+          "production": {
+            "numerator": 8,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 2,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "construction_materials": {
+          "stock": 484,
+          "capacity": 2000,
+          "production": {
+            "numerator": 2,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 5,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 5,
+      "defense": 4,
+      "strategic_importance": 2,
+      "refueling": true,
+      "startup_bundle": {}
+    },
+    {
+      "id": "p5",
+      "kind": "planet",
+      "coordinates": [
+        2263,
+        1822,
+        2852
+      ],
+      "population": 794,
+      "resources": {
+        "food": {
+          "stock": 521,
+          "capacity": 2000,
+          "production": {
+            "numerator": 8,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 3,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "water": {
+          "stock": 707,
+          "capacity": 2000,
+          "production": {
+            "numerator": 8,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 4,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "energy": {
+          "stock": 307,
+          "capacity": 2000,
+          "production": {
+            "numerator": 4,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 2,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 317,
+          "capacity": 2000,
+          "production": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 5,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "medicine": {
+          "stock": 545,
+          "capacity": 2000,
+          "production": {
+            "numerator": 5,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 2,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "rare_minerals": {
+          "stock": 774,
+          "capacity": 2000,
+          "production": {
+            "numerator": 6,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "construction_materials": {
+          "stock": 678,
+          "capacity": 2000,
+          "production": {
+            "numerator": 4,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 5,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 5,
+      "defense": 5,
+      "strategic_importance": 3,
+      "refueling": true,
+      "startup_bundle": {}
+    },
+    {
+      "id": "p6",
+      "kind": "planet",
+      "coordinates": [
+        6469,
+        2024,
+        267
+      ],
+      "population": 357,
+      "resources": {
+        "food": {
+          "stock": 226,
+          "capacity": 2000,
+          "production": {
+            "numerator": 6,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 4,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "water": {
+          "stock": 483,
+          "capacity": 2000,
+          "production": {
+            "numerator": 4,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 2,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "energy": {
+          "stock": 594,
+          "capacity": 2000,
+          "production": {
+            "numerator": 7,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 4,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 650,
+          "capacity": 2000,
+          "production": {
+            "numerator": 2,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "medicine": {
+          "stock": 447,
+          "capacity": 2000,
+          "production": {
+            "numerator": 4,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 4,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "rare_minerals": {
+          "stock": 703,
+          "capacity": 2000,
+          "production": {
+            "numerator": 6,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 4,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "construction_materials": {
+          "stock": 561,
+          "capacity": 2000,
+          "production": {
+            "numerator": 5,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 3,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 3,
+      "defense": 2,
+      "strategic_importance": 3,
+      "refueling": true,
+      "startup_bundle": {}
+    },
+    {
+      "id": "p7",
+      "kind": "planet",
+      "coordinates": [
+        6854,
+        1201,
+        6704
+      ],
+      "population": 354,
+      "resources": {
+        "food": {
+          "stock": 274,
+          "capacity": 2000,
+          "production": {
+            "numerator": 2,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 2,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "water": {
+          "stock": 506,
+          "capacity": 2000,
+          "production": {
+            "numerator": 3,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 3,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "energy": {
+          "stock": 674,
+          "capacity": 2000,
+          "production": {
+            "numerator": 7,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 5,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 709,
+          "capacity": 2000,
+          "production": {
+            "numerator": 3,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 3,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "medicine": {
+          "stock": 435,
+          "capacity": 2000,
+          "production": {
+            "numerator": 8,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "rare_minerals": {
+          "stock": 741,
+          "capacity": 2000,
+          "production": {
+            "numerator": 4,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 5,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "construction_materials": {
+          "stock": 279,
+          "capacity": 2000,
+          "production": {
+            "numerator": 3,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 2,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 2,
+      "defense": 1,
+      "strategic_importance": 3,
+      "refueling": true,
+      "startup_bundle": {}
+    }
+  ],
+  "routes": [
+    {
+      "id": "r0",
+      "origin": "p0",
+      "destination": "p1",
+      "distance": 701,
+      "travel_time": 1,
+      "fuel": 5,
+      "risk": 0.02,
+      "capacity": 500,
+      "reliability": 0.99,
+      "available": true,
+      "wormhole": true,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "r1",
+      "origin": "p1",
+      "destination": "p2",
+      "distance": 459,
+      "travel_time": 76,
+      "fuel": 18,
+      "risk": 0.12,
+      "capacity": 500,
+      "reliability": 0.99,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "r2",
+      "origin": "p2",
+      "destination": "p3",
+      "distance": 646,
+      "travel_time": 104,
+      "fuel": 6,
+      "risk": 0.04,
+      "capacity": 500,
+      "reliability": 0.99,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "r3",
+      "origin": "p3",
+      "destination": "p4",
+      "distance": 321,
+      "travel_time": 19,
+      "fuel": 24,
+      "risk": 0.01,
+      "capacity": 500,
+      "reliability": 0.99,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "r4",
+      "origin": "p4",
+      "destination": "p5",
+      "distance": 943,
+      "travel_time": 105,
+      "fuel": 12,
+      "risk": 0.18,
+      "capacity": 500,
+      "reliability": 0.99,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "r5",
+      "origin": "p5",
+      "destination": "p6",
+      "distance": 537,
+      "travel_time": 15,
+      "fuel": 1,
+      "risk": 0.09,
+      "capacity": 500,
+      "reliability": 0.99,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "r6",
+      "origin": "p6",
+      "destination": "p7",
+      "distance": 714,
+      "travel_time": 110,
+      "fuel": 11,
+      "risk": 0.2,
+      "capacity": 500,
+      "reliability": 0.99,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "r7",
+      "origin": "p7",
+      "destination": "p0",
+      "distance": 369,
+      "travel_time": 84,
+      "fuel": 2,
+      "risk": 0.05,
+      "capacity": 500,
+      "reliability": 0.99,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "r8",
+      "origin": "p7",
+      "destination": "p2",
+      "distance": 564,
+      "travel_time": 23,
+      "fuel": 2,
+      "risk": 0.09,
+      "capacity": 500,
+      "reliability": 0.99,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "r9",
+      "origin": "p0",
+      "destination": "p4",
+      "distance": 931,
+      "travel_time": 61,
+      "fuel": 20,
+      "risk": 0.08,
+      "capacity": 500,
+      "reliability": 0.99,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "r10",
+      "origin": "p5",
+      "destination": "p7",
+      "distance": 205,
+      "travel_time": 83,
+      "fuel": 24,
+      "risk": 0.16,
+      "capacity": 500,
+      "reliability": 0.99,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "r11",
+      "origin": "p1",
+      "destination": "p5",
+      "distance": 287,
+      "travel_time": 33,
+      "fuel": 14,
+      "risk": 0.06,
+      "capacity": 500,
+      "reliability": 0.99,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "r12",
+      "origin": "p6",
+      "destination": "p1",
+      "distance": 800,
+      "travel_time": 71,
+      "fuel": 1,
+      "risk": 0.08,
+      "capacity": 500,
+      "reliability": 0.99,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "r13",
+      "origin": "p0",
+      "destination": "p6",
+      "distance": 502,
+      "travel_time": 28,
+      "fuel": 12,
+      "risk": 0.11,
+      "capacity": 500,
+      "reliability": 0.99,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "r14",
+      "origin": "p6",
+      "destination": "p4",
+      "distance": 155,
+      "travel_time": 12,
+      "fuel": 3,
+      "risk": 0.09,
+      "capacity": 500,
+      "reliability": 0.99,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "r15",
+      "origin": "p6",
+      "destination": "p7",
+      "distance": 192,
+      "travel_time": 104,
+      "fuel": 20,
+      "risk": 0.01,
+      "capacity": 500,
+      "reliability": 0.99,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "r16",
+      "origin": "p4",
+      "destination": "p2",
+      "distance": 415,
+      "travel_time": 37,
+      "fuel": 9,
+      "risk": 0.11,
+      "capacity": 500,
+      "reliability": 0.99,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "r17",
+      "origin": "p5",
+      "destination": "p6",
+      "distance": 388,
+      "travel_time": 34,
+      "fuel": 4,
+      "risk": 0.08,
+      "capacity": 500,
+      "reliability": 0.99,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "r18",
+      "origin": "p1",
+      "destination": "p7",
+      "distance": 749,
+      "travel_time": 37,
+      "fuel": 8,
+      "risk": 0.03,
+      "capacity": 500,
+      "reliability": 0.99,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "r19",
+      "origin": "p6",
+      "destination": "p5",
+      "distance": 390,
+      "travel_time": 80,
+      "fuel": 14,
+      "risk": 0.12,
+      "capacity": 500,
+      "reliability": 0.99,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "r20",
+      "origin": "p7",
+      "destination": "p2",
+      "distance": 772,
+      "travel_time": 1,
+      "fuel": 23,
+      "risk": 0.19,
+      "capacity": 500,
+      "reliability": 0.99,
+      "available": true,
+      "wormhole": true,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "r21",
+      "origin": "p4",
+      "destination": "p2",
+      "distance": 519,
+      "travel_time": 24,
+      "fuel": 25,
+      "risk": 0.15,
+      "capacity": 500,
+      "reliability": 0.99,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "r22",
+      "origin": "p1",
+      "destination": "p6",
+      "distance": 374,
+      "travel_time": 14,
+      "fuel": 14,
+      "risk": 0.09,
+      "capacity": 500,
+      "reliability": 0.99,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "r23",
+      "origin": "p5",
+      "destination": "p0",
+      "distance": 91,
+      "travel_time": 113,
+      "fuel": 17,
+      "risk": 0.06,
+      "capacity": 500,
+      "reliability": 0.99,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    }
+  ],
+  "spacecraft": [
+    {
+      "id": "s0",
+      "location": "p7",
+      "cargo_capacity": 100,
+      "fuel_capacity": 500,
+      "speed": 1,
+      "current_fuel": 500,
+      "availability_time": 0,
+      "reliability": 0.99,
+      "operating_cost": 1,
+      "capabilities": [
+        "medical"
+      ],
+      "cargo": {}
+    },
+    {
+      "id": "s1",
+      "location": "p3",
+      "cargo_capacity": 100,
+      "fuel_capacity": 500,
+      "speed": 1,
+      "current_fuel": 500,
+      "availability_time": 0,
+      "reliability": 0.99,
+      "operating_cost": 1,
+      "capabilities": [
+        "medical"
+      ],
+      "cargo": {}
+    },
+    {
+      "id": "s2",
+      "location": "p5",
+      "cargo_capacity": 100,
+      "fuel_capacity": 500,
+      "speed": 1,
+      "current_fuel": 500,
+      "availability_time": 0,
+      "reliability": 0.99,
+      "operating_cost": 1,
+      "capabilities": [
+        "medical"
+      ],
+      "cargo": {}
+    },
+    {
+      "id": "s3",
+      "location": "p6",
+      "cargo_capacity": 100,
+      "fuel_capacity": 500,
+      "speed": 1,
+      "current_fuel": 500,
+      "availability_time": 0,
+      "reliability": 0.99,
+      "operating_cost": 1,
+      "capabilities": [
+        "medical"
+      ],
+      "cargo": {}
+    }
+  ],
+  "fleets": [],
+  "missions": [
+    {
+      "id": "m0",
+      "origin": "p0",
+      "destination": "p2",
+      "cargo_type": "food",
+      "cargo_amount": 94,
+      "deadline": 1639,
+      "priority": 2,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m1",
+      "origin": "p7",
+      "destination": "p2",
+      "cargo_type": "water",
+      "cargo_amount": 49,
+      "deadline": 2242,
+      "priority": 4,
+      "importance": 4,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m2",
+      "origin": "p0",
+      "destination": "p3",
+      "cargo_type": "energy",
+      "cargo_amount": 41,
+      "deadline": 1309,
+      "priority": 2,
+      "importance": 5,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m3",
+      "origin": "p5",
+      "destination": "p0",
+      "cargo_type": "fuel",
+      "cargo_amount": 81,
+      "deadline": 2473,
+      "priority": 5,
+      "importance": 5,
+      "required_capabilities": [],
+      "release_time": 0
+    }
+  ],
+  "infrastructure": [
+    {
+      "id": "f0",
+      "location": "p0",
+      "kind": "energy_plant",
+      "construction_cost": 50,
+      "construction_time": 60,
+      "production_delta": {
+        "energy": {
+          "numerator": 2,
+          "denominator": 1
+        }
+      },
+      "consumption_delta": {},
+      "population_impact": 0,
+      "strategic_value": 1,
+      "technology_delta": 0,
+      "defense_delta": 0,
+      "enables_refueling": false,
+      "materials": {}
+    },
+    {
+      "id": "f1",
+      "location": "p1",
+      "kind": "farm",
+      "construction_cost": 51,
+      "construction_time": 60,
+      "production_delta": {
+        "food": {
+          "numerator": 2,
+          "denominator": 1
+        }
+      },
+      "consumption_delta": {},
+      "population_impact": 0,
+      "strategic_value": 1,
+      "technology_delta": 0,
+      "defense_delta": 0,
+      "enables_refueling": false,
+      "materials": {}
+    },
+    {
+      "id": "f2",
+      "location": "p2",
+      "kind": "hospital",
+      "construction_cost": 52,
+      "construction_time": 60,
+      "production_delta": {
+        "medicine": {
+          "numerator": 2,
+          "denominator": 1
+        }
+      },
+      "consumption_delta": {},
+      "population_impact": 10,
+      "strategic_value": 1,
+      "technology_delta": 0,
+      "defense_delta": 0,
+      "enables_refueling": false,
+      "materials": {}
+    },
+    {
+      "id": "f3",
+      "location": "p3",
+      "kind": "factory",
+      "construction_cost": 53,
+      "construction_time": 60,
+      "production_delta": {
+        "construction_materials": {
+          "numerator": 2,
+          "denominator": 1
+        }
+      },
+      "consumption_delta": {},
+      "population_impact": 0,
+      "strategic_value": 1,
+      "technology_delta": 0,
+      "defense_delta": 0,
+      "enables_refueling": false,
+      "materials": {}
+    },
+    {
+      "id": "f4",
+      "location": "p4",
+      "kind": "defense_system",
+      "construction_cost": 54,
+      "construction_time": 60,
+      "production_delta": {},
+      "consumption_delta": {},
+      "population_impact": 0,
+      "strategic_value": 1,
+      "technology_delta": 0,
+      "defense_delta": 1,
+      "enables_refueling": false,
+      "materials": {}
+    },
+    {
+      "id": "f5",
+      "location": "p5",
+      "kind": "research_station",
+      "construction_cost": 55,
+      "construction_time": 60,
+      "production_delta": {},
+      "consumption_delta": {},
+      "population_impact": 0,
+      "strategic_value": 1,
+      "technology_delta": 1,
+      "defense_delta": 0,
+      "enables_refueling": false,
+      "materials": {}
+    },
+    {
+      "id": "f6",
+      "location": "p6",
+      "kind": "spaceport",
+      "construction_cost": 56,
+      "construction_time": 60,
+      "production_delta": {},
+      "consumption_delta": {},
+      "population_impact": 0,
+      "strategic_value": 1,
+      "technology_delta": 0,
+      "defense_delta": 0,
+      "enables_refueling": true,
+      "materials": {}
+    },
+    {
+      "id": "f7",
+      "location": "p7",
+      "kind": "mining_facility",
+      "construction_cost": 57,
+      "construction_time": 60,
+      "production_delta": {
+        "rare_minerals": {
+          "numerator": 2,
+          "denominator": 1
+        }
+      },
+      "consumption_delta": {},
+      "population_impact": 0,
+      "strategic_value": 1,
+      "technology_delta": 0,
+      "defense_delta": 0,
+      "enables_refueling": false,
+      "materials": {}
+    }
+  ],
+  "events": [
+    {
+      "id": "e00000000",
+      "time": 10,
+      "kind": "wormhole_collapse",
+      "target": "r0",
+      "severity": 1,
+      "resource": null,
+      "recovery_time": null,
+      "mission": null,
+      "colony": null,
+      "routes": [],
+      "population_delta": null
+    },
+    {
+      "id": "e00000001",
+      "time": 15,
+      "kind": "route_unavailable",
+      "target": "r2",
+      "severity": 1,
+      "resource": null,
+      "recovery_time": 45,
+      "mission": null,
+      "colony": null,
+      "routes": [],
+      "population_delta": null
+    },
+    {
+      "id": "e00000002",
+      "time": 20,
+      "kind": "pirate_blockade",
+      "target": "r3",
+      "severity": 1,
+      "resource": null,
+      "recovery_time": 50,
+      "mission": null,
+      "colony": null,
+      "routes": [],
+      "population_delta": null
+    },
+    {
+      "id": "e00000003",
+      "time": 25,
+      "kind": "spacecraft_destroyed",
+      "target": "s0",
+      "severity": 1,
+      "resource": null,
+      "recovery_time": null,
+      "mission": null,
+      "colony": null,
+      "routes": [],
+      "population_delta": null
+    },
+    {
+      "id": "e00000004",
+      "time": 30,
+      "kind": "emergency_medicine",
+      "target": "event_m4",
+      "severity": 1,
+      "resource": null,
+      "recovery_time": null,
+      "mission": {
+        "id": "event_m4",
+        "origin": "p0",
+        "destination": "p1",
+        "cargo_type": "medicine",
+        "cargo_amount": 30,
+        "deadline": 90,
+        "priority": 10,
+        "importance": 10,
+        "required_capabilities": [],
+        "release_time": 30
+      },
+      "colony": null,
+      "routes": [],
+      "population_delta": null
+    },
+    {
+      "id": "e00000005",
+      "time": 35,
+      "kind": "production_decrease",
+      "target": "p0",
+      "severity": 0.6,
+      "resource": "food",
+      "recovery_time": null,
+      "mission": null,
+      "colony": null,
+      "routes": [],
+      "population_delta": null
+    },
+    {
+      "id": "e00000006",
+      "time": 40,
+      "kind": "new_colony",
+      "target": "colony6",
+      "severity": 1,
+      "resource": null,
+      "recovery_time": null,
+      "mission": null,
+      "colony": {
+        "id": "colony6",
+        "kind": "colony",
+        "coordinates": [
+          7228,
+          9704,
+          55
+        ],
+        "population": 81,
+        "resources": {
+          "food": {
+            "stock": 5,
+            "capacity": 2000,
+            "production": {
+              "numerator": 0,
+              "denominator": 1
+            },
+            "consumption": {
+              "numerator": 3,
+              "denominator": 1
+            },
+            "available": true
+          },
+          "water": {
+            "stock": 5,
+            "capacity": 2000,
+            "production": {
+              "numerator": 0,
+              "denominator": 1
+            },
+            "consumption": {
+              "numerator": 2,
+              "denominator": 1
+            },
+            "available": true
+          },
+          "energy": {
+            "stock": 633,
+            "capacity": 2000,
+            "production": {
+              "numerator": 7,
+              "denominator": 1
+            },
+            "consumption": {
+              "numerator": 1,
+              "denominator": 1
+            },
+            "available": true
+          },
+          "fuel": {
+            "stock": 612,
+            "capacity": 2000,
+            "production": {
+              "numerator": 5,
+              "denominator": 1
+            },
+            "consumption": {
+              "numerator": 3,
+              "denominator": 1
+            },
+            "available": true
+          },
+          "medicine": {
+            "stock": 490,
+            "capacity": 2000,
+            "production": {
+              "numerator": 2,
+              "denominator": 1
+            },
+            "consumption": {
+              "numerator": 2,
+              "denominator": 1
+            },
+            "available": true
+          },
+          "rare_minerals": {
+            "stock": 254,
+            "capacity": 2000,
+            "production": {
+              "numerator": 7,
+              "denominator": 1
+            },
+            "consumption": {
+              "numerator": 3,
+              "denominator": 1
+            },
+            "available": true
+          },
+          "construction_materials": {
+            "stock": 580,
+            "capacity": 2000,
+            "production": {
+              "numerator": 2,
+              "denominator": 1
+            },
+            "consumption": {
+              "numerator": 5,
+              "denominator": 1
+            },
+            "available": true
+          }
+        },
+        "technology": 5,
+        "defense": 4,
+        "strategic_importance": 1,
+        "refueling": true,
+        "startup_bundle": {
+          "food": 20,
+          "water": 20
+        }
+      },
+      "routes": [
+        {
+          "id": "event_r6",
+          "origin": "p0",
+          "destination": "colony6",
+          "distance": 20,
+          "travel_time": 10,
+          "fuel": 5,
+          "risk": 0.1,
+          "capacity": 200,
+          "reliability": 0.99,
+          "available": true,
+          "wormhole": false,
+          "reverse_id": null,
+          "travel_distribution": []
+        }
+      ],
+      "population_delta": null
+    },
+    {
+      "id": "e00000007",
+      "time": 45,
+      "kind": "population_increase",
+      "target": "p0",
+      "severity": 1,
+      "resource": null,
+      "recovery_time": null,
+      "mission": null,
+      "colony": null,
+      "routes": [],
+      "population_delta": 200
+    },
+    {
+      "id": "e00000008",
+      "time": 50,
+      "kind": "resource_unavailable",
+      "target": "p0",
+      "severity": 1,
+      "resource": "food",
+      "recovery_time": 70,
+      "mission": null,
+      "colony": null,
+      "routes": [],
+      "population_delta": null
+    },
+    {
+      "id": "e00000009",
+      "time": 55,
+      "kind": "new_mission",
+      "target": "event_m9",
+      "severity": 1,
+      "resource": null,
+      "recovery_time": null,
+      "mission": {
+        "id": "event_m9",
+        "origin": "p0",
+        "destination": "p1",
+        "cargo_type": "food",
+        "cargo_amount": 30,
+        "deadline": 115,
+        "priority": 10,
+        "importance": 10,
+        "required_capabilities": [],
+        "release_time": 55
+      },
+      "colony": null,
+      "routes": [],
+      "population_delta": null
+    },
+    {
+      "id": "e00000010",
+      "time": 60,
+      "kind": "route_danger_increase",
+      "target": "r11",
+      "severity": 0.9,
+      "resource": null,
+      "recovery_time": null,
+      "mission": null,
+      "colony": null,
+      "routes": [],
+      "population_delta": null
+    },
+    {
+      "id": "e00000011",
+      "time": 65,
+      "kind": "mechanical_failure",
+      "target": "s3",
+      "severity": 1,
+      "resource": null,
+      "recovery_time": 85,
+      "mission": null,
+      "colony": null,
+      "routes": [],
+      "population_delta": null
+    }
+  ]
+}

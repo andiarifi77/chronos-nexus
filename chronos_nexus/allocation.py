@@ -15,6 +15,7 @@ from .models import Mission
 from .output import AllocationDemand, Plan
 from .prediction import DeliveryPromise, predict
 from .validation import check
+from .search_budget import charge
 
 
 @dataclass(frozen=True)
@@ -83,7 +84,7 @@ def edge_cost(edge, policy):
                                     + 1 - F(str(edge.reliability))))
 
 
-def allocate(observation, projections, policy=None):
+def allocate(observation, projections, policy=None, *, resource_order=(), excluded_sources=frozenset()):
     policy = AllocationPolicy() if policy is None else policy
     end = min(observation.time + policy.horizon, observation.horizon)
     residual = capacity_envelope(observation, end)
@@ -99,6 +100,8 @@ def allocate(observation, projections, policy=None):
     objective, reduced, augmentations, expanded = F(0), False, 0, 0
     candidate_nodes, candidate_edges = 0, 0
     resources = sorted(observation.resources, key=lambda r: (not r.essential, -r.importance, r.id))
+    rank = {r: i for i, r in enumerate(resource_order)}
+    resources.sort(key=lambda r: rank.get(r.id, len(rank)))
     for resource in resources:
         rows = grouped[resource.id]
         needs = [p for p in rows if p.demand and p.available]
@@ -113,6 +116,7 @@ def allocate(observation, projections, policy=None):
         heapq.heapify(heap)
         nodes = set()
         while heap and len(nodes) < policy.max_nodes:
+            charge("allocation_nodes")
             d, v = heapq.heappop(heap)
             if v in nodes or distances[v] != d:
                 continue
@@ -128,7 +132,8 @@ def allocate(observation, projections, policy=None):
                     heapq.heappush(heap, (value, e.origin))
         candidates = [e for e in routes.values() if e.origin in nodes and e.destination in nodes
                       and residual[e.id] >= resource.cargo_volume]
-        donors = sorted((p for p in rows if p.surplus and p.location in nodes),
+        donors = sorted((p for p in rows if p.surplus and p.location in nodes
+                         and (p.location, p.resource) not in excluded_sources),
                         key=lambda p: (-p.surplus, p.location))
         reduced |= bool(heap) or len(candidates) > policy.max_edges or len(needs) > len(targets) or len(donors) > policy.max_sources
         candidates = heapq.nsmallest(policy.max_edges, candidates, key=lambda e: (prices[e.id], e.id))

@@ -1,0 +1,1807 @@
+{
+  "schema_version": 1,
+  "planet_count": 1,
+  "route_count": 24,
+  "configuration": {
+    "score_scales": {
+      "cost": 1000,
+      "waste": 1000,
+      "risk": 1000,
+      "energy": 1000,
+      "economy": 100,
+      "science": 100,
+      "resource_units": {
+        "food": 1,
+        "fuel": 1
+      },
+      "economic_weights": {
+        "food": 1
+      },
+      "fuel_credit_price": 1
+    },
+    "construction_budget": 1000,
+    "horizon": 40,
+    "planning_horizon": 40,
+    "budget": {
+      "planning_seconds": 10,
+      "run_seconds": 120,
+      "memory_bytes": 536870912,
+      "output_reserve_fraction": 0.1
+    },
+    "mortality_per_day": 0,
+    "refueling_minutes": 1,
+    "loading_minutes": 1
+  },
+  "resources": [
+    {
+      "id": "food",
+      "unit": "unit",
+      "cargo_volume": 1,
+      "importance": 1,
+      "essential": true
+    },
+    {
+      "id": "fuel",
+      "unit": "unit",
+      "cargo_volume": 1,
+      "importance": 1,
+      "essential": false
+    }
+  ],
+  "locations": [
+    {
+      "id": "p0",
+      "kind": "planet",
+      "coordinates": [
+        0,
+        0,
+        0
+      ],
+      "population": 100,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 1,
+      "strategic_importance": 1,
+      "refueling": true,
+      "startup_bundle": {}
+    },
+    {
+      "id": "q0",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    },
+    {
+      "id": "p1",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    },
+    {
+      "id": "q1",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    },
+    {
+      "id": "p2",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    },
+    {
+      "id": "q2",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    },
+    {
+      "id": "p3",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    },
+    {
+      "id": "q3",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    },
+    {
+      "id": "p4",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    },
+    {
+      "id": "q4",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    },
+    {
+      "id": "p5",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    },
+    {
+      "id": "q5",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    },
+    {
+      "id": "p6",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    },
+    {
+      "id": "q6",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    },
+    {
+      "id": "p7",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    },
+    {
+      "id": "q7",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    },
+    {
+      "id": "p8",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    },
+    {
+      "id": "q8",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    },
+    {
+      "id": "p9",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    },
+    {
+      "id": "q9",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    },
+    {
+      "id": "p10",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    },
+    {
+      "id": "q10",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    },
+    {
+      "id": "p11",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    },
+    {
+      "id": "q11",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    }
+  ],
+  "routes": [
+    {
+      "id": "p0:q0",
+      "origin": "p0",
+      "destination": "q0",
+      "distance": 2,
+      "travel_time": 2,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "q0:p0",
+      "origin": "q0",
+      "destination": "p0",
+      "distance": 2,
+      "travel_time": 2,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "p1:q1",
+      "origin": "p1",
+      "destination": "q1",
+      "distance": 2,
+      "travel_time": 2,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "q1:p1",
+      "origin": "q1",
+      "destination": "p1",
+      "distance": 2,
+      "travel_time": 2,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "p2:q2",
+      "origin": "p2",
+      "destination": "q2",
+      "distance": 2,
+      "travel_time": 2,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "q2:p2",
+      "origin": "q2",
+      "destination": "p2",
+      "distance": 2,
+      "travel_time": 2,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "p3:q3",
+      "origin": "p3",
+      "destination": "q3",
+      "distance": 2,
+      "travel_time": 2,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "q3:p3",
+      "origin": "q3",
+      "destination": "p3",
+      "distance": 2,
+      "travel_time": 2,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "p4:q4",
+      "origin": "p4",
+      "destination": "q4",
+      "distance": 2,
+      "travel_time": 2,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "q4:p4",
+      "origin": "q4",
+      "destination": "p4",
+      "distance": 2,
+      "travel_time": 2,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "p5:q5",
+      "origin": "p5",
+      "destination": "q5",
+      "distance": 2,
+      "travel_time": 2,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "q5:p5",
+      "origin": "q5",
+      "destination": "p5",
+      "distance": 2,
+      "travel_time": 2,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "p6:q6",
+      "origin": "p6",
+      "destination": "q6",
+      "distance": 2,
+      "travel_time": 2,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "q6:p6",
+      "origin": "q6",
+      "destination": "p6",
+      "distance": 2,
+      "travel_time": 2,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "p7:q7",
+      "origin": "p7",
+      "destination": "q7",
+      "distance": 2,
+      "travel_time": 2,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "q7:p7",
+      "origin": "q7",
+      "destination": "p7",
+      "distance": 2,
+      "travel_time": 2,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "p8:q8",
+      "origin": "p8",
+      "destination": "q8",
+      "distance": 2,
+      "travel_time": 2,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "q8:p8",
+      "origin": "q8",
+      "destination": "p8",
+      "distance": 2,
+      "travel_time": 2,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "p9:q9",
+      "origin": "p9",
+      "destination": "q9",
+      "distance": 2,
+      "travel_time": 2,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "q9:p9",
+      "origin": "q9",
+      "destination": "p9",
+      "distance": 2,
+      "travel_time": 2,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "p10:q10",
+      "origin": "p10",
+      "destination": "q10",
+      "distance": 2,
+      "travel_time": 2,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "q10:p10",
+      "origin": "q10",
+      "destination": "p10",
+      "distance": 2,
+      "travel_time": 2,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "p11:q11",
+      "origin": "p11",
+      "destination": "q11",
+      "distance": 2,
+      "travel_time": 2,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "q11:p11",
+      "origin": "q11",
+      "destination": "p11",
+      "distance": 2,
+      "travel_time": 2,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    }
+  ],
+  "spacecraft": [
+    {
+      "id": "s0",
+      "location": "p0",
+      "cargo_capacity": 10,
+      "fuel_capacity": 0,
+      "speed": 1,
+      "current_fuel": 0,
+      "availability_time": 20,
+      "reliability": 1,
+      "operating_cost": 1,
+      "capabilities": [],
+      "cargo": {}
+    },
+    {
+      "id": "s1",
+      "location": "p1",
+      "cargo_capacity": 10,
+      "fuel_capacity": 0,
+      "speed": 1,
+      "current_fuel": 0,
+      "availability_time": 20,
+      "reliability": 1,
+      "operating_cost": 1,
+      "capabilities": [],
+      "cargo": {}
+    },
+    {
+      "id": "s2",
+      "location": "p2",
+      "cargo_capacity": 10,
+      "fuel_capacity": 0,
+      "speed": 1,
+      "current_fuel": 0,
+      "availability_time": 20,
+      "reliability": 1,
+      "operating_cost": 1,
+      "capabilities": [],
+      "cargo": {}
+    },
+    {
+      "id": "s3",
+      "location": "p3",
+      "cargo_capacity": 10,
+      "fuel_capacity": 0,
+      "speed": 1,
+      "current_fuel": 0,
+      "availability_time": 20,
+      "reliability": 1,
+      "operating_cost": 1,
+      "capabilities": [],
+      "cargo": {}
+    },
+    {
+      "id": "s4",
+      "location": "p4",
+      "cargo_capacity": 10,
+      "fuel_capacity": 0,
+      "speed": 1,
+      "current_fuel": 0,
+      "availability_time": 20,
+      "reliability": 1,
+      "operating_cost": 1,
+      "capabilities": [],
+      "cargo": {}
+    },
+    {
+      "id": "s5",
+      "location": "p5",
+      "cargo_capacity": 10,
+      "fuel_capacity": 0,
+      "speed": 1,
+      "current_fuel": 0,
+      "availability_time": 20,
+      "reliability": 1,
+      "operating_cost": 1,
+      "capabilities": [],
+      "cargo": {}
+    },
+    {
+      "id": "s6",
+      "location": "p6",
+      "cargo_capacity": 10,
+      "fuel_capacity": 0,
+      "speed": 1,
+      "current_fuel": 0,
+      "availability_time": 20,
+      "reliability": 1,
+      "operating_cost": 1,
+      "capabilities": [],
+      "cargo": {}
+    },
+    {
+      "id": "s7",
+      "location": "p7",
+      "cargo_capacity": 10,
+      "fuel_capacity": 0,
+      "speed": 1,
+      "current_fuel": 0,
+      "availability_time": 20,
+      "reliability": 1,
+      "operating_cost": 1,
+      "capabilities": [],
+      "cargo": {}
+    },
+    {
+      "id": "s8",
+      "location": "p8",
+      "cargo_capacity": 10,
+      "fuel_capacity": 0,
+      "speed": 1,
+      "current_fuel": 0,
+      "availability_time": 20,
+      "reliability": 1,
+      "operating_cost": 1,
+      "capabilities": [],
+      "cargo": {}
+    },
+    {
+      "id": "s9",
+      "location": "p9",
+      "cargo_capacity": 10,
+      "fuel_capacity": 0,
+      "speed": 1,
+      "current_fuel": 0,
+      "availability_time": 20,
+      "reliability": 1,
+      "operating_cost": 1,
+      "capabilities": [],
+      "cargo": {}
+    },
+    {
+      "id": "s10",
+      "location": "p10",
+      "cargo_capacity": 10,
+      "fuel_capacity": 0,
+      "speed": 1,
+      "current_fuel": 0,
+      "availability_time": 20,
+      "reliability": 1,
+      "operating_cost": 1,
+      "capabilities": [],
+      "cargo": {}
+    },
+    {
+      "id": "s11",
+      "location": "p11",
+      "cargo_capacity": 10,
+      "fuel_capacity": 0,
+      "speed": 1,
+      "current_fuel": 0,
+      "availability_time": 20,
+      "reliability": 1,
+      "operating_cost": 1,
+      "capabilities": [],
+      "cargo": {}
+    }
+  ],
+  "fleets": [],
+  "missions": [
+    {
+      "id": "m0",
+      "origin": "p0",
+      "destination": "q0",
+      "cargo_type": "food",
+      "cargo_amount": 2,
+      "deadline": 38,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m1",
+      "origin": "p1",
+      "destination": "q1",
+      "cargo_type": "food",
+      "cargo_amount": 2,
+      "deadline": 38,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m2",
+      "origin": "p2",
+      "destination": "q2",
+      "cargo_type": "food",
+      "cargo_amount": 2,
+      "deadline": 38,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m3",
+      "origin": "p3",
+      "destination": "q3",
+      "cargo_type": "food",
+      "cargo_amount": 2,
+      "deadline": 38,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m4",
+      "origin": "p4",
+      "destination": "q4",
+      "cargo_type": "food",
+      "cargo_amount": 2,
+      "deadline": 38,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m5",
+      "origin": "p5",
+      "destination": "q5",
+      "cargo_type": "food",
+      "cargo_amount": 2,
+      "deadline": 38,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m6",
+      "origin": "p6",
+      "destination": "q6",
+      "cargo_type": "food",
+      "cargo_amount": 2,
+      "deadline": 38,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m7",
+      "origin": "p7",
+      "destination": "q7",
+      "cargo_type": "food",
+      "cargo_amount": 2,
+      "deadline": 38,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m8",
+      "origin": "p8",
+      "destination": "q8",
+      "cargo_type": "food",
+      "cargo_amount": 2,
+      "deadline": 38,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m9",
+      "origin": "p9",
+      "destination": "q9",
+      "cargo_type": "food",
+      "cargo_amount": 2,
+      "deadline": 38,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m10",
+      "origin": "p10",
+      "destination": "q10",
+      "cargo_type": "food",
+      "cargo_amount": 2,
+      "deadline": 38,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    },
+    {
+      "id": "m11",
+      "origin": "p11",
+      "destination": "q11",
+      "cargo_type": "food",
+      "cargo_amount": 2,
+      "deadline": 38,
+      "priority": 1,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    }
+  ],
+  "infrastructure": [],
+  "events": [
+    {
+      "id": "change0",
+      "time": 2,
+      "kind": "production_decrease",
+      "target": "p0",
+      "severity": 0.6,
+      "resource": "food",
+      "recovery_time": null,
+      "mission": null,
+      "colony": null,
+      "routes": [],
+      "population_delta": null
+    },
+    {
+      "id": "change1",
+      "time": 4,
+      "kind": "production_decrease",
+      "target": "p0",
+      "severity": 0.6,
+      "resource": "food",
+      "recovery_time": null,
+      "mission": null,
+      "colony": null,
+      "routes": [],
+      "population_delta": null
+    },
+    {
+      "id": "change2",
+      "time": 6,
+      "kind": "production_decrease",
+      "target": "p0",
+      "severity": 0.6,
+      "resource": "food",
+      "recovery_time": null,
+      "mission": null,
+      "colony": null,
+      "routes": [],
+      "population_delta": null
+    },
+    {
+      "id": "change3",
+      "time": 8,
+      "kind": "production_decrease",
+      "target": "p0",
+      "severity": 0.6,
+      "resource": "food",
+      "recovery_time": null,
+      "mission": null,
+      "colony": null,
+      "routes": [],
+      "population_delta": null
+    }
+  ]
+}

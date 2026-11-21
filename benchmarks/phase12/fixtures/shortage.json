@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "planet_count": 1,
+  "route_count": 2,
+  "configuration": {
+    "score_scales": {
+      "cost": 1000,
+      "waste": 1000,
+      "risk": 1000,
+      "energy": 1000,
+      "economy": 100,
+      "science": 100,
+      "resource_units": {
+        "food": 1,
+        "fuel": 1
+      },
+      "economic_weights": {
+        "food": 1
+      },
+      "fuel_credit_price": 1
+    },
+    "construction_budget": 1000,
+    "horizon": 60,
+    "planning_horizon": 10080,
+    "budget": {
+      "planning_seconds": 10,
+      "run_seconds": 120,
+      "memory_bytes": 536870912,
+      "output_reserve_fraction": 0.1
+    },
+    "mortality_per_day": 0,
+    "refueling_minutes": 1,
+    "loading_minutes": 1
+  },
+  "resources": [
+    {
+      "id": "food",
+      "unit": "unit",
+      "cargo_volume": 1,
+      "importance": 1,
+      "essential": true
+    },
+    {
+      "id": "fuel",
+      "unit": "unit",
+      "cargo_volume": 1,
+      "importance": 1,
+      "essential": false
+    }
+  ],
+  "locations": [
+    {
+      "id": "earth",
+      "kind": "planet",
+      "coordinates": [
+        0,
+        0,
+        0
+      ],
+      "population": 100,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 1,
+      "strategic_importance": 1,
+      "refueling": true,
+      "startup_bundle": {}
+    },
+    {
+      "id": "colony",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 20,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    }
+  ],
+  "routes": [
+    {
+      "id": "out",
+      "origin": "earth",
+      "destination": "colony",
+      "distance": 15,
+      "travel_time": 10,
+      "fuel": 25,
+      "risk": 0.1,
+      "capacity": 500,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": "back",
+      "travel_distribution": []
+    },
+    {
+      "id": "back",
+      "origin": "colony",
+      "destination": "earth",
+      "distance": 15,
+      "travel_time": 10,
+      "fuel": 25,
+      "risk": 0.1,
+      "capacity": 500,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": "out",
+      "travel_distribution": []
+    }
+  ],
+  "spacecraft": [
+    {
+      "id": "ship",
+      "location": "earth",
+      "cargo_capacity": 100,
+      "fuel_capacity": 100,
+      "speed": 1,
+      "current_fuel": 100,
+      "availability_time": 0,
+      "reliability": 1,
+      "operating_cost": 1,
+      "capabilities": [],
+      "cargo": {}
+    }
+  ],
+  "fleets": [],
+  "missions": [],
+  "infrastructure": [],
+  "events": []
+}

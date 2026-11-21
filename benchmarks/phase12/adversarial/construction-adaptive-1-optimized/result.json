@@ -1,0 +1,486 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "plan": {
+    "world_version": 6,
+    "generated_at": 0,
+    "assignments": [
+      {
+        "mission_id": "urgent",
+        "spacecraft_id": "s",
+        "departure": 0,
+        "arrival": 2,
+        "route_ids": [
+          "ab"
+        ],
+        "cargo_type": "food",
+        "cargo_amount": 10
+      }
+    ],
+    "allocations": [
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 10,
+        "scheduled": 10,
+        "unmet": 0
+      }
+    ],
+    "mission_schedule": [
+      {
+        "mission_id": "urgent",
+        "status": "completed",
+        "reason": "delivered"
+      }
+    ],
+    "construction": [],
+    "predicted_shortages": [],
+    "replanning": [
+      {
+        "event_id": "release:urgent:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "urgent"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "delivery:urgent:2",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (delivery)"
+      },
+      {
+        "event_id": "available:schedule:1:urgent:s:2",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (ship_available)"
+      }
+    ],
+    "refueling": [],
+    "transport_requests": [],
+    "allocation_demands": [],
+    "jobs": [
+      {
+        "id": "schedule:1:urgent:s",
+        "spacecraft_ids": [
+          "s"
+        ],
+        "cargo_assignments": {
+          "urgent": "s"
+        },
+        "steps": [
+          {
+            "kind": "load",
+            "start": 0,
+            "end": 1,
+            "location": "a",
+            "route_id": null,
+            "fuel": {}
+          },
+          {
+            "kind": "travel",
+            "start": 1,
+            "end": 2,
+            "location": "a",
+            "route_id": "ab",
+            "fuel": {}
+          }
+        ],
+        "predecessors": [],
+        "fleet_id": null
+      }
+    ],
+    "cancel_jobs": [],
+    "infrastructure_decisions": [
+      {
+        "generated_at": 0,
+        "horizon_end": 10,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 74.995,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 1,
+        "omitted": 0
+      }
+    ]
+  },
+  "civilization_score": 74.995,
+  "statistics": {
+    "states_explored": {
+      "value": 11,
+      "unit": "states",
+      "reason": ""
+    },
+    "completed_missions": {
+      "value": 1,
+      "unit": "missions",
+      "reason": ""
+    },
+    "resources_delivered": {
+      "value": {
+        "food": 10.0,
+        "fuel": 0.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    },
+    "civilization_score": {
+      "value": 74.995,
+      "unit": "points",
+      "reason": ""
+    },
+    "average_replanning_seconds": {
+      "value": 0.06735042500076815,
+      "unit": "seconds_per_planning_call",
+      "reason": ""
+    },
+    "resource_waste": {
+      "value": {
+        "food": 0.0,
+        "fuel": 0.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    },
+    "fuel_consumed": {
+      "value": 0,
+      "unit": "fuel_units",
+      "reason": ""
+    },
+    "total_risk": {
+      "value": 0.0,
+      "unit": "risk_ship_minutes",
+      "reason": ""
+    },
+    "candidate_solutions_evaluated": {
+      "value": 20,
+      "unit": "candidates",
+      "reason": ""
+    },
+    "search_space_reduction_percent": {
+      "value": null,
+      "unit": "percent",
+      "reason": "requires a paired search on the same observation with matching limits"
+    },
+    "transportation_cost": {
+      "value": 1.0,
+      "unit": "credits",
+      "reason": ""
+    },
+    "graph_nodes_explored": {
+      "value": 15,
+      "unit": "forward_and_heuristic_node_expansions",
+      "reason": ""
+    },
+    "failed_missions": {
+      "value": 0,
+      "unit": "missions",
+      "reason": ""
+    },
+    "population_survival_rate": {
+      "value": 1.0,
+      "unit": "fraction",
+      "reason": ""
+    },
+    "dynamic_events_handled": {
+      "value": 0,
+      "unit": "external_events",
+      "reason": ""
+    },
+    "execution_seconds": {
+      "value": 0.28210650000255555,
+      "unit": "simulation_seconds",
+      "reason": ""
+    },
+    "peak_memory_bytes": {
+      "value": 27291648,
+      "unit": "process_peak_resident_bytes",
+      "reason": ""
+    },
+    "distance_travelled": {
+      "value": 1.0,
+      "unit": "distance_units",
+      "reason": ""
+    },
+    "resource_shortages": {
+      "value": {
+        "food": 0.0,
+        "fuel": 0.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    }
+  },
+  "score_components": {
+    "survival": 1.0,
+    "resource_security": 1.0,
+    "economy": 0.0,
+    "science": 0.0,
+    "expansion": 0.0,
+    "mission_success": 1.0,
+    "mission_failure": 0.0,
+    "quality": 0.75,
+    "admitted_population": 200,
+    "deaths": 0,
+    "final_population": 200,
+    "construction_spent": 0,
+    "construction_remaining": 1000,
+    "completed_facilities": 0,
+    "final_strategic_importance": 3,
+    "local_evaluation_utility": 74.78203729573949
+  },
+  "accounting": {
+    "initial": {
+      "food": 210.0,
+      "fuel": 300.0
+    },
+    "introduced": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "produced": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "consumed": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "requested": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "shortage": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "waste": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "lost": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "delivered": {
+      "food": 10.0,
+      "fuel": 0.0
+    },
+    "materials": {
+      "food": 0.0,
+      "fuel": 0.0
+    }
+  },
+  "diagnostics": [
+    "Allocation is a priority-ordered, single-resource static flow relaxation; unmet demand includes requests without spacecraft assignments. Forecast rows are snapshots, not additive.",
+    "Hybrid/control acceptance uses a public nominal rollout with an optional reliability penalty, not expected nonlinear stochastic utility. Cooperative search budgets are not hard whole-run limits; trace score is not final realized score.",
+    "End-to-end process timing and budget compliance are reported in the adjacent .control.json file."
+  ],
+  "routing_statistics": {},
+  "allocation_statistics": {
+    "calls": 13,
+    "augmentations": 0,
+    "flow_nodes_expanded": 0,
+    "candidate_nodes": 0,
+    "candidate_edges": 0,
+    "reduced_calls": 0,
+    "requests": 0
+  },
+  "scheduling_statistics": {
+    "calls": 8,
+    "candidate_jobs": 6,
+    "path_expanded": 9,
+    "path_generated": 3,
+    "incomplete_paths": 0,
+    "local_trials": 0,
+    "accepted_moves": 0,
+    "rollbacks": 0,
+    "replacements": 0,
+    "candidate_reductions": 0,
+    "heuristic_nodes": 6,
+    "heuristic_edges": 12,
+    "allocation_candidates": 0,
+    "bound_signature_edges": 0,
+    "bound_invalidations": 0,
+    "reused_bounds": 0,
+    "retention_checks": 0
+  },
+  "infrastructure_statistics": {
+    "candidates": 8,
+    "states": 8,
+    "trials": 0,
+    "improvements": 0,
+    "omitted": 0,
+    "dp_calls": 8,
+    "greedy_calls": 0
+  },
+  "replanning_statistics": {
+    "batches": 2,
+    "changes": 3,
+    "affected_decisions": 0,
+    "validations": 0,
+    "invalidated_jobs": 0,
+    "invalidated_legacy": 0,
+    "retained_jobs": 0,
+    "opportunity_candidates": 0,
+    "opportunity_omitted": 0,
+    "index_updates": 40,
+    "dependency_links_visited": 0
+  },
+  "hybrid_statistics": {
+    "calls": 1,
+    "facility_omissions": 0,
+    "screened_targets": 6,
+    "target_omissions": 0,
+    "evaluated_plans": 6,
+    "trials": 5,
+    "transport_trials": 4,
+    "construction_trials": 1,
+    "accepted": 1,
+    "work_evaluations": 7,
+    "work_rollout_segments": 26,
+    "work_portfolio_evaluations": 4,
+    "work_forecast_segments": 172,
+    "work_dp_cells": 4,
+    "work_screening": 66,
+    "work_schedule_candidates": 5,
+    "work_bound_nodes": 6,
+    "work_path_expanded": 9,
+    "work_path_generated": 3,
+    "work_uncertainty_states": 18
+  },
+  "hybrid_trace": [],
+  "uncertainty_statistics": {
+    "route_trials": 1,
+    "route_failures": 0,
+    "spacecraft_trials": 1,
+    "spacecraft_failures": 0,
+    "traversals": 1
+  },
+  "control_statistics": {
+    "calls": 4,
+    "fast_completed": 4,
+    "accepted": 2,
+    "hybrid_completed": 1,
+    "selected_hybrid": 1,
+    "work_forecast_segments": 407,
+    "work_screening": 82,
+    "work_evaluations": 19,
+    "work_rollout_segments": 67,
+    "work_portfolio_evaluations": 12,
+    "work_dp_cells": 8,
+    "work_schedule_candidates": 6,
+    "work_bound_nodes": 6,
+    "work_path_expanded": 9,
+    "work_path_generated": 3,
+    "work_uncertainty_states": 20,
+    "greedy_completed": 3,
+    "selected_greedy": 3
+  },
+  "control_trace": [
+    {
+      "time": 0,
+      "algorithm": "hybrid",
+      "reason": "joint opportunities and target gap justify bounded repair",
+      "allowance_seconds": 0.5,
+      "size": 5,
+      "urgency": 1,
+      "uncertainty": 0.0,
+      "memory_headroom": 0.9501800537109375,
+      "target_quality": 75,
+      "estimated_quality": 74.995,
+      "elapsed_seconds": 0.15485520008951426,
+      "work": {
+        "forecast_segments": 222,
+        "screening": 70,
+        "evaluations": 10,
+        "rollout_segments": 37,
+        "portfolio_evaluations": 6,
+        "dp_cells": 8,
+        "schedule_candidates": 6,
+        "bound_nodes": 6,
+        "path_expanded": 9,
+        "path_generated": 3,
+        "uncertainty_states": 20
+      }
+    },
+    {
+      "time": 1,
+      "algorithm": "greedy",
+      "reason": "bounded order search fits current state and allowance",
+      "allowance_seconds": 0.5,
+      "size": 5,
+      "urgency": 0,
+      "uncertainty": 0.0,
+      "memory_headroom": 0.94970703125,
+      "target_quality": 75,
+      "estimated_quality": 74.995,
+      "elapsed_seconds": 0.04111160000320524,
+      "work": {
+        "forecast_segments": 65,
+        "screening": 4,
+        "evaluations": 3,
+        "rollout_segments": 12,
+        "portfolio_evaluations": 2,
+        "dp_cells": 0
+      }
+    },
+    {
+      "time": 2,
+      "algorithm": "greedy",
+      "reason": "bounded order search fits current state and allowance",
+      "allowance_seconds": 0.5,
+      "size": 4,
+      "urgency": 0,
+      "uncertainty": 0.0,
+      "memory_headroom": 0.94952392578125,
+      "target_quality": 75,
+      "estimated_quality": 74.995,
+      "elapsed_seconds": 0.019773000036366284,
+      "work": {
+        "forecast_segments": 60,
+        "screening": 4,
+        "evaluations": 3,
+        "rollout_segments": 9,
+        "portfolio_evaluations": 2,
+        "dp_cells": 0
+      }
+    },
+    {
+      "time": 6,
+      "algorithm": "greedy",
+      "reason": "bounded order search fits current state and allowance",
+      "allowance_seconds": 0.5,
+      "size": 4,
+      "urgency": 0,
+      "uncertainty": 0.0,
+      "memory_headroom": 0.949371337890625,
+      "target_quality": 75,
+      "estimated_quality": 74.995,
+      "elapsed_seconds": 0.03685749997384846,
+      "work": {
+        "forecast_segments": 60,
+        "screening": 4,
+        "evaluations": 3,
+        "rollout_segments": 9,
+        "portfolio_evaluations": 2,
+        "dp_cells": 0
+      }
+    }
+  ],
+  "runtime_statistics": {
+    "elapsed_seconds": 1.6680276000406593,
+    "memory_limit_bytes": 536870912,
+    "time_limit_seconds": 30.0,
+    "observed_simulation_time": 10,
+    "worker_peak_resident_bytes": 27316224,
+    "requested_horizon": 10
+  }
+}

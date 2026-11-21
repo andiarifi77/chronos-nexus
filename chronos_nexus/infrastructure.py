@@ -11,6 +11,7 @@ from .output import Construction, InfrastructureDecision
 from .prediction import _project, promise_events
 from .schedule_validation import StockBudget
 from .validation import ValidationError, check
+from .search_budget import charge
 
 
 @dataclass(frozen=True)
@@ -63,6 +64,7 @@ class Portfolio:
         self.site_value = lru_cache(maxsize=512)(self._site_value)
 
     def _site_value(self, location, ids):
+        charge("portfolio_evaluations")
         o, site = self.local[location], self.sites[location]
         facilities = [self.by_id[i] for i in ids]
         builds = tuple((f, o.time+f.construction_time) for f in facilities)

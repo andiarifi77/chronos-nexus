@@ -1,0 +1,959 @@
+{
+  "case": "small",
+  "policy": "adaptive",
+  "repeat": 1,
+  "revision": "optimized",
+  "group": "scales",
+  "command": [
+    "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+    "-m",
+    "chronos_nexus",
+    "simulate",
+    "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase12\\small",
+    "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\benchmarks\\phase12\\scales\\small-adaptive-1-optimized\\result.json",
+    "--limits",
+    "process",
+    "--horizon",
+    "360",
+    "--planning-horizon",
+    "120",
+    "--run-seconds",
+    "30",
+    "--planning-seconds",
+    "0.25",
+    "--memory-mib",
+    "512",
+    "--outcome-seed",
+    "3202",
+    "--planner-seed",
+    "4202",
+    "--scheduler",
+    "adaptive",
+    "--uncertainty",
+    "aware"
+  ],
+  "cwd": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA",
+  "source_sha256": "f7e715ccf1ad503a99c1d42486cfbd770ed368fd4265b38742c1609c6f7af713",
+  "input": {
+    "manifest": {
+      "generator_version": 1,
+      "config": {
+        "planets": 100,
+        "routes": 500,
+        "missions": 50,
+        "ships": 16,
+        "events": 24,
+        "facilities": 16,
+        "seed": 1201,
+        "topology": "connected",
+        "shortages": false,
+        "tight_deadlines": false,
+        "event_seed": 2201
+      },
+      "files": {
+        "initial.json": {
+          "sha256": "9a975e582c7b755701df015d29dd34a6e56c771b53aa545af795e4a0dbabcef1",
+          "bytes": 247461
+        },
+        "events.private.jsonl": {
+          "sha256": "59d4e92e9a630292e2c7f8b9c836d6c6088e897b9ef3440481062692fd2abee8",
+          "bytes": 8119
+        }
+      }
+    },
+    "generation_seconds": 0.1739778999472037,
+    "generator_process_peak_bytes": 29691904,
+    "generator_source": "772612256de87d5e84dc2a543a996abf614780fb6848d0e134abd5fe06c745f9"
+  },
+  "run_seconds": 30,
+  "planning_seconds": 0.25,
+  "memory_mib": 512,
+  "horizon": 360,
+  "planning_horizon": 120,
+  "world_seed": 1201,
+  "event_seed": 2201,
+  "outcome_seed": 3202,
+  "planner_seed": 4202,
+  "exit_code": 0,
+  "process_seconds": 20.08292580000125,
+  "control": {
+    "mode": "process",
+    "time_limit_seconds": 30.0,
+    "memory_limit_bytes": 536870912,
+    "scope": "CLI entry through result publication; child startup, input and output included",
+    "outcome_stream_version": 2,
+    "outcome_seed": 3202,
+    "planner_seed": 4202,
+    "peak_worker_tree_commit_bytes": 28766208,
+    "kernel_memory_limit": "Windows job committed bytes",
+    "hard_worker_termination": true,
+    "validated_checkpoint": true,
+    "status": "completed",
+    "elapsed_seconds": 19.42659950000234,
+    "sampled_peak_tree_resident_bytes": 75464704,
+    "time_budget_met": true,
+    "sampled_resident_budget_met": true,
+    "output_bytes": 853960,
+    "score": 47.28881720350297,
+    "local_evaluation_utility": 45.71258264048198
+  },
+  "status": "completed",
+  "observed_time": 360,
+  "statistics": {
+    "states_explored": {
+      "value": 0,
+      "unit": "states",
+      "reason": ""
+    },
+    "completed_missions": {
+      "value": 0,
+      "unit": "missions",
+      "reason": ""
+    },
+    "resources_delivered": {
+      "value": {
+        "food": 0.0,
+        "water": 0.0,
+        "energy": 0.0,
+        "fuel": 0.0,
+        "medicine": 0.0,
+        "rare_minerals": 0.0,
+        "construction_materials": 0.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    },
+    "civilization_score": {
+      "value": 47.28881720350297,
+      "unit": "points",
+      "reason": ""
+    },
+    "average_replanning_seconds": {
+      "value": 0.440030351510469,
+      "unit": "seconds_per_planning_call",
+      "reason": ""
+    },
+    "resource_waste": {
+      "value": {
+        "food": 8750.0,
+        "water": 9804.0,
+        "energy": 9798.0,
+        "fuel": 10682.000202687452,
+        "medicine": 10045.0,
+        "rare_minerals": 12150.0,
+        "construction_materials": 12083.000304031177
+      },
+      "unit": "resource_units",
+      "reason": ""
+    },
+    "fuel_consumed": {
+      "value": 0,
+      "unit": "fuel_units",
+      "reason": ""
+    },
+    "total_risk": {
+      "value": 0.0,
+      "unit": "risk_ship_minutes",
+      "reason": ""
+    },
+    "candidate_solutions_evaluated": {
+      "value": 0,
+      "unit": "candidates",
+      "reason": ""
+    },
+    "search_space_reduction_percent": {
+      "value": null,
+      "unit": "percent",
+      "reason": "requires a paired search on the same observation with matching limits"
+    },
+    "transportation_cost": {
+      "value": 0.0,
+      "unit": "credits",
+      "reason": ""
+    },
+    "graph_nodes_explored": {
+      "value": 0,
+      "unit": "forward_and_heuristic_node_expansions",
+      "reason": ""
+    },
+    "failed_missions": {
+      "value": 7,
+      "unit": "missions",
+      "reason": ""
+    },
+    "population_survival_rate": {
+      "value": 0.9999641628440367,
+      "unit": "fraction",
+      "reason": ""
+    },
+    "dynamic_events_handled": {
+      "value": 24,
+      "unit": "external_events",
+      "reason": ""
+    },
+    "execution_seconds": {
+      "value": 17.891971400007606,
+      "unit": "simulation_seconds",
+      "reason": ""
+    },
+    "peak_memory_bytes": {
+      "value": 36200448,
+      "unit": "process_peak_resident_bytes",
+      "reason": ""
+    },
+    "distance_travelled": {
+      "value": 0.0,
+      "unit": "distance_units",
+      "reason": ""
+    },
+    "resource_shortages": {
+      "value": {
+        "food": 7720.45883805189,
+        "water": 6759.76192636662,
+        "energy": 8016.0,
+        "fuel": 7824.317617866005,
+        "medicine": 8071.0,
+        "rare_minerals": 4201.75682382134,
+        "construction_materials": 9377.481622521704
+      },
+      "unit": "resource_units",
+      "reason": ""
+    }
+  },
+  "score_components": {
+    "survival": 0.9999641628440367,
+    "resource_security": 0.9315388601584678,
+    "economy": 9e-05,
+    "science": 7e-05,
+    "expansion": 0.0,
+    "mission_success": 0.0,
+    "mission_failure": 1.0,
+    "quality": 0.5828881720350299,
+    "admitted_population": 55808,
+    "deaths": 2,
+    "final_population": 55806,
+    "construction_spent": 0,
+    "construction_remaining": 10000,
+    "completed_facilities": 0,
+    "final_strategic_importance": 304,
+    "local_evaluation_utility": 45.87226084577093
+  },
+  "diagnostics": [
+    "Allocation is a priority-ordered, single-resource static flow relaxation; unmet demand includes requests without spacecraft assignments. Forecast rows are snapshots, not additive.",
+    "Hybrid/control acceptance uses a public nominal rollout with an optional reliability penalty, not expected nonlinear stochastic utility. Cooperative search budgets are not hard whole-run limits; trace score is not final realized score.",
+    "End-to-end process timing and budget compliance are reported in the adjacent .control.json file."
+  ],
+  "counters": {
+    "routing_statistics": {},
+    "allocation_statistics": {
+      "calls": 0,
+      "augmentations": 0,
+      "flow_nodes_expanded": 0,
+      "candidate_nodes": 0,
+      "candidate_edges": 0,
+      "reduced_calls": 0,
+      "requests": 0
+    },
+    "scheduling_statistics": {
+      "calls": 33,
+      "candidate_jobs": 0,
+      "path_expanded": 0,
+      "path_generated": 0,
+      "incomplete_paths": 0,
+      "local_trials": 0,
+      "accepted_moves": 0,
+      "rollbacks": 0,
+      "replacements": 0,
+      "candidate_reductions": 0,
+      "heuristic_nodes": 0,
+      "heuristic_edges": 0,
+      "allocation_candidates": 0,
+      "bound_signature_edges": 0,
+      "bound_invalidations": 0,
+      "reused_bounds": 0,
+      "retention_checks": 0
+    },
+    "infrastructure_statistics": {
+      "candidates": 0,
+      "states": 0,
+      "trials": 0,
+      "improvements": 0,
+      "omitted": 0,
+      "dp_calls": 0,
+      "greedy_calls": 0
+    },
+    "replanning_statistics": {
+      "batches": 34,
+      "changes": 3390,
+      "affected_decisions": 0,
+      "validations": 0,
+      "invalidated_jobs": 0,
+      "invalidated_legacy": 0,
+      "retained_jobs": 0,
+      "opportunity_candidates": 0,
+      "opportunity_omitted": 0,
+      "index_updates": 0,
+      "dependency_links_visited": 0
+    },
+    "hybrid_statistics": {},
+    "control_statistics": {
+      "calls": 33,
+      "budget_stops": 33,
+      "selected_greedy": 2,
+      "work_forecast_segments": 49281,
+      "work_screening": 16540,
+      "work_evaluations": 33,
+      "work_rollout_segments": 5500,
+      "selected_fast": 31,
+      "work_portfolio_evaluations": 240,
+      "work_dp_cells": 103152
+    },
+    "uncertainty_statistics": {}
+  },
+  "hybrid_trace": [],
+  "control_trace": [
+    {
+      "time": 0,
+      "algorithm": "greedy",
+      "reason": "bounded order search fits current state and allowance",
+      "allowance_seconds": 0.25,
+      "size": 1300,
+      "urgency": 1,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9492416381835938,
+      "target_quality": 75,
+      "estimated_quality": 73.73400531074907,
+      "elapsed_seconds": 0.35783080011606216,
+      "work": {
+        "forecast_segments": 1400,
+        "screening": 500,
+        "evaluations": 1,
+        "rollout_segments": 115
+      }
+    },
+    {
+      "time": 10,
+      "algorithm": "greedy",
+      "reason": "bounded order search fits current state and allowance",
+      "allowance_seconds": 0.25,
+      "size": 1300,
+      "urgency": 1,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9454803466796875,
+      "target_quality": 75,
+      "estimated_quality": 73.58954222852141,
+      "elapsed_seconds": 0.3248971999855712,
+      "work": {
+        "forecast_segments": 1400,
+        "screening": 500,
+        "evaluations": 1,
+        "rollout_segments": 120
+      }
+    },
+    {
+      "time": 15,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1300,
+      "urgency": 1,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9421157836914062,
+      "target_quality": 75,
+      "estimated_quality": 73.51576149929603,
+      "elapsed_seconds": 0.29898269998375326,
+      "work": {
+        "forecast_segments": 1400,
+        "screening": 500,
+        "evaluations": 1,
+        "rollout_segments": 126
+      }
+    },
+    {
+      "time": 20,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1300,
+      "urgency": 2,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9409332275390625,
+      "target_quality": 75,
+      "estimated_quality": 73.43699193653256,
+      "elapsed_seconds": 0.31238099990878254,
+      "work": {
+        "forecast_segments": 1400,
+        "screening": 500,
+        "evaluations": 1,
+        "rollout_segments": 129
+      }
+    },
+    {
+      "time": 25,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1250,
+      "urgency": 4,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9409332275390625,
+      "target_quality": 75,
+      "estimated_quality": 73.3575394305485,
+      "elapsed_seconds": 0.2776455000275746,
+      "work": {
+        "forecast_segments": 1736,
+        "screening": 500,
+        "evaluations": 1,
+        "rollout_segments": 131,
+        "portfolio_evaluations": 32,
+        "dp_cells": 14736
+      }
+    },
+    {
+      "time": 30,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1265,
+      "urgency": 5,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9405517578125,
+      "target_quality": 75,
+      "estimated_quality": 53.278806669252646,
+      "elapsed_seconds": 0.29821229993831366,
+      "work": {
+        "forecast_segments": 1400,
+        "screening": 500,
+        "evaluations": 1,
+        "rollout_segments": 133
+      }
+    },
+    {
+      "time": 35,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1265,
+      "urgency": 6,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9394378662109375,
+      "target_quality": 75,
+      "estimated_quality": 53.19943516846434,
+      "elapsed_seconds": 0.31720980000682175,
+      "work": {
+        "forecast_segments": 1400,
+        "screening": 500,
+        "evaluations": 1,
+        "rollout_segments": 136
+      }
+    },
+    {
+      "time": 40,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1266,
+      "urgency": 10,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9394378662109375,
+      "target_quality": 75,
+      "estimated_quality": 53.0473732138498,
+      "elapsed_seconds": 0.2828655999619514,
+      "work": {
+        "forecast_segments": 1750,
+        "screening": 501,
+        "evaluations": 1,
+        "rollout_segments": 144,
+        "portfolio_evaluations": 32,
+        "dp_cells": 14736
+      }
+    },
+    {
+      "time": 45,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1266,
+      "urgency": 10,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9394378662109375,
+      "target_quality": 75,
+      "estimated_quality": 52.96140619863719,
+      "elapsed_seconds": 0.28624339995440096,
+      "work": {
+        "forecast_segments": 1750,
+        "screening": 501,
+        "evaluations": 1,
+        "rollout_segments": 144,
+        "portfolio_evaluations": 32,
+        "dp_cells": 14736
+      }
+    },
+    {
+      "time": 50,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1266,
+      "urgency": 14,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9394378662109375,
+      "target_quality": 75,
+      "estimated_quality": 52.846853922575534,
+      "elapsed_seconds": 0.3211453000549227,
+      "work": {
+        "forecast_segments": 1414,
+        "screening": 501,
+        "evaluations": 1,
+        "rollout_segments": 146
+      }
+    },
+    {
+      "time": 55,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1281,
+      "urgency": 19,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9376296997070312,
+      "target_quality": 75,
+      "estimated_quality": 52.76715678711661,
+      "elapsed_seconds": 0.3365029999986291,
+      "work": {
+        "forecast_segments": 1414,
+        "screening": 501,
+        "evaluations": 1,
+        "rollout_segments": 148
+      }
+    },
+    {
+      "time": 60,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1281,
+      "urgency": 21,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9376296997070312,
+      "target_quality": 75,
+      "estimated_quality": 52.68797348259457,
+      "elapsed_seconds": 0.2790828999131918,
+      "work": {
+        "forecast_segments": 1750,
+        "screening": 501,
+        "evaluations": 1,
+        "rollout_segments": 153,
+        "portfolio_evaluations": 32,
+        "dp_cells": 14736
+      }
+    },
+    {
+      "time": 65,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1281,
+      "urgency": 23,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9376296997070312,
+      "target_quality": 75,
+      "estimated_quality": 52.60717797954166,
+      "elapsed_seconds": 0.2775229000253603,
+      "work": {
+        "forecast_segments": 1750,
+        "screening": 501,
+        "evaluations": 1,
+        "rollout_segments": 155,
+        "portfolio_evaluations": 32,
+        "dp_cells": 14736
+      }
+    },
+    {
+      "time": 70,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1281,
+      "urgency": 25,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9376296997070312,
+      "target_quality": 75,
+      "estimated_quality": 52.55466045925983,
+      "elapsed_seconds": 0.28830960008781403,
+      "work": {
+        "forecast_segments": 1414,
+        "screening": 501,
+        "evaluations": 1,
+        "rollout_segments": 160
+      }
+    },
+    {
+      "time": 75,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1281,
+      "urgency": 30,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.937469482421875,
+      "target_quality": 75,
+      "estimated_quality": 52.46758773527738,
+      "elapsed_seconds": 0.31268730002921075,
+      "work": {
+        "forecast_segments": 1414,
+        "screening": 501,
+        "evaluations": 1,
+        "rollout_segments": 166
+      }
+    },
+    {
+      "time": 80,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1281,
+      "urgency": 33,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9363327026367188,
+      "target_quality": 75,
+      "estimated_quality": 52.37968918591306,
+      "elapsed_seconds": 0.2831037000287324,
+      "work": {
+        "forecast_segments": 1750,
+        "screening": 501,
+        "evaluations": 1,
+        "rollout_segments": 165,
+        "portfolio_evaluations": 32,
+        "dp_cells": 14736
+      }
+    },
+    {
+      "time": 85,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1229,
+      "urgency": 35,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9363327026367188,
+      "target_quality": 75,
+      "estimated_quality": 52.290101001823864,
+      "elapsed_seconds": 0.28033390000928193,
+      "work": {
+        "forecast_segments": 1750,
+        "screening": 501,
+        "evaluations": 1,
+        "rollout_segments": 173,
+        "portfolio_evaluations": 32,
+        "dp_cells": 14736
+      }
+    },
+    {
+      "time": 90,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1229,
+      "urgency": 38,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9363327026367188,
+      "target_quality": 75,
+      "estimated_quality": 52.193818824905094,
+      "elapsed_seconds": 0.3617711999686435,
+      "work": {
+        "forecast_segments": 1414,
+        "screening": 501,
+        "evaluations": 1,
+        "rollout_segments": 176
+      }
+    },
+    {
+      "time": 95,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1229,
+      "urgency": 41,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9363327026367188,
+      "target_quality": 75,
+      "estimated_quality": 52.09597460294431,
+      "elapsed_seconds": 0.35211350000463426,
+      "work": {
+        "forecast_segments": 1414,
+        "screening": 501,
+        "evaluations": 1,
+        "rollout_segments": 179
+      }
+    },
+    {
+      "time": 100,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1230,
+      "urgency": 48,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9336395263671875,
+      "target_quality": 75,
+      "estimated_quality": 51.92051191555321,
+      "elapsed_seconds": 0.2936839999165386,
+      "work": {
+        "forecast_segments": 1428,
+        "screening": 502,
+        "evaluations": 1,
+        "rollout_segments": 184
+      }
+    },
+    {
+      "time": 105,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1230,
+      "urgency": 50,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9328384399414062,
+      "target_quality": 75,
+      "estimated_quality": 51.80895752823502,
+      "elapsed_seconds": 0.32177519996184856,
+      "work": {
+        "forecast_segments": 1428,
+        "screening": 502,
+        "evaluations": 1,
+        "rollout_segments": 187
+      }
+    },
+    {
+      "time": 110,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1230,
+      "urgency": 53,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9328384399414062,
+      "target_quality": 75,
+      "estimated_quality": 51.666252110381585,
+      "elapsed_seconds": 0.2911243000999093,
+      "work": {
+        "forecast_segments": 1478,
+        "screening": 502,
+        "evaluations": 1,
+        "rollout_segments": 190,
+        "portfolio_evaluations": 5
+      }
+    },
+    {
+      "time": 115,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1230,
+      "urgency": 54,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9328384399414062,
+      "target_quality": 75,
+      "estimated_quality": 51.55032480084597,
+      "elapsed_seconds": 0.29665739997290075,
+      "work": {
+        "forecast_segments": 1428,
+        "screening": 502,
+        "evaluations": 1,
+        "rollout_segments": 191
+      }
+    },
+    {
+      "time": 120,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1230,
+      "urgency": 58,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9328384399414062,
+      "target_quality": 75,
+      "estimated_quality": 51.4287486000109,
+      "elapsed_seconds": 0.30769749998580664,
+      "work": {
+        "forecast_segments": 1428,
+        "screening": 502,
+        "evaluations": 1,
+        "rollout_segments": 194
+      }
+    },
+    {
+      "time": 125,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1230,
+      "urgency": 60,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9328384399414062,
+      "target_quality": 75,
+      "estimated_quality": 51.29820222584688,
+      "elapsed_seconds": 0.33820350002497435,
+      "work": {
+        "forecast_segments": 1428,
+        "screening": 502,
+        "evaluations": 1,
+        "rollout_segments": 197
+      }
+    },
+    {
+      "time": 130,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1230,
+      "urgency": 63,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9325714111328125,
+      "target_quality": 75,
+      "estimated_quality": 51.187025084487544,
+      "elapsed_seconds": 0.31952000001911074,
+      "work": {
+        "forecast_segments": 1428,
+        "screening": 502,
+        "evaluations": 1,
+        "rollout_segments": 199
+      }
+    },
+    {
+      "time": 145,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1230,
+      "urgency": 73,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9325714111328125,
+      "target_quality": 75,
+      "estimated_quality": 50.70643707649606,
+      "elapsed_seconds": 0.2852819000836462,
+      "work": {
+        "forecast_segments": 1547,
+        "screening": 502,
+        "evaluations": 1,
+        "rollout_segments": 216,
+        "portfolio_evaluations": 11
+      }
+    },
+    {
+      "time": 150,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1216,
+      "urgency": 72,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9325714111328125,
+      "target_quality": 75,
+      "estimated_quality": 50.5238402609725,
+      "elapsed_seconds": 0.29845819994807243,
+      "work": {
+        "forecast_segments": 1428,
+        "screening": 502,
+        "evaluations": 1,
+        "rollout_segments": 223
+      }
+    },
+    {
+      "time": 175,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1202,
+      "urgency": 78,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9325714111328125,
+      "target_quality": 75,
+      "estimated_quality": 49.49552738400613,
+      "elapsed_seconds": 0.2899360000155866,
+      "work": {
+        "forecast_segments": 1428,
+        "screening": 502,
+        "evaluations": 1,
+        "rollout_segments": 242
+      }
+    },
+    {
+      "time": 240,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1202,
+      "urgency": 96,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9325714111328125,
+      "target_quality": 75,
+      "estimated_quality": 47.28881720350297,
+      "elapsed_seconds": 0.2870942000299692,
+      "work": {
+        "forecast_segments": 1428,
+        "screening": 502,
+        "evaluations": 1,
+        "rollout_segments": 259
+      }
+    },
+    {
+      "time": 305,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1188,
+      "urgency": 112,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9325714111328125,
+      "target_quality": 75,
+      "estimated_quality": 47.28881720350297,
+      "elapsed_seconds": 0.3657478999812156,
+      "work": {
+        "forecast_segments": 1428,
+        "screening": 502,
+        "evaluations": 1,
+        "rollout_segments": 163
+      }
+    },
+    {
+      "time": 333,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1174,
+      "urgency": 112,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9325714111328125,
+      "target_quality": 75,
+      "estimated_quality": 47.28881720350297,
+      "elapsed_seconds": 0.32104010006878525,
+      "work": {
+        "forecast_segments": 1428,
+        "screening": 502,
+        "evaluations": 1,
+        "rollout_segments": 132
+      }
+    },
+    {
+      "time": 343,
+      "algorithm": "fast",
+      "reason": "limited remaining allowance or previous exhaustion",
+      "allowance_seconds": 0.25,
+      "size": 1160,
+      "urgency": 111,
+      "uncertainty": 0.019999999999999886,
+      "memory_headroom": 0.9325714111328125,
+      "target_quality": 75,
+      "estimated_quality": 47.28881720350297,
+      "elapsed_seconds": 0.33236969995778054,
+      "work": {
+        "forecast_segments": 1428,
+        "screening": 502,
+        "evaluations": 1,
+        "rollout_segments": 124
+      }
+    }
+  ]
+}

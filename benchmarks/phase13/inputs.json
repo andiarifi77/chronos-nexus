@@ -1,0 +1,80 @@
+{
+  "connected": {
+    "generator_version": 1,
+    "config": {
+      "planets": 12,
+      "routes": 36,
+      "missions": 6,
+      "ships": 4,
+      "events": 12,
+      "facilities": 8,
+      "seed": 13001,
+      "topology": "connected",
+      "shortages": false,
+      "tight_deadlines": false,
+      "event_seed": 23001
+    },
+    "files": {
+      "initial.json": {
+        "sha256": "0f85b554b62a750b9cb923378c11cf8b814ec4c3fa625f6bd3582c22636678b4",
+        "bytes": 27742
+      },
+      "events.private.jsonl": {
+        "sha256": "8e3280fdcb2ba9da32a65b0110f9488792edb2c62333264c61d5f03136312cc5",
+        "bytes": 4050
+      }
+    }
+  },
+  "disconnected": {
+    "generator_version": 1,
+    "config": {
+      "planets": 12,
+      "routes": 36,
+      "missions": 6,
+      "ships": 4,
+      "events": 12,
+      "facilities": 8,
+      "seed": 13002,
+      "topology": "disconnected",
+      "shortages": true,
+      "tight_deadlines": false,
+      "event_seed": 23002
+    },
+    "files": {
+      "initial.json": {
+        "sha256": "87f49f9ce6e2934b5e908ea96434be93b1627bad87e57e6d6fe7cec30954b185",
+        "bytes": 27725
+      },
+      "events.private.jsonl": {
+        "sha256": "fbf3e65fb30394ee19369a73d18ac1b7cb572252b977a69eb8c94415e8bbafee",
+        "bytes": 4050
+      }
+    }
+  },
+  "bottleneck": {
+    "generator_version": 1,
+    "config": {
+      "planets": 12,
+      "routes": 36,
+      "missions": 6,
+      "ships": 4,
+      "events": 12,
+      "facilities": 8,
+      "seed": 13003,
+      "topology": "bottleneck",
+      "shortages": true,
+      "tight_deadlines": true,
+      "event_seed": 23003
+    },
+    "files": {
+      "initial.json": {
+        "sha256": "a63fb6fade742be9958f3ef564933f343d76c1e705bfd1a4f3cc8407ac79d58d",
+        "bytes": 27710
+      },
+      "events.private.jsonl": {
+        "sha256": "aa97ce5372916a616c7acdcd643435ad438051d7e87735c63af7590618f250a0",
+        "bytes": 4050
+      }
+    }
+  }
+}

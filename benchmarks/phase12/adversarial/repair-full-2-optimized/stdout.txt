@@ -1,0 +1,1 @@
+Simulation completed: score=74.880; output=C:\Users\andia\Documents\ChatGPT\DAA\benchmarks\phase12\adversarial\repair-full-2-optimized\result.json; controls=C:\Users\andia\Documents\ChatGPT\DAA\benchmarks\phase12\adversarial\repair-full-2-optimized\result.json.control.json

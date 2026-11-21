@@ -9,6 +9,7 @@ from fractions import Fraction
 import heapq
 
 from .validation import check
+from .search_budget import charge
 
 
 @dataclass(frozen=True)
@@ -58,6 +59,7 @@ def minimum_cost_flow(node_count, edges, source, sink, amount):
     potential = [Fraction(0)] * node_count
     sent, cost, augmentations, expanded = 0, Fraction(0), 0, 0
     while sent < amount:
+        charge("flow_augmentations")
         distance, parent = [None] * node_count, [None] * node_count
         distance[source] = Fraction(0)
         heap = [(Fraction(0), source)]
@@ -66,6 +68,7 @@ def minimum_cost_flow(node_count, edges, source, sink, amount):
             if d != distance[u]:
                 continue
             expanded += 1
+            charge("flow_nodes")
             for index, (v, _, capacity, price) in enumerate(graph[u]):
                 if not capacity:
                     continue

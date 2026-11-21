@@ -1,0 +1,307 @@
+{
+  "case": "events",
+  "policy": "seed",
+  "repeat": 0,
+  "revision": "optimized",
+  "group": "adversarial",
+  "command": [
+    "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+    "-m",
+    "chronos_nexus",
+    "simulate",
+    "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase12\\cases\\events.json",
+    "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\benchmarks\\phase12\\adversarial\\events-seed-0-optimized\\result.json",
+    "--limits",
+    "process",
+    "--horizon",
+    "180",
+    "--planning-horizon",
+    "120",
+    "--run-seconds",
+    "30",
+    "--planning-seconds",
+    "0.5",
+    "--memory-mib",
+    "512",
+    "--outcome-seed",
+    "3201",
+    "--planner-seed",
+    "4201",
+    "--scheduler",
+    "greedy",
+    "--local-trials",
+    "0",
+    "--uncertainty",
+    "off",
+    "--infrastructure",
+    "id",
+    "--allocation",
+    "off"
+  ],
+  "cwd": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA",
+  "source_sha256": "f7e715ccf1ad503a99c1d42486cfbd770ed368fd4265b38742c1609c6f7af713",
+  "input": {
+    "sha256": "89b3f17ba3f73abd40a6e8bd81b5a7e18aff49094c5e9d3854a0b21d7288d6ba"
+  },
+  "run_seconds": 30,
+  "planning_seconds": 0.5,
+  "memory_mib": 512,
+  "horizon": 180,
+  "planning_horizon": 120,
+  "world_seed": 1201,
+  "event_seed": 2201,
+  "outcome_seed": 3201,
+  "planner_seed": 4201,
+  "started_utc": "2026-11-21T11:48:20.669335+00:00",
+  "exit_code": 0,
+  "process_seconds": 4.717402299982496,
+  "control": {
+    "mode": "process",
+    "time_limit_seconds": 30.0,
+    "memory_limit_bytes": 536870912,
+    "scope": "CLI entry through result publication; child startup, input and output included",
+    "outcome_stream_version": 2,
+    "outcome_seed": 3201,
+    "planner_seed": 4201,
+    "peak_worker_tree_commit_bytes": 20783104,
+    "kernel_memory_limit": "Windows job committed bytes",
+    "hard_worker_termination": true,
+    "validated_checkpoint": true,
+    "status": "completed",
+    "elapsed_seconds": 3.1996403000084683,
+    "sampled_peak_tree_resident_bytes": 63856640,
+    "time_budget_met": true,
+    "sampled_resident_budget_met": true,
+    "output_bytes": 127608,
+    "score": 51.57173728573296,
+    "local_evaluation_utility": 51.120543410914685
+  },
+  "failure_reason": "",
+  "attempt_status": "completed",
+  "status": "completed",
+  "observed_time": 180,
+  "statistics": {
+    "states_explored": {
+      "value": 159,
+      "unit": "states",
+      "reason": ""
+    },
+    "completed_missions": {
+      "value": 3,
+      "unit": "missions",
+      "reason": ""
+    },
+    "resources_delivered": {
+      "value": {
+        "food": 94.0,
+        "water": 49.0,
+        "energy": 0.0,
+        "fuel": 81.0,
+        "medicine": 0.0,
+        "rare_minerals": 0.0,
+        "construction_materials": 0.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    },
+    "civilization_score": {
+      "value": 51.57173728573296,
+      "unit": "points",
+      "reason": ""
+    },
+    "average_replanning_seconds": {
+      "value": 0.07649660433905767,
+      "unit": "seconds_per_planning_call",
+      "reason": ""
+    },
+    "resource_waste": {
+      "value": {
+        "food": 0.0,
+        "water": 0.0,
+        "energy": 0.0,
+        "fuel": 0.0,
+        "medicine": 0.0,
+        "rare_minerals": 0.0,
+        "construction_materials": 0.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    },
+    "fuel_consumed": {
+      "value": 80,
+      "unit": "fuel_units",
+      "reason": ""
+    },
+    "total_risk": {
+      "value": 14.729999999999999,
+      "unit": "risk_ship_minutes",
+      "reason": ""
+    },
+    "candidate_solutions_evaluated": {
+      "value": 129,
+      "unit": "candidates",
+      "reason": ""
+    },
+    "search_space_reduction_percent": {
+      "value": null,
+      "unit": "percent",
+      "reason": "requires a paired search on the same observation with matching limits"
+    },
+    "transportation_cost": {
+      "value": 258.0,
+      "unit": "credits",
+      "reason": ""
+    },
+    "graph_nodes_explored": {
+      "value": 335,
+      "unit": "forward_and_heuristic_node_expansions",
+      "reason": ""
+    },
+    "failed_missions": {
+      "value": 2,
+      "unit": "missions",
+      "reason": ""
+    },
+    "population_survival_rate": {
+      "value": 1.0,
+      "unit": "fraction",
+      "reason": ""
+    },
+    "dynamic_events_handled": {
+      "value": 12,
+      "unit": "external_events",
+      "reason": ""
+    },
+    "execution_seconds": {
+      "value": 1.92172850004863,
+      "unit": "simulation_seconds",
+      "reason": ""
+    },
+    "peak_memory_bytes": {
+      "value": 28581888,
+      "unit": "process_peak_resident_bytes",
+      "reason": ""
+    },
+    "distance_travelled": {
+      "value": 2039.0,
+      "unit": "distance_units",
+      "reason": ""
+    },
+    "resource_shortages": {
+      "value": {
+        "food": 712.9552479212921,
+        "water": 275.0,
+        "energy": 0.0,
+        "fuel": 484.0,
+        "medicine": 0.0,
+        "rare_minerals": 0.0,
+        "construction_materials": 56.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    }
+  },
+  "score_components": {
+    "survival": 1.0,
+    "resource_security": 0.9437736643691126,
+    "economy": 0.001125,
+    "science": 0.00075,
+    "expansion": 0.0,
+    "mission_success": 0.0,
+    "mission_failure": 1.0,
+    "quality": 0.5861309160922781,
+    "admitted_population": 4172,
+    "deaths": 0,
+    "final_population": 4172,
+    "construction_spent": 428,
+    "construction_remaining": 372,
+    "completed_facilities": 8,
+    "final_strategic_importance": 36,
+    "local_evaluation_utility": 51.26008578232184
+  },
+  "diagnostics": [
+    "End-to-end process timing and budget compliance are reported in the adjacent .control.json file."
+  ],
+  "counters": {
+    "routing_statistics": {
+      "queries": 0,
+      "expanded": 0,
+      "generated": 0,
+      "edge_checks": 0,
+      "dominated": 0,
+      "infeasible": 0,
+      "truncated": 0,
+      "heuristic_nodes": 0,
+      "heuristic_edges": 0,
+      "prepared_edges": 0,
+      "incomplete_searches": 0
+    },
+    "allocation_statistics": {
+      "calls": 0,
+      "augmentations": 0,
+      "flow_nodes_expanded": 0,
+      "candidate_nodes": 0,
+      "candidate_edges": 0,
+      "reduced_calls": 0,
+      "requests": 0
+    },
+    "scheduling_statistics": {
+      "calls": 23,
+      "candidate_jobs": 129,
+      "path_expanded": 100,
+      "path_generated": 151,
+      "incomplete_paths": 0,
+      "local_trials": 0,
+      "accepted_moves": 0,
+      "rollbacks": 0,
+      "replacements": 0,
+      "candidate_reductions": 0,
+      "heuristic_nodes": 235,
+      "heuristic_edges": 1239,
+      "allocation_candidates": 0,
+      "bound_signature_edges": 0,
+      "bound_invalidations": 0,
+      "reused_bounds": 0,
+      "retention_checks": 0
+    },
+    "infrastructure_statistics": {
+      "candidates": 0,
+      "states": 0,
+      "trials": 0,
+      "improvements": 0,
+      "omitted": 0,
+      "dp_calls": 0,
+      "greedy_calls": 0
+    },
+    "replanning_statistics": {
+      "batches": 24,
+      "changes": 234,
+      "affected_decisions": 48,
+      "validations": 3,
+      "invalidated_jobs": 1,
+      "invalidated_legacy": 0,
+      "retained_jobs": 2,
+      "opportunity_candidates": 2,
+      "opportunity_omitted": 0,
+      "index_updates": 273,
+      "dependency_links_visited": 56
+    },
+    "hybrid_statistics": {},
+    "control_statistics": {
+      "work_forecast_segments": 8506,
+      "work_schedule_candidates": 129,
+      "work_bound_nodes": 290,
+      "work_path_expanded": 100,
+      "work_path_generated": 151
+    },
+    "uncertainty_statistics": {
+      "route_trials": 5,
+      "route_failures": 0,
+      "spacecraft_trials": 5,
+      "spacecraft_failures": 0,
+      "traversals": 5
+    }
+  },
+  "hybrid_trace": [],
+  "control_trace": []
+}

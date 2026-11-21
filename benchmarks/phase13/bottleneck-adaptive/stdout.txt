@@ -1,0 +1,1 @@
+Simulation completed: score=47.747; output=C:\Users\andia\Documents\ChatGPT\DAA\benchmarks\phase13\bottleneck-adaptive\result.json; controls=C:\Users\andia\Documents\ChatGPT\DAA\benchmarks\phase13\bottleneck-adaptive\result.json.control.json

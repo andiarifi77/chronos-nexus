@@ -1,0 +1,8 @@
+{
+  "command": [
+    "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase13\\runtime-env\\Scripts\\chronos-nexus.exe",
+    "--version"
+  ],
+  "stdout": "0.3.0\n",
+  "exit_code": 0
+}

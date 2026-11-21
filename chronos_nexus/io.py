@@ -25,7 +25,11 @@ def loads(text, model=Scenario):
     try:
         raw = json.loads(text, object_pairs_hook=_pairs, parse_constant=_constant)
         return convert(raw, model, "$", decode=True)
-    except (json.JSONDecodeError, RecursionError) as exc:
+    except ValidationError:
+        raise
+    except (ValueError, RecursionError) as exc:
+        # json.loads also raises plain ValueError for Python's integer-digit
+        # limit. Keep malformed/unsupported input on the validation-error path.
         raise ValidationError(f"invalid JSON: {exc}") from exc
 
 

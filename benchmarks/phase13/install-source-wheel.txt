@@ -1,0 +1,7 @@
+Processing c:\users\andia\documents\chatgpt\daa\datasets\phase13\source-wheels\chronos_nexus-0.3.0-py3-none-any.whl
+Installing collected packages: chronos-nexus
+  Attempting uninstall: chronos-nexus
+    Found existing installation: chronos-nexus 0.3.0
+    Uninstalling chronos-nexus-0.3.0:
+      Successfully uninstalled chronos-nexus-0.3.0
+Successfully installed chronos-nexus-0.3.0

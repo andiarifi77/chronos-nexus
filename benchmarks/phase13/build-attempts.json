@@ -1,0 +1,44 @@
+{
+  "scope": "Operator-retained summaries of observed build commands/errors; successful backend raw log is build-wheel.txt.",
+  "attempts": [
+    {
+      "command": "build-env python -m pip install setuptools>=68 wheel --timeout 10 --retries 0",
+      "scope": "sandbox",
+      "outcome": "failed",
+      "error": "No matching distribution found; restricted network/index access"
+    },
+    {
+      "command": "build-env python -m pip install setuptools>=68 wheel --timeout 10 --retries 0",
+      "scope": "approved network",
+      "outcome": "success",
+      "versions": {
+        "setuptools": "84.2.1",
+        "wheel": "0.48.0",
+        "packaging": "26.3"
+      }
+    },
+    {
+      "command": "build-env python -m pip wheel . --no-build-isolation --no-deps --no-index --wheel-dir datasets/phase13/wheels",
+      "scope": "sandbox",
+      "outcome": "failed",
+      "error": "Errno 2 creating wheel under pip temporary path; exact cause not established"
+    },
+    {
+      "command": "build-env python -m pip wheel . --no-build-isolation --no-deps --no-index --wheel-dir datasets/phase13/wheels",
+      "scope": "approved retry",
+      "outcome": "failed",
+      "error": "WinError 183, leftover build/bdist.win-amd64/wheel/chronos_nexus-0.3.0.dist-info; build directory preserved as datasets/phase13/build-failed-1"
+    },
+    {
+      "command": "build-env python -c: setuptools.build_meta.build_wheel('datasets/phase13/wheels')",
+      "scope": "workspace output",
+      "outcome": "success",
+      "artifact": "datasets/phase13/wheels/chronos_nexus-0.3.0-py3-none-any.whl"
+    },
+    {
+      "command": "runtime-env python -m pip install --no-index --no-deps datasets/phase13/wheels/chronos_nexus-0.3.0-py3-none-any.whl",
+      "scope": "clean venv offline",
+      "outcome": "success"
+    }
+  ]
+}

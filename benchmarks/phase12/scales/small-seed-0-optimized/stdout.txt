@@ -1,0 +1,1 @@
+Simulation resource_limit: score=unavailable; output=C:\Users\andia\Documents\ChatGPT\DAA\benchmarks\phase12\scales\small-seed-0-optimized\result.json; controls=C:\Users\andia\Documents\ChatGPT\DAA\benchmarks\phase12\scales\small-seed-0-optimized\result.json.control.json

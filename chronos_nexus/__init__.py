@@ -1,3 +1,3 @@
-"""Chronos Nexus: validated data and dynamic graph foundation."""
+"""Chronos Nexus: constrained, predictive civilization planning and simulation."""
 
-__version__ = "0.2.0"
+__version__ = "0.3.0"

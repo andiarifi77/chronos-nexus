@@ -1,0 +1,122 @@
+{
+  "construction": {
+    "sha256": "f60f487e9a88a1ab990f92b921dd9f20359cf24cca90f84c2233a4249a262f64",
+    "horizon": 10,
+    "planets": 1,
+    "locations": 3,
+    "routes": 4,
+    "missions": 1,
+    "events": 0,
+    "policies": [
+      "seed",
+      "greedy",
+      "hybrid",
+      "adaptive",
+      "fixed"
+    ]
+  },
+  "shortage": {
+    "sha256": "4b8cde45c5d2410f7df9524152140d35853cfab981add4b676cc6dbc4d20e811",
+    "horizon": 60,
+    "planets": 1,
+    "locations": 2,
+    "routes": 2,
+    "missions": 0,
+    "events": 0,
+    "policies": [
+      "seed",
+      "reactive",
+      "greedy",
+      "hybrid",
+      "adaptive"
+    ]
+  },
+  "repair": {
+    "sha256": "c35ead251b5f8e9bf2e677de66b1f0ff2b4719d33797ce7bf15da72965f4535d",
+    "horizon": 40,
+    "planets": 1,
+    "locations": 24,
+    "routes": 24,
+    "missions": 12,
+    "events": 4,
+    "policies": [
+      "greedy",
+      "full",
+      "reuse"
+    ]
+  },
+  "bottleneck": {
+    "sha256": "72b69c963422d42e155d1b72e427da33ab7da041c248d1b6b50abcf205302c2a",
+    "horizon": 12,
+    "planets": 1,
+    "locations": 3,
+    "routes": 4,
+    "missions": 8,
+    "events": 0,
+    "policies": [
+      "seed",
+      "greedy",
+      "hybrid"
+    ]
+  },
+  "impossible": {
+    "sha256": "f58099e4dfb4fbadb816a3bf93381e2746d81ccc2dff7b75462ba439133dbb9c",
+    "horizon": 8,
+    "planets": 1,
+    "locations": 3,
+    "routes": 2,
+    "missions": 3,
+    "events": 0,
+    "policies": [
+      "seed",
+      "greedy",
+      "hybrid",
+      "adaptive"
+    ]
+  },
+  "uncertain": {
+    "sha256": "69c5b05969189f591ea2e979abb8eec169bf274df2007791d62339462481a6a9",
+    "horizon": 16,
+    "planets": 2,
+    "locations": 6,
+    "routes": 8,
+    "missions": 6,
+    "events": 2,
+    "policies": [
+      "seed",
+      "greedy",
+      "hybrid",
+      "adaptive",
+      "fixed"
+    ]
+  },
+  "pruning": {
+    "sha256": "6f4c2fbf64e2e4226a649f1f63c1e55ac135fd7bc797f74ae41174d5aff2b718",
+    "horizon": 8,
+    "planets": 1,
+    "locations": 3,
+    "routes": 4,
+    "missions": 72,
+    "events": 0,
+    "policies": [
+      "hybrid",
+      "unpruned"
+    ]
+  },
+  "events": {
+    "sha256": "89b3f17ba3f73abd40a6e8bd81b5a7e18aff49094c5e9d3854a0b21d7288d6ba",
+    "horizon": 180,
+    "planets": 8,
+    "locations": 8,
+    "routes": 24,
+    "missions": 4,
+    "events": 12,
+    "policies": [
+      "seed",
+      "greedy",
+      "hybrid",
+      "adaptive",
+      "fixed"
+    ]
+  }
+}

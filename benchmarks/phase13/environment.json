@@ -1,0 +1,11 @@
+{
+  "version": "0.3.0",
+  "module": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase13\\runtime-env\\Lib\\site-packages\\chronos_nexus\\__init__.py",
+  "prefix": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase13\\runtime-env",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "user_site": false,
+  "packages": {
+    "chronos-nexus": "0.3.0",
+    "pip": "25.3"
+  }
+}

@@ -1,0 +1,1283 @@
+running sdist
+running egg_info
+writing chronos_nexus.egg-info\PKG-INFO
+writing dependency_links to chronos_nexus.egg-info\dependency_links.txt
+writing entry points to chronos_nexus.egg-info\entry_points.txt
+writing top-level names to chronos_nexus.egg-info\top_level.txt
+reading manifest file 'chronos_nexus.egg-info\SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+writing manifest file 'chronos_nexus.egg-info\SOURCES.txt'
+running check
+creating chronos_nexus-0.3.0
+creating chronos_nexus-0.3.0\benchmarks
+creating chronos_nexus-0.3.0\benchmarks\phase12
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-greedy-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-greedy-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-greedy-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-hybrid-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-hybrid-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-hybrid-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-seed-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-seed-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-seed-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-adaptive-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-adaptive-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-adaptive-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-fixed-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-fixed-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-fixed-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-greedy-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-greedy-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-greedy-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-hybrid-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-hybrid-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-hybrid-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-seed-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-seed-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-seed-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-adaptive-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-adaptive-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-adaptive-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-fixed-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-fixed-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-fixed-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-greedy-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-greedy-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-greedy-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-hybrid-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-hybrid-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-hybrid-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-seed-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-seed-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-seed-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-adaptive-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-adaptive-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-adaptive-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-greedy-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-greedy-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-greedy-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-hybrid-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-hybrid-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-hybrid-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-seed-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-seed-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-seed-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-hybrid-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-hybrid-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-hybrid-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-unpruned-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-unpruned-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-unpruned-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-full-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-full-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-full-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-greedy-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-greedy-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-greedy-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-reuse-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-reuse-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-reuse-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-adaptive-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-adaptive-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-adaptive-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-greedy-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-greedy-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-greedy-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-hybrid-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-hybrid-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-hybrid-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-reactive-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-reactive-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-reactive-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-seed-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-seed-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-seed-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-adaptive-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-adaptive-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-adaptive-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-fixed-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-fixed-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-fixed-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-greedy-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-greedy-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-greedy-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-hybrid-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-hybrid-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-hybrid-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-seed-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-seed-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-seed-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-adaptive-0-optimized-20261121T115433707944
+creating chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-adaptive-1-optimized-20261121T115449654629
+creating chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-adaptive-2-optimized-20261121T115504267725
+creating chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-fixed-0-optimized-20261121T115436353566
+creating chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-fixed-1-optimized-20261121T115453236205
+creating chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-fixed-2-optimized-20261121T115507307944
+creating chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-greedy-0-optimized-20261121T115427651270
+creating chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-greedy-1-optimized-20261121T115443611868
+creating chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-greedy-2-optimized-20261121T115458583442
+creating chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-hybrid-0-optimized-20261121T115430710726
+creating chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-hybrid-1-optimized-20261121T115446067627
+creating chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-hybrid-2-optimized-20261121T115502001390
+creating chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-seed-0-optimized-20261121T115425509036
+creating chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-seed-1-optimized-20261121T115440231668
+creating chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-seed-2-optimized-20261121T115455756790
+creating chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-full-0-optimized-20261121T115521690250
+creating chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-full-1-optimized-20261121T115541041445
+creating chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-full-2-optimized-20261121T115559869131
+creating chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-greedy-0-optimized-20261121T115517965450
+creating chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-greedy-1-optimized-20261121T115537151176
+creating chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-greedy-2-optimized-20261121T115555663368
+creating chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-reuse-0-optimized-20261121T115532657869
+creating chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-reuse-1-optimized-20261121T115551027170
+creating chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-reuse-2-optimized-20261121T115609735470
+creating chronos_nexus-0.3.0\benchmarks\phase12\defaults\small-adaptive-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\defaults\small-seed-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\fixtures
+creating chronos_nexus-0.3.0\benchmarks\phase12\inputs
+creating chronos_nexus-0.3.0\benchmarks\phase12\profiles
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-adaptive-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-adaptive-0-reference
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-baseline-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-baseline-0-reference
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-seed-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\large-adaptive-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\large-adaptive-0-reference
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\large-baseline-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\large-baseline-0-reference
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\large-seed-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-0-reference
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-1-reference
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-2-reference
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-baseline-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-baseline-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-baseline-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-seed-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-seed-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-seed-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-0-reference
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-1-reference
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-2-reference
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\small-baseline-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\small-baseline-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\small-baseline-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\small-seed-0-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\small-seed-1-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase12\scales\small-seed-2-optimized
+creating chronos_nexus-0.3.0\benchmarks\phase13
+creating chronos_nexus-0.3.0\benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-adaptive
+creating chronos_nexus-0.3.0\benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-greedy
+creating chronos_nexus-0.3.0\benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-hybrid
+creating chronos_nexus-0.3.0\benchmarks\phase13\bottleneck-adaptive
+creating chronos_nexus-0.3.0\benchmarks\phase13\bottleneck-greedy
+creating chronos_nexus-0.3.0\benchmarks\phase13\bottleneck-hybrid
+creating chronos_nexus-0.3.0\benchmarks\phase13\connected-adaptive
+creating chronos_nexus-0.3.0\benchmarks\phase13\connected-greedy
+creating chronos_nexus-0.3.0\benchmarks\phase13\connected-hybrid
+creating chronos_nexus-0.3.0\benchmarks\phase13\disconnected-adaptive
+creating chronos_nexus-0.3.0\benchmarks\phase13\disconnected-greedy
+creating chronos_nexus-0.3.0\benchmarks\phase13\disconnected-hybrid
+creating chronos_nexus-0.3.0\benchmarks\phase13\fixtures\bottleneck
+creating chronos_nexus-0.3.0\benchmarks\phase13\fixtures\connected
+creating chronos_nexus-0.3.0\benchmarks\phase13\fixtures\disconnected
+creating chronos_nexus-0.3.0\benchmarks\phase13\inspect
+creating chronos_nexus-0.3.0\benchmarks\phase13\invalid-duplicate
+creating chronos_nexus-0.3.0\benchmarks\phase13\invalid-integer
+creating chronos_nexus-0.3.0\benchmarks\phase13\invalid-planning-limit
+creating chronos_nexus-0.3.0\benchmarks\phase13\minimal-adaptive-cooperative
+creating chronos_nexus-0.3.0\benchmarks\phase13\minimal-adaptive-process
+creating chronos_nexus-0.3.0\benchmarks\phase13\minimal-baseline-process
+creating chronos_nexus-0.3.0\benchmarks\phase13\minimal-greedy-process
+creating chronos_nexus-0.3.0\benchmarks\phase13\minimal-hybrid-process
+creating chronos_nexus-0.3.0\benchmarks\phase13\normalize
+creating chronos_nexus-0.3.0\benchmarks\phase13\normalized-validate
+creating chronos_nexus-0.3.0\benchmarks\phase13\parent-memory-limit
+creating chronos_nexus-0.3.0\benchmarks\phase13\raw-input-limit
+creating chronos_nexus-0.3.0\benchmarks\phase13\route-astar
+creating chronos_nexus-0.3.0\benchmarks\phase13\route-bounded
+creating chronos_nexus-0.3.0\benchmarks\phase13\route-dijkstra
+creating chronos_nexus-0.3.0\benchmarks\phase13\route-pareto
+creating chronos_nexus-0.3.0\benchmarks\phase13\startup-time-limit
+creating chronos_nexus-0.3.0\benchmarks\phase13\validate
+creating chronos_nexus-0.3.0\benchmarks\phase13\version
+creating chronos_nexus-0.3.0\chronos_nexus
+creating chronos_nexus-0.3.0\chronos_nexus.egg-info
+creating chronos_nexus-0.3.0\docs
+creating chronos_nexus-0.3.0\examples
+creating chronos_nexus-0.3.0\tests
+copying files to chronos_nexus-0.3.0...
+copying MANIFEST.in -> chronos_nexus-0.3.0
+copying README.md -> chronos_nexus-0.3.0
+copying pyproject.toml -> chronos_nexus-0.3.0
+copying benchmarks\__init__.py -> chronos_nexus-0.3.0\benchmarks
+copying benchmarks\phase10-comparison.png -> chronos_nexus-0.3.0\benchmarks
+copying benchmarks\phase10-comparison.svg -> chronos_nexus-0.3.0\benchmarks
+copying benchmarks\phase10-reference.json -> chronos_nexus-0.3.0\benchmarks
+copying benchmarks\phase10-results.json -> chronos_nexus-0.3.0\benchmarks
+copying benchmarks\phase10-sensitivity.json -> chronos_nexus-0.3.0\benchmarks
+copying benchmarks\phase10.py -> chronos_nexus-0.3.0\benchmarks
+copying benchmarks\phase11-comparison.png -> chronos_nexus-0.3.0\benchmarks
+copying benchmarks\phase11-comparison.svg -> chronos_nexus-0.3.0\benchmarks
+copying benchmarks\phase11-integration.json -> chronos_nexus-0.3.0\benchmarks
+copying benchmarks\phase11-results.json -> chronos_nexus-0.3.0\benchmarks
+copying benchmarks\phase11-smoke.json -> chronos_nexus-0.3.0\benchmarks
+copying benchmarks\phase11-smoke.json.control.json -> chronos_nexus-0.3.0\benchmarks
+copying benchmarks\phase11-tight-results.json -> chronos_nexus-0.3.0\benchmarks
+copying benchmarks\phase11.py -> chronos_nexus-0.3.0\benchmarks
+copying benchmarks\phase12.py -> chronos_nexus-0.3.0\benchmarks
+copying benchmarks\phase13.py -> chronos_nexus-0.3.0\benchmarks
+copying benchmarks\plot_phase10.py -> chronos_nexus-0.3.0\benchmarks
+copying benchmarks\plot_phase11.py -> chronos_nexus-0.3.0\benchmarks
+copying benchmarks\plot_phase12.py -> chronos_nexus-0.3.0\benchmarks
+copying benchmarks\report_phase12.py -> chronos_nexus-0.3.0\benchmarks
+copying benchmarks\phase12\audit.json -> chronos_nexus-0.3.0\benchmarks\phase12
+copying benchmarks\phase12\cases.json -> chronos_nexus-0.3.0\benchmarks\phase12
+copying benchmarks\phase12\components.json -> chronos_nexus-0.3.0\benchmarks\phase12
+copying benchmarks\phase12\exact-comparison.png -> chronos_nexus-0.3.0\benchmarks\phase12
+copying benchmarks\phase12\exact-comparison.svg -> chronos_nexus-0.3.0\benchmarks\phase12
+copying benchmarks\phase12\hardware.json -> chronos_nexus-0.3.0\benchmarks\phase12
+copying benchmarks\phase12\loading-cache-only.json -> chronos_nexus-0.3.0\benchmarks\phase12
+copying benchmarks\phase12\loading.json -> chronos_nexus-0.3.0\benchmarks\phase12
+copying benchmarks\phase12\method-comparison.png -> chronos_nexus-0.3.0\benchmarks\phase12
+copying benchmarks\phase12\method-comparison.svg -> chronos_nexus-0.3.0\benchmarks\phase12
+copying benchmarks\phase12\optimized-source.json -> chronos_nexus-0.3.0\benchmarks\phase12
+copying benchmarks\phase12\reference-phase11.zip -> chronos_nexus-0.3.0\benchmarks\phase12
+copying benchmarks\phase12\reference-source.json -> chronos_nexus-0.3.0\benchmarks\phase12
+copying benchmarks\phase12\scale-comparison.png -> chronos_nexus-0.3.0\benchmarks\phase12
+copying benchmarks\phase12\scale-comparison.svg -> chronos_nexus-0.3.0\benchmarks\phase12
+copying benchmarks\phase12\snapshots.json -> chronos_nexus-0.3.0\benchmarks\phase12
+copying benchmarks\phase12\summary.json -> chronos_nexus-0.3.0\benchmarks\phase12
+copying benchmarks\phase12\tests.txt -> chronos_nexus-0.3.0\benchmarks\phase12
+copying benchmarks\phase12\adversarial\bottleneck-greedy-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-greedy-0-optimized
+copying benchmarks\phase12\adversarial\bottleneck-greedy-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-greedy-0-optimized
+copying benchmarks\phase12\adversarial\bottleneck-greedy-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-greedy-0-optimized
+copying benchmarks\phase12\adversarial\bottleneck-greedy-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-greedy-0-optimized
+copying benchmarks\phase12\adversarial\bottleneck-greedy-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-greedy-0-optimized
+copying benchmarks\phase12\adversarial\bottleneck-greedy-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-greedy-1-optimized
+copying benchmarks\phase12\adversarial\bottleneck-greedy-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-greedy-1-optimized
+copying benchmarks\phase12\adversarial\bottleneck-greedy-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-greedy-1-optimized
+copying benchmarks\phase12\adversarial\bottleneck-greedy-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-greedy-1-optimized
+copying benchmarks\phase12\adversarial\bottleneck-greedy-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-greedy-1-optimized
+copying benchmarks\phase12\adversarial\bottleneck-greedy-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-greedy-2-optimized
+copying benchmarks\phase12\adversarial\bottleneck-greedy-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-greedy-2-optimized
+copying benchmarks\phase12\adversarial\bottleneck-greedy-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-greedy-2-optimized
+copying benchmarks\phase12\adversarial\bottleneck-greedy-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-greedy-2-optimized
+copying benchmarks\phase12\adversarial\bottleneck-greedy-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-greedy-2-optimized
+copying benchmarks\phase12\adversarial\bottleneck-hybrid-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\bottleneck-hybrid-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\bottleneck-hybrid-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\bottleneck-hybrid-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\bottleneck-hybrid-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\bottleneck-hybrid-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\bottleneck-hybrid-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\bottleneck-hybrid-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\bottleneck-hybrid-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\bottleneck-hybrid-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\bottleneck-hybrid-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\bottleneck-hybrid-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\bottleneck-hybrid-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\bottleneck-hybrid-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\bottleneck-hybrid-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\bottleneck-seed-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-seed-0-optimized
+copying benchmarks\phase12\adversarial\bottleneck-seed-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-seed-0-optimized
+copying benchmarks\phase12\adversarial\bottleneck-seed-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-seed-0-optimized
+copying benchmarks\phase12\adversarial\bottleneck-seed-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-seed-0-optimized
+copying benchmarks\phase12\adversarial\bottleneck-seed-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-seed-0-optimized
+copying benchmarks\phase12\adversarial\bottleneck-seed-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-seed-1-optimized
+copying benchmarks\phase12\adversarial\bottleneck-seed-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-seed-1-optimized
+copying benchmarks\phase12\adversarial\bottleneck-seed-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-seed-1-optimized
+copying benchmarks\phase12\adversarial\bottleneck-seed-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-seed-1-optimized
+copying benchmarks\phase12\adversarial\bottleneck-seed-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-seed-1-optimized
+copying benchmarks\phase12\adversarial\bottleneck-seed-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-seed-2-optimized
+copying benchmarks\phase12\adversarial\bottleneck-seed-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-seed-2-optimized
+copying benchmarks\phase12\adversarial\bottleneck-seed-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-seed-2-optimized
+copying benchmarks\phase12\adversarial\bottleneck-seed-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-seed-2-optimized
+copying benchmarks\phase12\adversarial\bottleneck-seed-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\bottleneck-seed-2-optimized
+copying benchmarks\phase12\adversarial\construction-adaptive-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\construction-adaptive-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\construction-adaptive-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\construction-adaptive-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\construction-adaptive-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\construction-adaptive-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\construction-adaptive-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\construction-adaptive-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\construction-adaptive-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\construction-adaptive-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\construction-adaptive-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\construction-adaptive-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\construction-adaptive-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\construction-adaptive-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\construction-adaptive-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\construction-fixed-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-fixed-0-optimized
+copying benchmarks\phase12\adversarial\construction-fixed-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-fixed-0-optimized
+copying benchmarks\phase12\adversarial\construction-fixed-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-fixed-0-optimized
+copying benchmarks\phase12\adversarial\construction-fixed-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-fixed-0-optimized
+copying benchmarks\phase12\adversarial\construction-fixed-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-fixed-0-optimized
+copying benchmarks\phase12\adversarial\construction-fixed-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-fixed-1-optimized
+copying benchmarks\phase12\adversarial\construction-fixed-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-fixed-1-optimized
+copying benchmarks\phase12\adversarial\construction-fixed-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-fixed-1-optimized
+copying benchmarks\phase12\adversarial\construction-fixed-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-fixed-1-optimized
+copying benchmarks\phase12\adversarial\construction-fixed-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-fixed-1-optimized
+copying benchmarks\phase12\adversarial\construction-fixed-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-fixed-2-optimized
+copying benchmarks\phase12\adversarial\construction-fixed-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-fixed-2-optimized
+copying benchmarks\phase12\adversarial\construction-fixed-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-fixed-2-optimized
+copying benchmarks\phase12\adversarial\construction-fixed-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-fixed-2-optimized
+copying benchmarks\phase12\adversarial\construction-fixed-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-fixed-2-optimized
+copying benchmarks\phase12\adversarial\construction-greedy-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-greedy-0-optimized
+copying benchmarks\phase12\adversarial\construction-greedy-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-greedy-0-optimized
+copying benchmarks\phase12\adversarial\construction-greedy-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-greedy-0-optimized
+copying benchmarks\phase12\adversarial\construction-greedy-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-greedy-0-optimized
+copying benchmarks\phase12\adversarial\construction-greedy-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-greedy-0-optimized
+copying benchmarks\phase12\adversarial\construction-greedy-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-greedy-1-optimized
+copying benchmarks\phase12\adversarial\construction-greedy-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-greedy-1-optimized
+copying benchmarks\phase12\adversarial\construction-greedy-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-greedy-1-optimized
+copying benchmarks\phase12\adversarial\construction-greedy-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-greedy-1-optimized
+copying benchmarks\phase12\adversarial\construction-greedy-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-greedy-1-optimized
+copying benchmarks\phase12\adversarial\construction-greedy-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-greedy-2-optimized
+copying benchmarks\phase12\adversarial\construction-greedy-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-greedy-2-optimized
+copying benchmarks\phase12\adversarial\construction-greedy-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-greedy-2-optimized
+copying benchmarks\phase12\adversarial\construction-greedy-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-greedy-2-optimized
+copying benchmarks\phase12\adversarial\construction-greedy-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-greedy-2-optimized
+copying benchmarks\phase12\adversarial\construction-hybrid-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\construction-hybrid-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\construction-hybrid-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\construction-hybrid-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\construction-hybrid-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\construction-hybrid-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\construction-hybrid-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\construction-hybrid-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\construction-hybrid-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\construction-hybrid-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\construction-hybrid-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\construction-hybrid-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\construction-hybrid-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\construction-hybrid-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\construction-hybrid-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\construction-seed-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-seed-0-optimized
+copying benchmarks\phase12\adversarial\construction-seed-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-seed-0-optimized
+copying benchmarks\phase12\adversarial\construction-seed-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-seed-0-optimized
+copying benchmarks\phase12\adversarial\construction-seed-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-seed-0-optimized
+copying benchmarks\phase12\adversarial\construction-seed-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-seed-0-optimized
+copying benchmarks\phase12\adversarial\construction-seed-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-seed-1-optimized
+copying benchmarks\phase12\adversarial\construction-seed-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-seed-1-optimized
+copying benchmarks\phase12\adversarial\construction-seed-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-seed-1-optimized
+copying benchmarks\phase12\adversarial\construction-seed-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-seed-1-optimized
+copying benchmarks\phase12\adversarial\construction-seed-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-seed-1-optimized
+copying benchmarks\phase12\adversarial\construction-seed-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-seed-2-optimized
+copying benchmarks\phase12\adversarial\construction-seed-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-seed-2-optimized
+copying benchmarks\phase12\adversarial\construction-seed-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-seed-2-optimized
+copying benchmarks\phase12\adversarial\construction-seed-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-seed-2-optimized
+copying benchmarks\phase12\adversarial\construction-seed-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\construction-seed-2-optimized
+copying benchmarks\phase12\adversarial\events-adaptive-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\events-adaptive-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\events-adaptive-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\events-adaptive-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\events-adaptive-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\events-adaptive-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\events-adaptive-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\events-adaptive-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\events-adaptive-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\events-adaptive-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\events-adaptive-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\events-adaptive-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\events-adaptive-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\events-adaptive-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\events-adaptive-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\events-fixed-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-fixed-0-optimized
+copying benchmarks\phase12\adversarial\events-fixed-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-fixed-0-optimized
+copying benchmarks\phase12\adversarial\events-fixed-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-fixed-0-optimized
+copying benchmarks\phase12\adversarial\events-fixed-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-fixed-0-optimized
+copying benchmarks\phase12\adversarial\events-fixed-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-fixed-0-optimized
+copying benchmarks\phase12\adversarial\events-fixed-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-fixed-1-optimized
+copying benchmarks\phase12\adversarial\events-fixed-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-fixed-1-optimized
+copying benchmarks\phase12\adversarial\events-fixed-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-fixed-1-optimized
+copying benchmarks\phase12\adversarial\events-fixed-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-fixed-1-optimized
+copying benchmarks\phase12\adversarial\events-fixed-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-fixed-1-optimized
+copying benchmarks\phase12\adversarial\events-fixed-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-fixed-2-optimized
+copying benchmarks\phase12\adversarial\events-fixed-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-fixed-2-optimized
+copying benchmarks\phase12\adversarial\events-fixed-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-fixed-2-optimized
+copying benchmarks\phase12\adversarial\events-fixed-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-fixed-2-optimized
+copying benchmarks\phase12\adversarial\events-fixed-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-fixed-2-optimized
+copying benchmarks\phase12\adversarial\events-greedy-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-greedy-0-optimized
+copying benchmarks\phase12\adversarial\events-greedy-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-greedy-0-optimized
+copying benchmarks\phase12\adversarial\events-greedy-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-greedy-0-optimized
+copying benchmarks\phase12\adversarial\events-greedy-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-greedy-0-optimized
+copying benchmarks\phase12\adversarial\events-greedy-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-greedy-0-optimized
+copying benchmarks\phase12\adversarial\events-greedy-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-greedy-1-optimized
+copying benchmarks\phase12\adversarial\events-greedy-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-greedy-1-optimized
+copying benchmarks\phase12\adversarial\events-greedy-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-greedy-1-optimized
+copying benchmarks\phase12\adversarial\events-greedy-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-greedy-1-optimized
+copying benchmarks\phase12\adversarial\events-greedy-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-greedy-1-optimized
+copying benchmarks\phase12\adversarial\events-greedy-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-greedy-2-optimized
+copying benchmarks\phase12\adversarial\events-greedy-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-greedy-2-optimized
+copying benchmarks\phase12\adversarial\events-greedy-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-greedy-2-optimized
+copying benchmarks\phase12\adversarial\events-greedy-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-greedy-2-optimized
+copying benchmarks\phase12\adversarial\events-greedy-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-greedy-2-optimized
+copying benchmarks\phase12\adversarial\events-hybrid-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\events-hybrid-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\events-hybrid-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\events-hybrid-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\events-hybrid-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\events-hybrid-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\events-hybrid-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\events-hybrid-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\events-hybrid-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\events-hybrid-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\events-hybrid-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\events-hybrid-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\events-hybrid-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\events-hybrid-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\events-hybrid-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\events-seed-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-seed-0-optimized
+copying benchmarks\phase12\adversarial\events-seed-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-seed-0-optimized
+copying benchmarks\phase12\adversarial\events-seed-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-seed-0-optimized
+copying benchmarks\phase12\adversarial\events-seed-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-seed-0-optimized
+copying benchmarks\phase12\adversarial\events-seed-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-seed-0-optimized
+copying benchmarks\phase12\adversarial\events-seed-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-seed-1-optimized
+copying benchmarks\phase12\adversarial\events-seed-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-seed-1-optimized
+copying benchmarks\phase12\adversarial\events-seed-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-seed-1-optimized
+copying benchmarks\phase12\adversarial\events-seed-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-seed-1-optimized
+copying benchmarks\phase12\adversarial\events-seed-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-seed-1-optimized
+copying benchmarks\phase12\adversarial\events-seed-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-seed-2-optimized
+copying benchmarks\phase12\adversarial\events-seed-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-seed-2-optimized
+copying benchmarks\phase12\adversarial\events-seed-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-seed-2-optimized
+copying benchmarks\phase12\adversarial\events-seed-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-seed-2-optimized
+copying benchmarks\phase12\adversarial\events-seed-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\events-seed-2-optimized
+copying benchmarks\phase12\adversarial\impossible-adaptive-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\impossible-adaptive-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\impossible-adaptive-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\impossible-adaptive-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\impossible-adaptive-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\impossible-adaptive-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\impossible-adaptive-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\impossible-adaptive-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\impossible-adaptive-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\impossible-adaptive-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\impossible-adaptive-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\impossible-adaptive-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\impossible-adaptive-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\impossible-adaptive-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\impossible-adaptive-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\impossible-greedy-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-greedy-0-optimized
+copying benchmarks\phase12\adversarial\impossible-greedy-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-greedy-0-optimized
+copying benchmarks\phase12\adversarial\impossible-greedy-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-greedy-0-optimized
+copying benchmarks\phase12\adversarial\impossible-greedy-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-greedy-0-optimized
+copying benchmarks\phase12\adversarial\impossible-greedy-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-greedy-0-optimized
+copying benchmarks\phase12\adversarial\impossible-greedy-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-greedy-1-optimized
+copying benchmarks\phase12\adversarial\impossible-greedy-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-greedy-1-optimized
+copying benchmarks\phase12\adversarial\impossible-greedy-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-greedy-1-optimized
+copying benchmarks\phase12\adversarial\impossible-greedy-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-greedy-1-optimized
+copying benchmarks\phase12\adversarial\impossible-greedy-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-greedy-1-optimized
+copying benchmarks\phase12\adversarial\impossible-greedy-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-greedy-2-optimized
+copying benchmarks\phase12\adversarial\impossible-greedy-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-greedy-2-optimized
+copying benchmarks\phase12\adversarial\impossible-greedy-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-greedy-2-optimized
+copying benchmarks\phase12\adversarial\impossible-greedy-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-greedy-2-optimized
+copying benchmarks\phase12\adversarial\impossible-greedy-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-greedy-2-optimized
+copying benchmarks\phase12\adversarial\impossible-hybrid-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\impossible-hybrid-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\impossible-hybrid-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\impossible-hybrid-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\impossible-hybrid-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\impossible-hybrid-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\impossible-hybrid-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\impossible-hybrid-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\impossible-hybrid-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\impossible-hybrid-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\impossible-hybrid-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\impossible-hybrid-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\impossible-hybrid-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\impossible-hybrid-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\impossible-hybrid-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\impossible-seed-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-seed-0-optimized
+copying benchmarks\phase12\adversarial\impossible-seed-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-seed-0-optimized
+copying benchmarks\phase12\adversarial\impossible-seed-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-seed-0-optimized
+copying benchmarks\phase12\adversarial\impossible-seed-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-seed-0-optimized
+copying benchmarks\phase12\adversarial\impossible-seed-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-seed-0-optimized
+copying benchmarks\phase12\adversarial\impossible-seed-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-seed-1-optimized
+copying benchmarks\phase12\adversarial\impossible-seed-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-seed-1-optimized
+copying benchmarks\phase12\adversarial\impossible-seed-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-seed-1-optimized
+copying benchmarks\phase12\adversarial\impossible-seed-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-seed-1-optimized
+copying benchmarks\phase12\adversarial\impossible-seed-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-seed-1-optimized
+copying benchmarks\phase12\adversarial\impossible-seed-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-seed-2-optimized
+copying benchmarks\phase12\adversarial\impossible-seed-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-seed-2-optimized
+copying benchmarks\phase12\adversarial\impossible-seed-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-seed-2-optimized
+copying benchmarks\phase12\adversarial\impossible-seed-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-seed-2-optimized
+copying benchmarks\phase12\adversarial\impossible-seed-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\impossible-seed-2-optimized
+copying benchmarks\phase12\adversarial\pruning-hybrid-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\pruning-hybrid-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\pruning-hybrid-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\pruning-hybrid-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\pruning-hybrid-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\pruning-hybrid-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\pruning-hybrid-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\pruning-hybrid-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\pruning-hybrid-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\pruning-hybrid-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\pruning-hybrid-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\pruning-hybrid-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\pruning-hybrid-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\pruning-hybrid-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\pruning-hybrid-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\pruning-unpruned-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-unpruned-0-optimized
+copying benchmarks\phase12\adversarial\pruning-unpruned-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-unpruned-0-optimized
+copying benchmarks\phase12\adversarial\pruning-unpruned-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-unpruned-0-optimized
+copying benchmarks\phase12\adversarial\pruning-unpruned-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-unpruned-0-optimized
+copying benchmarks\phase12\adversarial\pruning-unpruned-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-unpruned-0-optimized
+copying benchmarks\phase12\adversarial\pruning-unpruned-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-unpruned-1-optimized
+copying benchmarks\phase12\adversarial\pruning-unpruned-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-unpruned-1-optimized
+copying benchmarks\phase12\adversarial\pruning-unpruned-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-unpruned-1-optimized
+copying benchmarks\phase12\adversarial\pruning-unpruned-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-unpruned-1-optimized
+copying benchmarks\phase12\adversarial\pruning-unpruned-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-unpruned-1-optimized
+copying benchmarks\phase12\adversarial\pruning-unpruned-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-unpruned-2-optimized
+copying benchmarks\phase12\adversarial\pruning-unpruned-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-unpruned-2-optimized
+copying benchmarks\phase12\adversarial\pruning-unpruned-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-unpruned-2-optimized
+copying benchmarks\phase12\adversarial\pruning-unpruned-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-unpruned-2-optimized
+copying benchmarks\phase12\adversarial\pruning-unpruned-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\pruning-unpruned-2-optimized
+copying benchmarks\phase12\adversarial\repair-full-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-full-0-optimized
+copying benchmarks\phase12\adversarial\repair-full-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-full-0-optimized
+copying benchmarks\phase12\adversarial\repair-full-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-full-0-optimized
+copying benchmarks\phase12\adversarial\repair-full-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-full-0-optimized
+copying benchmarks\phase12\adversarial\repair-full-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-full-0-optimized
+copying benchmarks\phase12\adversarial\repair-full-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-full-1-optimized
+copying benchmarks\phase12\adversarial\repair-full-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-full-1-optimized
+copying benchmarks\phase12\adversarial\repair-full-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-full-1-optimized
+copying benchmarks\phase12\adversarial\repair-full-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-full-1-optimized
+copying benchmarks\phase12\adversarial\repair-full-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-full-1-optimized
+copying benchmarks\phase12\adversarial\repair-full-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-full-2-optimized
+copying benchmarks\phase12\adversarial\repair-full-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-full-2-optimized
+copying benchmarks\phase12\adversarial\repair-full-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-full-2-optimized
+copying benchmarks\phase12\adversarial\repair-full-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-full-2-optimized
+copying benchmarks\phase12\adversarial\repair-full-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-full-2-optimized
+copying benchmarks\phase12\adversarial\repair-greedy-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-greedy-0-optimized
+copying benchmarks\phase12\adversarial\repair-greedy-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-greedy-0-optimized
+copying benchmarks\phase12\adversarial\repair-greedy-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-greedy-0-optimized
+copying benchmarks\phase12\adversarial\repair-greedy-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-greedy-0-optimized
+copying benchmarks\phase12\adversarial\repair-greedy-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-greedy-0-optimized
+copying benchmarks\phase12\adversarial\repair-greedy-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-greedy-1-optimized
+copying benchmarks\phase12\adversarial\repair-greedy-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-greedy-1-optimized
+copying benchmarks\phase12\adversarial\repair-greedy-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-greedy-1-optimized
+copying benchmarks\phase12\adversarial\repair-greedy-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-greedy-1-optimized
+copying benchmarks\phase12\adversarial\repair-greedy-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-greedy-1-optimized
+copying benchmarks\phase12\adversarial\repair-greedy-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-greedy-2-optimized
+copying benchmarks\phase12\adversarial\repair-greedy-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-greedy-2-optimized
+copying benchmarks\phase12\adversarial\repair-greedy-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-greedy-2-optimized
+copying benchmarks\phase12\adversarial\repair-greedy-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-greedy-2-optimized
+copying benchmarks\phase12\adversarial\repair-greedy-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-greedy-2-optimized
+copying benchmarks\phase12\adversarial\repair-reuse-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-reuse-0-optimized
+copying benchmarks\phase12\adversarial\repair-reuse-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-reuse-0-optimized
+copying benchmarks\phase12\adversarial\repair-reuse-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-reuse-0-optimized
+copying benchmarks\phase12\adversarial\repair-reuse-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-reuse-0-optimized
+copying benchmarks\phase12\adversarial\repair-reuse-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-reuse-0-optimized
+copying benchmarks\phase12\adversarial\repair-reuse-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-reuse-1-optimized
+copying benchmarks\phase12\adversarial\repair-reuse-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-reuse-1-optimized
+copying benchmarks\phase12\adversarial\repair-reuse-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-reuse-1-optimized
+copying benchmarks\phase12\adversarial\repair-reuse-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-reuse-1-optimized
+copying benchmarks\phase12\adversarial\repair-reuse-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-reuse-1-optimized
+copying benchmarks\phase12\adversarial\repair-reuse-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-reuse-2-optimized
+copying benchmarks\phase12\adversarial\repair-reuse-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-reuse-2-optimized
+copying benchmarks\phase12\adversarial\repair-reuse-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-reuse-2-optimized
+copying benchmarks\phase12\adversarial\repair-reuse-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-reuse-2-optimized
+copying benchmarks\phase12\adversarial\repair-reuse-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\repair-reuse-2-optimized
+copying benchmarks\phase12\adversarial\shortage-adaptive-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\shortage-adaptive-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\shortage-adaptive-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\shortage-adaptive-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\shortage-adaptive-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\shortage-adaptive-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\shortage-adaptive-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\shortage-adaptive-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\shortage-adaptive-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\shortage-adaptive-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\shortage-adaptive-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\shortage-adaptive-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\shortage-adaptive-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\shortage-adaptive-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\shortage-adaptive-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\shortage-greedy-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-greedy-0-optimized
+copying benchmarks\phase12\adversarial\shortage-greedy-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-greedy-0-optimized
+copying benchmarks\phase12\adversarial\shortage-greedy-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-greedy-0-optimized
+copying benchmarks\phase12\adversarial\shortage-greedy-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-greedy-0-optimized
+copying benchmarks\phase12\adversarial\shortage-greedy-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-greedy-0-optimized
+copying benchmarks\phase12\adversarial\shortage-greedy-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-greedy-1-optimized
+copying benchmarks\phase12\adversarial\shortage-greedy-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-greedy-1-optimized
+copying benchmarks\phase12\adversarial\shortage-greedy-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-greedy-1-optimized
+copying benchmarks\phase12\adversarial\shortage-greedy-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-greedy-1-optimized
+copying benchmarks\phase12\adversarial\shortage-greedy-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-greedy-1-optimized
+copying benchmarks\phase12\adversarial\shortage-greedy-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-greedy-2-optimized
+copying benchmarks\phase12\adversarial\shortage-greedy-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-greedy-2-optimized
+copying benchmarks\phase12\adversarial\shortage-greedy-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-greedy-2-optimized
+copying benchmarks\phase12\adversarial\shortage-greedy-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-greedy-2-optimized
+copying benchmarks\phase12\adversarial\shortage-greedy-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-greedy-2-optimized
+copying benchmarks\phase12\adversarial\shortage-hybrid-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\shortage-hybrid-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\shortage-hybrid-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\shortage-hybrid-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\shortage-hybrid-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\shortage-hybrid-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\shortage-hybrid-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\shortage-hybrid-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\shortage-hybrid-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\shortage-hybrid-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\shortage-hybrid-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\shortage-hybrid-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\shortage-hybrid-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\shortage-hybrid-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\shortage-hybrid-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\shortage-reactive-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-reactive-0-optimized
+copying benchmarks\phase12\adversarial\shortage-reactive-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-reactive-0-optimized
+copying benchmarks\phase12\adversarial\shortage-reactive-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-reactive-0-optimized
+copying benchmarks\phase12\adversarial\shortage-reactive-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-reactive-0-optimized
+copying benchmarks\phase12\adversarial\shortage-reactive-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-reactive-0-optimized
+copying benchmarks\phase12\adversarial\shortage-reactive-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-reactive-1-optimized
+copying benchmarks\phase12\adversarial\shortage-reactive-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-reactive-1-optimized
+copying benchmarks\phase12\adversarial\shortage-reactive-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-reactive-1-optimized
+copying benchmarks\phase12\adversarial\shortage-reactive-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-reactive-1-optimized
+copying benchmarks\phase12\adversarial\shortage-reactive-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-reactive-1-optimized
+copying benchmarks\phase12\adversarial\shortage-reactive-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-reactive-2-optimized
+copying benchmarks\phase12\adversarial\shortage-reactive-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-reactive-2-optimized
+copying benchmarks\phase12\adversarial\shortage-reactive-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-reactive-2-optimized
+copying benchmarks\phase12\adversarial\shortage-reactive-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-reactive-2-optimized
+copying benchmarks\phase12\adversarial\shortage-reactive-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-reactive-2-optimized
+copying benchmarks\phase12\adversarial\shortage-seed-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-seed-0-optimized
+copying benchmarks\phase12\adversarial\shortage-seed-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-seed-0-optimized
+copying benchmarks\phase12\adversarial\shortage-seed-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-seed-0-optimized
+copying benchmarks\phase12\adversarial\shortage-seed-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-seed-0-optimized
+copying benchmarks\phase12\adversarial\shortage-seed-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-seed-0-optimized
+copying benchmarks\phase12\adversarial\shortage-seed-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-seed-1-optimized
+copying benchmarks\phase12\adversarial\shortage-seed-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-seed-1-optimized
+copying benchmarks\phase12\adversarial\shortage-seed-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-seed-1-optimized
+copying benchmarks\phase12\adversarial\shortage-seed-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-seed-1-optimized
+copying benchmarks\phase12\adversarial\shortage-seed-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-seed-1-optimized
+copying benchmarks\phase12\adversarial\shortage-seed-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-seed-2-optimized
+copying benchmarks\phase12\adversarial\shortage-seed-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-seed-2-optimized
+copying benchmarks\phase12\adversarial\shortage-seed-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-seed-2-optimized
+copying benchmarks\phase12\adversarial\shortage-seed-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-seed-2-optimized
+copying benchmarks\phase12\adversarial\shortage-seed-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\shortage-seed-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-adaptive-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-adaptive-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-adaptive-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-adaptive-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-adaptive-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-adaptive-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-adaptive-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-adaptive-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-adaptive-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-adaptive-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-adaptive-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-adaptive-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-adaptive-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-adaptive-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-adaptive-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-adaptive-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-adaptive-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-adaptive-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-fixed-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-fixed-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-fixed-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-fixed-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-fixed-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-fixed-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-fixed-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-fixed-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-fixed-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-fixed-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-fixed-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-fixed-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-fixed-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-fixed-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-fixed-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-fixed-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-fixed-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-fixed-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-fixed-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-fixed-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-fixed-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-fixed-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-fixed-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-fixed-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-fixed-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-fixed-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-fixed-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-fixed-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-fixed-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-fixed-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-greedy-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-greedy-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-greedy-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-greedy-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-greedy-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-greedy-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-greedy-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-greedy-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-greedy-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-greedy-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-greedy-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-greedy-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-greedy-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-greedy-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-greedy-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-greedy-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-greedy-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-greedy-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-greedy-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-greedy-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-greedy-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-greedy-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-greedy-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-greedy-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-greedy-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-greedy-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-greedy-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-greedy-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-greedy-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-greedy-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-hybrid-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-hybrid-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-hybrid-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-hybrid-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-hybrid-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-hybrid-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-hybrid-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-hybrid-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-hybrid-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-hybrid-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-hybrid-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-hybrid-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-hybrid-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-hybrid-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-hybrid-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-hybrid-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-hybrid-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-hybrid-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-seed-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-seed-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-seed-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-seed-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-seed-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-seed-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-seed-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-seed-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-seed-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-seed-0-optimized
+copying benchmarks\phase12\adversarial\uncertain-seed-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-seed-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-seed-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-seed-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-seed-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-seed-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-seed-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-seed-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-seed-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-seed-1-optimized
+copying benchmarks\phase12\adversarial\uncertain-seed-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-seed-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-seed-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-seed-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-seed-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-seed-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-seed-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-seed-2-optimized
+copying benchmarks\phase12\adversarial\uncertain-seed-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\adversarial\uncertain-seed-2-optimized
+copying benchmarks\phase12\archive\adversarial\construction-adaptive-0-optimized-20261121T115433707944\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-adaptive-0-optimized-20261121T115433707944
+copying benchmarks\phase12\archive\adversarial\construction-adaptive-0-optimized-20261121T115433707944\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-adaptive-0-optimized-20261121T115433707944
+copying benchmarks\phase12\archive\adversarial\construction-adaptive-0-optimized-20261121T115433707944\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-adaptive-0-optimized-20261121T115433707944
+copying benchmarks\phase12\archive\adversarial\construction-adaptive-0-optimized-20261121T115433707944\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-adaptive-0-optimized-20261121T115433707944
+copying benchmarks\phase12\archive\adversarial\construction-adaptive-0-optimized-20261121T115433707944\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-adaptive-0-optimized-20261121T115433707944
+copying benchmarks\phase12\archive\adversarial\construction-adaptive-1-optimized-20261121T115449654629\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-adaptive-1-optimized-20261121T115449654629
+copying benchmarks\phase12\archive\adversarial\construction-adaptive-1-optimized-20261121T115449654629\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-adaptive-1-optimized-20261121T115449654629
+copying benchmarks\phase12\archive\adversarial\construction-adaptive-1-optimized-20261121T115449654629\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-adaptive-1-optimized-20261121T115449654629
+copying benchmarks\phase12\archive\adversarial\construction-adaptive-1-optimized-20261121T115449654629\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-adaptive-1-optimized-20261121T115449654629
+copying benchmarks\phase12\archive\adversarial\construction-adaptive-1-optimized-20261121T115449654629\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-adaptive-1-optimized-20261121T115449654629
+copying benchmarks\phase12\archive\adversarial\construction-adaptive-2-optimized-20261121T115504267725\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-adaptive-2-optimized-20261121T115504267725
+copying benchmarks\phase12\archive\adversarial\construction-adaptive-2-optimized-20261121T115504267725\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-adaptive-2-optimized-20261121T115504267725
+copying benchmarks\phase12\archive\adversarial\construction-adaptive-2-optimized-20261121T115504267725\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-adaptive-2-optimized-20261121T115504267725
+copying benchmarks\phase12\archive\adversarial\construction-adaptive-2-optimized-20261121T115504267725\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-adaptive-2-optimized-20261121T115504267725
+copying benchmarks\phase12\archive\adversarial\construction-adaptive-2-optimized-20261121T115504267725\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-adaptive-2-optimized-20261121T115504267725
+copying benchmarks\phase12\archive\adversarial\construction-fixed-0-optimized-20261121T115436353566\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-fixed-0-optimized-20261121T115436353566
+copying benchmarks\phase12\archive\adversarial\construction-fixed-0-optimized-20261121T115436353566\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-fixed-0-optimized-20261121T115436353566
+copying benchmarks\phase12\archive\adversarial\construction-fixed-0-optimized-20261121T115436353566\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-fixed-0-optimized-20261121T115436353566
+copying benchmarks\phase12\archive\adversarial\construction-fixed-0-optimized-20261121T115436353566\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-fixed-0-optimized-20261121T115436353566
+copying benchmarks\phase12\archive\adversarial\construction-fixed-0-optimized-20261121T115436353566\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-fixed-0-optimized-20261121T115436353566
+copying benchmarks\phase12\archive\adversarial\construction-fixed-1-optimized-20261121T115453236205\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-fixed-1-optimized-20261121T115453236205
+copying benchmarks\phase12\archive\adversarial\construction-fixed-1-optimized-20261121T115453236205\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-fixed-1-optimized-20261121T115453236205
+copying benchmarks\phase12\archive\adversarial\construction-fixed-1-optimized-20261121T115453236205\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-fixed-1-optimized-20261121T115453236205
+copying benchmarks\phase12\archive\adversarial\construction-fixed-1-optimized-20261121T115453236205\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-fixed-1-optimized-20261121T115453236205
+copying benchmarks\phase12\archive\adversarial\construction-fixed-1-optimized-20261121T115453236205\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-fixed-1-optimized-20261121T115453236205
+copying benchmarks\phase12\archive\adversarial\construction-fixed-2-optimized-20261121T115507307944\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-fixed-2-optimized-20261121T115507307944
+copying benchmarks\phase12\archive\adversarial\construction-fixed-2-optimized-20261121T115507307944\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-fixed-2-optimized-20261121T115507307944
+copying benchmarks\phase12\archive\adversarial\construction-fixed-2-optimized-20261121T115507307944\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-fixed-2-optimized-20261121T115507307944
+copying benchmarks\phase12\archive\adversarial\construction-fixed-2-optimized-20261121T115507307944\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-fixed-2-optimized-20261121T115507307944
+copying benchmarks\phase12\archive\adversarial\construction-fixed-2-optimized-20261121T115507307944\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-fixed-2-optimized-20261121T115507307944
+copying benchmarks\phase12\archive\adversarial\construction-greedy-0-optimized-20261121T115427651270\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-greedy-0-optimized-20261121T115427651270
+copying benchmarks\phase12\archive\adversarial\construction-greedy-0-optimized-20261121T115427651270\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-greedy-0-optimized-20261121T115427651270
+copying benchmarks\phase12\archive\adversarial\construction-greedy-0-optimized-20261121T115427651270\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-greedy-0-optimized-20261121T115427651270
+copying benchmarks\phase12\archive\adversarial\construction-greedy-0-optimized-20261121T115427651270\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-greedy-0-optimized-20261121T115427651270
+copying benchmarks\phase12\archive\adversarial\construction-greedy-0-optimized-20261121T115427651270\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-greedy-0-optimized-20261121T115427651270
+copying benchmarks\phase12\archive\adversarial\construction-greedy-1-optimized-20261121T115443611868\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-greedy-1-optimized-20261121T115443611868
+copying benchmarks\phase12\archive\adversarial\construction-greedy-1-optimized-20261121T115443611868\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-greedy-1-optimized-20261121T115443611868
+copying benchmarks\phase12\archive\adversarial\construction-greedy-1-optimized-20261121T115443611868\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-greedy-1-optimized-20261121T115443611868
+copying benchmarks\phase12\archive\adversarial\construction-greedy-1-optimized-20261121T115443611868\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-greedy-1-optimized-20261121T115443611868
+copying benchmarks\phase12\archive\adversarial\construction-greedy-1-optimized-20261121T115443611868\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-greedy-1-optimized-20261121T115443611868
+copying benchmarks\phase12\archive\adversarial\construction-greedy-2-optimized-20261121T115458583442\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-greedy-2-optimized-20261121T115458583442
+copying benchmarks\phase12\archive\adversarial\construction-greedy-2-optimized-20261121T115458583442\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-greedy-2-optimized-20261121T115458583442
+copying benchmarks\phase12\archive\adversarial\construction-greedy-2-optimized-20261121T115458583442\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-greedy-2-optimized-20261121T115458583442
+copying benchmarks\phase12\archive\adversarial\construction-greedy-2-optimized-20261121T115458583442\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-greedy-2-optimized-20261121T115458583442
+copying benchmarks\phase12\archive\adversarial\construction-greedy-2-optimized-20261121T115458583442\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-greedy-2-optimized-20261121T115458583442
+copying benchmarks\phase12\archive\adversarial\construction-hybrid-0-optimized-20261121T115430710726\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-hybrid-0-optimized-20261121T115430710726
+copying benchmarks\phase12\archive\adversarial\construction-hybrid-0-optimized-20261121T115430710726\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-hybrid-0-optimized-20261121T115430710726
+copying benchmarks\phase12\archive\adversarial\construction-hybrid-0-optimized-20261121T115430710726\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-hybrid-0-optimized-20261121T115430710726
+copying benchmarks\phase12\archive\adversarial\construction-hybrid-0-optimized-20261121T115430710726\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-hybrid-0-optimized-20261121T115430710726
+copying benchmarks\phase12\archive\adversarial\construction-hybrid-0-optimized-20261121T115430710726\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-hybrid-0-optimized-20261121T115430710726
+copying benchmarks\phase12\archive\adversarial\construction-hybrid-1-optimized-20261121T115446067627\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-hybrid-1-optimized-20261121T115446067627
+copying benchmarks\phase12\archive\adversarial\construction-hybrid-1-optimized-20261121T115446067627\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-hybrid-1-optimized-20261121T115446067627
+copying benchmarks\phase12\archive\adversarial\construction-hybrid-1-optimized-20261121T115446067627\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-hybrid-1-optimized-20261121T115446067627
+copying benchmarks\phase12\archive\adversarial\construction-hybrid-1-optimized-20261121T115446067627\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-hybrid-1-optimized-20261121T115446067627
+copying benchmarks\phase12\archive\adversarial\construction-hybrid-1-optimized-20261121T115446067627\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-hybrid-1-optimized-20261121T115446067627
+copying benchmarks\phase12\archive\adversarial\construction-hybrid-2-optimized-20261121T115502001390\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-hybrid-2-optimized-20261121T115502001390
+copying benchmarks\phase12\archive\adversarial\construction-hybrid-2-optimized-20261121T115502001390\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-hybrid-2-optimized-20261121T115502001390
+copying benchmarks\phase12\archive\adversarial\construction-hybrid-2-optimized-20261121T115502001390\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-hybrid-2-optimized-20261121T115502001390
+copying benchmarks\phase12\archive\adversarial\construction-hybrid-2-optimized-20261121T115502001390\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-hybrid-2-optimized-20261121T115502001390
+copying benchmarks\phase12\archive\adversarial\construction-hybrid-2-optimized-20261121T115502001390\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-hybrid-2-optimized-20261121T115502001390
+copying benchmarks\phase12\archive\adversarial\construction-seed-0-optimized-20261121T115425509036\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-seed-0-optimized-20261121T115425509036
+copying benchmarks\phase12\archive\adversarial\construction-seed-0-optimized-20261121T115425509036\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-seed-0-optimized-20261121T115425509036
+copying benchmarks\phase12\archive\adversarial\construction-seed-0-optimized-20261121T115425509036\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-seed-0-optimized-20261121T115425509036
+copying benchmarks\phase12\archive\adversarial\construction-seed-0-optimized-20261121T115425509036\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-seed-0-optimized-20261121T115425509036
+copying benchmarks\phase12\archive\adversarial\construction-seed-0-optimized-20261121T115425509036\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-seed-0-optimized-20261121T115425509036
+copying benchmarks\phase12\archive\adversarial\construction-seed-1-optimized-20261121T115440231668\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-seed-1-optimized-20261121T115440231668
+copying benchmarks\phase12\archive\adversarial\construction-seed-1-optimized-20261121T115440231668\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-seed-1-optimized-20261121T115440231668
+copying benchmarks\phase12\archive\adversarial\construction-seed-1-optimized-20261121T115440231668\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-seed-1-optimized-20261121T115440231668
+copying benchmarks\phase12\archive\adversarial\construction-seed-1-optimized-20261121T115440231668\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-seed-1-optimized-20261121T115440231668
+copying benchmarks\phase12\archive\adversarial\construction-seed-1-optimized-20261121T115440231668\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-seed-1-optimized-20261121T115440231668
+copying benchmarks\phase12\archive\adversarial\construction-seed-2-optimized-20261121T115455756790\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-seed-2-optimized-20261121T115455756790
+copying benchmarks\phase12\archive\adversarial\construction-seed-2-optimized-20261121T115455756790\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-seed-2-optimized-20261121T115455756790
+copying benchmarks\phase12\archive\adversarial\construction-seed-2-optimized-20261121T115455756790\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-seed-2-optimized-20261121T115455756790
+copying benchmarks\phase12\archive\adversarial\construction-seed-2-optimized-20261121T115455756790\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-seed-2-optimized-20261121T115455756790
+copying benchmarks\phase12\archive\adversarial\construction-seed-2-optimized-20261121T115455756790\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\construction-seed-2-optimized-20261121T115455756790
+copying benchmarks\phase12\archive\adversarial\repair-full-0-optimized-20261121T115521690250\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-full-0-optimized-20261121T115521690250
+copying benchmarks\phase12\archive\adversarial\repair-full-0-optimized-20261121T115521690250\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-full-0-optimized-20261121T115521690250
+copying benchmarks\phase12\archive\adversarial\repair-full-0-optimized-20261121T115521690250\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-full-0-optimized-20261121T115521690250
+copying benchmarks\phase12\archive\adversarial\repair-full-0-optimized-20261121T115521690250\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-full-0-optimized-20261121T115521690250
+copying benchmarks\phase12\archive\adversarial\repair-full-0-optimized-20261121T115521690250\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-full-0-optimized-20261121T115521690250
+copying benchmarks\phase12\archive\adversarial\repair-full-1-optimized-20261121T115541041445\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-full-1-optimized-20261121T115541041445
+copying benchmarks\phase12\archive\adversarial\repair-full-1-optimized-20261121T115541041445\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-full-1-optimized-20261121T115541041445
+copying benchmarks\phase12\archive\adversarial\repair-full-1-optimized-20261121T115541041445\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-full-1-optimized-20261121T115541041445
+copying benchmarks\phase12\archive\adversarial\repair-full-1-optimized-20261121T115541041445\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-full-1-optimized-20261121T115541041445
+copying benchmarks\phase12\archive\adversarial\repair-full-1-optimized-20261121T115541041445\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-full-1-optimized-20261121T115541041445
+copying benchmarks\phase12\archive\adversarial\repair-full-2-optimized-20261121T115559869131\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-full-2-optimized-20261121T115559869131
+copying benchmarks\phase12\archive\adversarial\repair-full-2-optimized-20261121T115559869131\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-full-2-optimized-20261121T115559869131
+copying benchmarks\phase12\archive\adversarial\repair-full-2-optimized-20261121T115559869131\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-full-2-optimized-20261121T115559869131
+copying benchmarks\phase12\archive\adversarial\repair-full-2-optimized-20261121T115559869131\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-full-2-optimized-20261121T115559869131
+copying benchmarks\phase12\archive\adversarial\repair-full-2-optimized-20261121T115559869131\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-full-2-optimized-20261121T115559869131
+copying benchmarks\phase12\archive\adversarial\repair-greedy-0-optimized-20261121T115517965450\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-greedy-0-optimized-20261121T115517965450
+copying benchmarks\phase12\archive\adversarial\repair-greedy-0-optimized-20261121T115517965450\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-greedy-0-optimized-20261121T115517965450
+copying benchmarks\phase12\archive\adversarial\repair-greedy-0-optimized-20261121T115517965450\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-greedy-0-optimized-20261121T115517965450
+copying benchmarks\phase12\archive\adversarial\repair-greedy-0-optimized-20261121T115517965450\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-greedy-0-optimized-20261121T115517965450
+copying benchmarks\phase12\archive\adversarial\repair-greedy-0-optimized-20261121T115517965450\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-greedy-0-optimized-20261121T115517965450
+copying benchmarks\phase12\archive\adversarial\repair-greedy-1-optimized-20261121T115537151176\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-greedy-1-optimized-20261121T115537151176
+copying benchmarks\phase12\archive\adversarial\repair-greedy-1-optimized-20261121T115537151176\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-greedy-1-optimized-20261121T115537151176
+copying benchmarks\phase12\archive\adversarial\repair-greedy-1-optimized-20261121T115537151176\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-greedy-1-optimized-20261121T115537151176
+copying benchmarks\phase12\archive\adversarial\repair-greedy-1-optimized-20261121T115537151176\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-greedy-1-optimized-20261121T115537151176
+copying benchmarks\phase12\archive\adversarial\repair-greedy-1-optimized-20261121T115537151176\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-greedy-1-optimized-20261121T115537151176
+copying benchmarks\phase12\archive\adversarial\repair-greedy-2-optimized-20261121T115555663368\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-greedy-2-optimized-20261121T115555663368
+copying benchmarks\phase12\archive\adversarial\repair-greedy-2-optimized-20261121T115555663368\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-greedy-2-optimized-20261121T115555663368
+copying benchmarks\phase12\archive\adversarial\repair-greedy-2-optimized-20261121T115555663368\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-greedy-2-optimized-20261121T115555663368
+copying benchmarks\phase12\archive\adversarial\repair-greedy-2-optimized-20261121T115555663368\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-greedy-2-optimized-20261121T115555663368
+copying benchmarks\phase12\archive\adversarial\repair-greedy-2-optimized-20261121T115555663368\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-greedy-2-optimized-20261121T115555663368
+copying benchmarks\phase12\archive\adversarial\repair-reuse-0-optimized-20261121T115532657869\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-reuse-0-optimized-20261121T115532657869
+copying benchmarks\phase12\archive\adversarial\repair-reuse-0-optimized-20261121T115532657869\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-reuse-0-optimized-20261121T115532657869
+copying benchmarks\phase12\archive\adversarial\repair-reuse-0-optimized-20261121T115532657869\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-reuse-0-optimized-20261121T115532657869
+copying benchmarks\phase12\archive\adversarial\repair-reuse-0-optimized-20261121T115532657869\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-reuse-0-optimized-20261121T115532657869
+copying benchmarks\phase12\archive\adversarial\repair-reuse-0-optimized-20261121T115532657869\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-reuse-0-optimized-20261121T115532657869
+copying benchmarks\phase12\archive\adversarial\repair-reuse-1-optimized-20261121T115551027170\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-reuse-1-optimized-20261121T115551027170
+copying benchmarks\phase12\archive\adversarial\repair-reuse-1-optimized-20261121T115551027170\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-reuse-1-optimized-20261121T115551027170
+copying benchmarks\phase12\archive\adversarial\repair-reuse-1-optimized-20261121T115551027170\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-reuse-1-optimized-20261121T115551027170
+copying benchmarks\phase12\archive\adversarial\repair-reuse-1-optimized-20261121T115551027170\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-reuse-1-optimized-20261121T115551027170
+copying benchmarks\phase12\archive\adversarial\repair-reuse-1-optimized-20261121T115551027170\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-reuse-1-optimized-20261121T115551027170
+copying benchmarks\phase12\archive\adversarial\repair-reuse-2-optimized-20261121T115609735470\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-reuse-2-optimized-20261121T115609735470
+copying benchmarks\phase12\archive\adversarial\repair-reuse-2-optimized-20261121T115609735470\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-reuse-2-optimized-20261121T115609735470
+copying benchmarks\phase12\archive\adversarial\repair-reuse-2-optimized-20261121T115609735470\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-reuse-2-optimized-20261121T115609735470
+copying benchmarks\phase12\archive\adversarial\repair-reuse-2-optimized-20261121T115609735470\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-reuse-2-optimized-20261121T115609735470
+copying benchmarks\phase12\archive\adversarial\repair-reuse-2-optimized-20261121T115609735470\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\archive\adversarial\repair-reuse-2-optimized-20261121T115609735470
+copying benchmarks\phase12\defaults\small-adaptive-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\defaults\small-adaptive-0-optimized
+copying benchmarks\phase12\defaults\small-adaptive-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\defaults\small-adaptive-0-optimized
+copying benchmarks\phase12\defaults\small-adaptive-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\defaults\small-adaptive-0-optimized
+copying benchmarks\phase12\defaults\small-adaptive-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\defaults\small-adaptive-0-optimized
+copying benchmarks\phase12\defaults\small-adaptive-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\defaults\small-adaptive-0-optimized
+copying benchmarks\phase12\defaults\small-seed-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\defaults\small-seed-0-optimized
+copying benchmarks\phase12\defaults\small-seed-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\defaults\small-seed-0-optimized
+copying benchmarks\phase12\defaults\small-seed-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\defaults\small-seed-0-optimized
+copying benchmarks\phase12\defaults\small-seed-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\defaults\small-seed-0-optimized
+copying benchmarks\phase12\defaults\small-seed-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\defaults\small-seed-0-optimized
+copying benchmarks\phase12\fixtures\bottleneck.json -> chronos_nexus-0.3.0\benchmarks\phase12\fixtures
+copying benchmarks\phase12\fixtures\construction.json -> chronos_nexus-0.3.0\benchmarks\phase12\fixtures
+copying benchmarks\phase12\fixtures\events.json -> chronos_nexus-0.3.0\benchmarks\phase12\fixtures
+copying benchmarks\phase12\fixtures\impossible.json -> chronos_nexus-0.3.0\benchmarks\phase12\fixtures
+copying benchmarks\phase12\fixtures\pruning.json -> chronos_nexus-0.3.0\benchmarks\phase12\fixtures
+copying benchmarks\phase12\fixtures\repair.json -> chronos_nexus-0.3.0\benchmarks\phase12\fixtures
+copying benchmarks\phase12\fixtures\shortage.json -> chronos_nexus-0.3.0\benchmarks\phase12\fixtures
+copying benchmarks\phase12\fixtures\uncertain.json -> chronos_nexus-0.3.0\benchmarks\phase12\fixtures
+copying benchmarks\phase12\inputs\extreme.json -> chronos_nexus-0.3.0\benchmarks\phase12\inputs
+copying benchmarks\phase12\inputs\large.json -> chronos_nexus-0.3.0\benchmarks\phase12\inputs
+copying benchmarks\phase12\inputs\medium.json -> chronos_nexus-0.3.0\benchmarks\phase12\inputs
+copying benchmarks\phase12\inputs\small.json -> chronos_nexus-0.3.0\benchmarks\phase12\inputs
+copying benchmarks\phase12\profiles\medium-after.json -> chronos_nexus-0.3.0\benchmarks\phase12\profiles
+copying benchmarks\phase12\profiles\medium-after.prof -> chronos_nexus-0.3.0\benchmarks\phase12\profiles
+copying benchmarks\phase12\profiles\medium-before.json -> chronos_nexus-0.3.0\benchmarks\phase12\profiles
+copying benchmarks\phase12\profiles\medium-before.prof -> chronos_nexus-0.3.0\benchmarks\phase12\profiles
+copying benchmarks\phase12\profiles\medium-final.json -> chronos_nexus-0.3.0\benchmarks\phase12\profiles
+copying benchmarks\phase12\profiles\medium-final.prof -> chronos_nexus-0.3.0\benchmarks\phase12\profiles
+copying benchmarks\phase12\profiles\simulation-before.json -> chronos_nexus-0.3.0\benchmarks\phase12\profiles
+copying benchmarks\phase12\profiles\simulation-before.prof -> chronos_nexus-0.3.0\benchmarks\phase12\profiles
+copying benchmarks\phase12\profiles\simulation-final.json -> chronos_nexus-0.3.0\benchmarks\phase12\profiles
+copying benchmarks\phase12\profiles\simulation-final.prof -> chronos_nexus-0.3.0\benchmarks\phase12\profiles
+copying benchmarks\phase12\scales\extreme-adaptive-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-adaptive-0-optimized
+copying benchmarks\phase12\scales\extreme-adaptive-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-adaptive-0-optimized
+copying benchmarks\phase12\scales\extreme-adaptive-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-adaptive-0-optimized
+copying benchmarks\phase12\scales\extreme-adaptive-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-adaptive-0-optimized
+copying benchmarks\phase12\scales\extreme-adaptive-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-adaptive-0-optimized
+copying benchmarks\phase12\scales\extreme-adaptive-0-reference\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-adaptive-0-reference
+copying benchmarks\phase12\scales\extreme-adaptive-0-reference\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-adaptive-0-reference
+copying benchmarks\phase12\scales\extreme-adaptive-0-reference\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-adaptive-0-reference
+copying benchmarks\phase12\scales\extreme-adaptive-0-reference\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-adaptive-0-reference
+copying benchmarks\phase12\scales\extreme-adaptive-0-reference\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-adaptive-0-reference
+copying benchmarks\phase12\scales\extreme-baseline-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-baseline-0-optimized
+copying benchmarks\phase12\scales\extreme-baseline-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-baseline-0-optimized
+copying benchmarks\phase12\scales\extreme-baseline-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-baseline-0-optimized
+copying benchmarks\phase12\scales\extreme-baseline-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-baseline-0-optimized
+copying benchmarks\phase12\scales\extreme-baseline-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-baseline-0-optimized
+copying benchmarks\phase12\scales\extreme-baseline-0-reference\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-baseline-0-reference
+copying benchmarks\phase12\scales\extreme-baseline-0-reference\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-baseline-0-reference
+copying benchmarks\phase12\scales\extreme-baseline-0-reference\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-baseline-0-reference
+copying benchmarks\phase12\scales\extreme-baseline-0-reference\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-baseline-0-reference
+copying benchmarks\phase12\scales\extreme-baseline-0-reference\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-baseline-0-reference
+copying benchmarks\phase12\scales\extreme-seed-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-seed-0-optimized
+copying benchmarks\phase12\scales\extreme-seed-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-seed-0-optimized
+copying benchmarks\phase12\scales\extreme-seed-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-seed-0-optimized
+copying benchmarks\phase12\scales\extreme-seed-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-seed-0-optimized
+copying benchmarks\phase12\scales\extreme-seed-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\extreme-seed-0-optimized
+copying benchmarks\phase12\scales\large-adaptive-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-adaptive-0-optimized
+copying benchmarks\phase12\scales\large-adaptive-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-adaptive-0-optimized
+copying benchmarks\phase12\scales\large-adaptive-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-adaptive-0-optimized
+copying benchmarks\phase12\scales\large-adaptive-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-adaptive-0-optimized
+copying benchmarks\phase12\scales\large-adaptive-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-adaptive-0-optimized
+copying benchmarks\phase12\scales\large-adaptive-0-reference\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-adaptive-0-reference
+copying benchmarks\phase12\scales\large-adaptive-0-reference\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-adaptive-0-reference
+copying benchmarks\phase12\scales\large-adaptive-0-reference\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-adaptive-0-reference
+copying benchmarks\phase12\scales\large-adaptive-0-reference\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-adaptive-0-reference
+copying benchmarks\phase12\scales\large-adaptive-0-reference\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-adaptive-0-reference
+copying benchmarks\phase12\scales\large-baseline-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-baseline-0-optimized
+copying benchmarks\phase12\scales\large-baseline-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-baseline-0-optimized
+copying benchmarks\phase12\scales\large-baseline-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-baseline-0-optimized
+copying benchmarks\phase12\scales\large-baseline-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-baseline-0-optimized
+copying benchmarks\phase12\scales\large-baseline-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-baseline-0-optimized
+copying benchmarks\phase12\scales\large-baseline-0-reference\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-baseline-0-reference
+copying benchmarks\phase12\scales\large-baseline-0-reference\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-baseline-0-reference
+copying benchmarks\phase12\scales\large-baseline-0-reference\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-baseline-0-reference
+copying benchmarks\phase12\scales\large-baseline-0-reference\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-baseline-0-reference
+copying benchmarks\phase12\scales\large-baseline-0-reference\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-baseline-0-reference
+copying benchmarks\phase12\scales\large-seed-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-seed-0-optimized
+copying benchmarks\phase12\scales\large-seed-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-seed-0-optimized
+copying benchmarks\phase12\scales\large-seed-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-seed-0-optimized
+copying benchmarks\phase12\scales\large-seed-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-seed-0-optimized
+copying benchmarks\phase12\scales\large-seed-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\large-seed-0-optimized
+copying benchmarks\phase12\scales\medium-adaptive-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-0-optimized
+copying benchmarks\phase12\scales\medium-adaptive-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-0-optimized
+copying benchmarks\phase12\scales\medium-adaptive-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-0-optimized
+copying benchmarks\phase12\scales\medium-adaptive-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-0-optimized
+copying benchmarks\phase12\scales\medium-adaptive-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-0-optimized
+copying benchmarks\phase12\scales\medium-adaptive-0-reference\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-0-reference
+copying benchmarks\phase12\scales\medium-adaptive-0-reference\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-0-reference
+copying benchmarks\phase12\scales\medium-adaptive-0-reference\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-0-reference
+copying benchmarks\phase12\scales\medium-adaptive-0-reference\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-0-reference
+copying benchmarks\phase12\scales\medium-adaptive-0-reference\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-0-reference
+copying benchmarks\phase12\scales\medium-adaptive-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-1-optimized
+copying benchmarks\phase12\scales\medium-adaptive-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-1-optimized
+copying benchmarks\phase12\scales\medium-adaptive-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-1-optimized
+copying benchmarks\phase12\scales\medium-adaptive-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-1-optimized
+copying benchmarks\phase12\scales\medium-adaptive-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-1-optimized
+copying benchmarks\phase12\scales\medium-adaptive-1-reference\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-1-reference
+copying benchmarks\phase12\scales\medium-adaptive-1-reference\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-1-reference
+copying benchmarks\phase12\scales\medium-adaptive-1-reference\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-1-reference
+copying benchmarks\phase12\scales\medium-adaptive-1-reference\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-1-reference
+copying benchmarks\phase12\scales\medium-adaptive-1-reference\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-1-reference
+copying benchmarks\phase12\scales\medium-adaptive-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-2-optimized
+copying benchmarks\phase12\scales\medium-adaptive-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-2-optimized
+copying benchmarks\phase12\scales\medium-adaptive-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-2-optimized
+copying benchmarks\phase12\scales\medium-adaptive-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-2-optimized
+copying benchmarks\phase12\scales\medium-adaptive-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-2-optimized
+copying benchmarks\phase12\scales\medium-adaptive-2-reference\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-2-reference
+copying benchmarks\phase12\scales\medium-adaptive-2-reference\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-2-reference
+copying benchmarks\phase12\scales\medium-adaptive-2-reference\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-2-reference
+copying benchmarks\phase12\scales\medium-adaptive-2-reference\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-2-reference
+copying benchmarks\phase12\scales\medium-adaptive-2-reference\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-adaptive-2-reference
+copying benchmarks\phase12\scales\medium-baseline-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-baseline-0-optimized
+copying benchmarks\phase12\scales\medium-baseline-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-baseline-0-optimized
+copying benchmarks\phase12\scales\medium-baseline-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-baseline-0-optimized
+copying benchmarks\phase12\scales\medium-baseline-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-baseline-0-optimized
+copying benchmarks\phase12\scales\medium-baseline-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-baseline-0-optimized
+copying benchmarks\phase12\scales\medium-baseline-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-baseline-1-optimized
+copying benchmarks\phase12\scales\medium-baseline-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-baseline-1-optimized
+copying benchmarks\phase12\scales\medium-baseline-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-baseline-1-optimized
+copying benchmarks\phase12\scales\medium-baseline-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-baseline-1-optimized
+copying benchmarks\phase12\scales\medium-baseline-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-baseline-1-optimized
+copying benchmarks\phase12\scales\medium-baseline-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-baseline-2-optimized
+copying benchmarks\phase12\scales\medium-baseline-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-baseline-2-optimized
+copying benchmarks\phase12\scales\medium-baseline-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-baseline-2-optimized
+copying benchmarks\phase12\scales\medium-baseline-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-baseline-2-optimized
+copying benchmarks\phase12\scales\medium-baseline-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-baseline-2-optimized
+copying benchmarks\phase12\scales\medium-seed-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-seed-0-optimized
+copying benchmarks\phase12\scales\medium-seed-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-seed-0-optimized
+copying benchmarks\phase12\scales\medium-seed-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-seed-0-optimized
+copying benchmarks\phase12\scales\medium-seed-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-seed-0-optimized
+copying benchmarks\phase12\scales\medium-seed-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-seed-0-optimized
+copying benchmarks\phase12\scales\medium-seed-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-seed-1-optimized
+copying benchmarks\phase12\scales\medium-seed-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-seed-1-optimized
+copying benchmarks\phase12\scales\medium-seed-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-seed-1-optimized
+copying benchmarks\phase12\scales\medium-seed-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-seed-1-optimized
+copying benchmarks\phase12\scales\medium-seed-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-seed-1-optimized
+copying benchmarks\phase12\scales\medium-seed-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-seed-2-optimized
+copying benchmarks\phase12\scales\medium-seed-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-seed-2-optimized
+copying benchmarks\phase12\scales\medium-seed-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-seed-2-optimized
+copying benchmarks\phase12\scales\medium-seed-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-seed-2-optimized
+copying benchmarks\phase12\scales\medium-seed-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\medium-seed-2-optimized
+copying benchmarks\phase12\scales\small-adaptive-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-0-optimized
+copying benchmarks\phase12\scales\small-adaptive-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-0-optimized
+copying benchmarks\phase12\scales\small-adaptive-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-0-optimized
+copying benchmarks\phase12\scales\small-adaptive-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-0-optimized
+copying benchmarks\phase12\scales\small-adaptive-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-0-optimized
+copying benchmarks\phase12\scales\small-adaptive-0-reference\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-0-reference
+copying benchmarks\phase12\scales\small-adaptive-0-reference\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-0-reference
+copying benchmarks\phase12\scales\small-adaptive-0-reference\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-0-reference
+copying benchmarks\phase12\scales\small-adaptive-0-reference\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-0-reference
+copying benchmarks\phase12\scales\small-adaptive-0-reference\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-0-reference
+copying benchmarks\phase12\scales\small-adaptive-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-1-optimized
+copying benchmarks\phase12\scales\small-adaptive-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-1-optimized
+copying benchmarks\phase12\scales\small-adaptive-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-1-optimized
+copying benchmarks\phase12\scales\small-adaptive-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-1-optimized
+copying benchmarks\phase12\scales\small-adaptive-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-1-optimized
+copying benchmarks\phase12\scales\small-adaptive-1-reference\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-1-reference
+copying benchmarks\phase12\scales\small-adaptive-1-reference\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-1-reference
+copying benchmarks\phase12\scales\small-adaptive-1-reference\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-1-reference
+copying benchmarks\phase12\scales\small-adaptive-1-reference\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-1-reference
+copying benchmarks\phase12\scales\small-adaptive-1-reference\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-1-reference
+copying benchmarks\phase12\scales\small-adaptive-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-2-optimized
+copying benchmarks\phase12\scales\small-adaptive-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-2-optimized
+copying benchmarks\phase12\scales\small-adaptive-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-2-optimized
+copying benchmarks\phase12\scales\small-adaptive-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-2-optimized
+copying benchmarks\phase12\scales\small-adaptive-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-2-optimized
+copying benchmarks\phase12\scales\small-adaptive-2-reference\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-2-reference
+copying benchmarks\phase12\scales\small-adaptive-2-reference\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-2-reference
+copying benchmarks\phase12\scales\small-adaptive-2-reference\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-2-reference
+copying benchmarks\phase12\scales\small-adaptive-2-reference\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-2-reference
+copying benchmarks\phase12\scales\small-adaptive-2-reference\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-adaptive-2-reference
+copying benchmarks\phase12\scales\small-baseline-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-baseline-0-optimized
+copying benchmarks\phase12\scales\small-baseline-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-baseline-0-optimized
+copying benchmarks\phase12\scales\small-baseline-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-baseline-0-optimized
+copying benchmarks\phase12\scales\small-baseline-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-baseline-0-optimized
+copying benchmarks\phase12\scales\small-baseline-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-baseline-0-optimized
+copying benchmarks\phase12\scales\small-baseline-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-baseline-1-optimized
+copying benchmarks\phase12\scales\small-baseline-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-baseline-1-optimized
+copying benchmarks\phase12\scales\small-baseline-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-baseline-1-optimized
+copying benchmarks\phase12\scales\small-baseline-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-baseline-1-optimized
+copying benchmarks\phase12\scales\small-baseline-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-baseline-1-optimized
+copying benchmarks\phase12\scales\small-baseline-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-baseline-2-optimized
+copying benchmarks\phase12\scales\small-baseline-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-baseline-2-optimized
+copying benchmarks\phase12\scales\small-baseline-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-baseline-2-optimized
+copying benchmarks\phase12\scales\small-seed-0-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-seed-0-optimized
+copying benchmarks\phase12\scales\small-seed-0-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-seed-0-optimized
+copying benchmarks\phase12\scales\small-seed-0-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-seed-0-optimized
+copying benchmarks\phase12\scales\small-seed-0-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-seed-0-optimized
+copying benchmarks\phase12\scales\small-seed-0-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-seed-0-optimized
+copying benchmarks\phase12\scales\small-seed-1-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-seed-1-optimized
+copying benchmarks\phase12\scales\small-seed-1-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-seed-1-optimized
+copying benchmarks\phase12\scales\small-seed-1-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-seed-1-optimized
+copying benchmarks\phase12\scales\small-seed-1-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-seed-1-optimized
+copying benchmarks\phase12\scales\small-seed-1-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-seed-1-optimized
+copying benchmarks\phase12\scales\small-seed-2-optimized\record.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-seed-2-optimized
+copying benchmarks\phase12\scales\small-seed-2-optimized\result.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-seed-2-optimized
+copying benchmarks\phase12\scales\small-seed-2-optimized\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-seed-2-optimized
+copying benchmarks\phase12\scales\small-seed-2-optimized\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-seed-2-optimized
+copying benchmarks\phase12\scales\small-seed-2-optimized\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase12\scales\small-seed-2-optimized
+copying benchmarks\phase13\audit.json -> chronos_nexus-0.3.0\benchmarks\phase13
+copying benchmarks\phase13\build-attempts.json -> chronos_nexus-0.3.0\benchmarks\phase13
+copying benchmarks\phase13\build-wheel.txt -> chronos_nexus-0.3.0\benchmarks\phase13
+copying benchmarks\phase13\console-entry.json -> chronos_nexus-0.3.0\benchmarks\phase13
+copying benchmarks\phase13\disconnected-repeat.json -> chronos_nexus-0.3.0\benchmarks\phase13
+copying benchmarks\phase13\environment.json -> chronos_nexus-0.3.0\benchmarks\phase13
+copying benchmarks\phase13\inputs.json -> chronos_nexus-0.3.0\benchmarks\phase13
+copying benchmarks\phase13\installed-tests.json -> chronos_nexus-0.3.0\benchmarks\phase13
+copying benchmarks\phase13\installed-tests.txt -> chronos_nexus-0.3.0\benchmarks\phase13
+copying benchmarks\phase13\phase12-source.json -> chronos_nexus-0.3.0\benchmarks\phase13
+copying benchmarks\phase13\phase12-source.zip -> chronos_nexus-0.3.0\benchmarks\phase13
+copying benchmarks\phase13\verification.json -> chronos_nexus-0.3.0\benchmarks\phase13
+copying benchmarks\phase13\workspace-tests.txt -> chronos_nexus-0.3.0\benchmarks\phase13
+copying benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-adaptive\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-adaptive
+copying benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-adaptive\result.json -> chronos_nexus-0.3.0\benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-adaptive
+copying benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-adaptive\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-adaptive
+copying benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-adaptive\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-adaptive
+copying benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-adaptive\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-adaptive
+copying benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-greedy\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-greedy
+copying benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-greedy\result.json -> chronos_nexus-0.3.0\benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-greedy
+copying benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-greedy\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-greedy
+copying benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-greedy\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-greedy
+copying benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-greedy\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-greedy
+copying benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-hybrid\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-hybrid
+copying benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-hybrid\result.json -> chronos_nexus-0.3.0\benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-hybrid
+copying benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-hybrid\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-hybrid
+copying benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-hybrid\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-hybrid
+copying benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-hybrid\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\archive\20261121T224323163500Z-disconnected\disconnected-hybrid
+copying benchmarks\phase13\bottleneck-adaptive\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\bottleneck-adaptive
+copying benchmarks\phase13\bottleneck-adaptive\result.json -> chronos_nexus-0.3.0\benchmarks\phase13\bottleneck-adaptive
+copying benchmarks\phase13\bottleneck-adaptive\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase13\bottleneck-adaptive
+copying benchmarks\phase13\bottleneck-adaptive\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\bottleneck-adaptive
+copying benchmarks\phase13\bottleneck-adaptive\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\bottleneck-adaptive
+copying benchmarks\phase13\bottleneck-greedy\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\bottleneck-greedy
+copying benchmarks\phase13\bottleneck-greedy\result.json -> chronos_nexus-0.3.0\benchmarks\phase13\bottleneck-greedy
+copying benchmarks\phase13\bottleneck-greedy\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase13\bottleneck-greedy
+copying benchmarks\phase13\bottleneck-greedy\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\bottleneck-greedy
+copying benchmarks\phase13\bottleneck-greedy\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\bottleneck-greedy
+copying benchmarks\phase13\bottleneck-hybrid\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\bottleneck-hybrid
+copying benchmarks\phase13\bottleneck-hybrid\result.json -> chronos_nexus-0.3.0\benchmarks\phase13\bottleneck-hybrid
+copying benchmarks\phase13\bottleneck-hybrid\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase13\bottleneck-hybrid
+copying benchmarks\phase13\bottleneck-hybrid\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\bottleneck-hybrid
+copying benchmarks\phase13\bottleneck-hybrid\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\bottleneck-hybrid
+copying benchmarks\phase13\connected-adaptive\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\connected-adaptive
+copying benchmarks\phase13\connected-adaptive\result.json -> chronos_nexus-0.3.0\benchmarks\phase13\connected-adaptive
+copying benchmarks\phase13\connected-adaptive\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase13\connected-adaptive
+copying benchmarks\phase13\connected-adaptive\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\connected-adaptive
+copying benchmarks\phase13\connected-adaptive\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\connected-adaptive
+copying benchmarks\phase13\connected-greedy\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\connected-greedy
+copying benchmarks\phase13\connected-greedy\result.json -> chronos_nexus-0.3.0\benchmarks\phase13\connected-greedy
+copying benchmarks\phase13\connected-greedy\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase13\connected-greedy
+copying benchmarks\phase13\connected-greedy\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\connected-greedy
+copying benchmarks\phase13\connected-greedy\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\connected-greedy
+copying benchmarks\phase13\connected-hybrid\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\connected-hybrid
+copying benchmarks\phase13\connected-hybrid\result.json -> chronos_nexus-0.3.0\benchmarks\phase13\connected-hybrid
+copying benchmarks\phase13\connected-hybrid\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase13\connected-hybrid
+copying benchmarks\phase13\connected-hybrid\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\connected-hybrid
+copying benchmarks\phase13\connected-hybrid\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\connected-hybrid
+copying benchmarks\phase13\disconnected-adaptive\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\disconnected-adaptive
+copying benchmarks\phase13\disconnected-adaptive\result.json -> chronos_nexus-0.3.0\benchmarks\phase13\disconnected-adaptive
+copying benchmarks\phase13\disconnected-adaptive\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase13\disconnected-adaptive
+copying benchmarks\phase13\disconnected-adaptive\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\disconnected-adaptive
+copying benchmarks\phase13\disconnected-adaptive\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\disconnected-adaptive
+copying benchmarks\phase13\disconnected-greedy\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\disconnected-greedy
+copying benchmarks\phase13\disconnected-greedy\result.json -> chronos_nexus-0.3.0\benchmarks\phase13\disconnected-greedy
+copying benchmarks\phase13\disconnected-greedy\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase13\disconnected-greedy
+copying benchmarks\phase13\disconnected-greedy\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\disconnected-greedy
+copying benchmarks\phase13\disconnected-greedy\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\disconnected-greedy
+copying benchmarks\phase13\disconnected-hybrid\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\disconnected-hybrid
+copying benchmarks\phase13\disconnected-hybrid\result.json -> chronos_nexus-0.3.0\benchmarks\phase13\disconnected-hybrid
+copying benchmarks\phase13\disconnected-hybrid\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase13\disconnected-hybrid
+copying benchmarks\phase13\disconnected-hybrid\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\disconnected-hybrid
+copying benchmarks\phase13\disconnected-hybrid\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\disconnected-hybrid
+copying benchmarks\phase13\fixtures\bottleneck\initial.json -> chronos_nexus-0.3.0\benchmarks\phase13\fixtures\bottleneck
+copying benchmarks\phase13\fixtures\bottleneck\manifest.private.json -> chronos_nexus-0.3.0\benchmarks\phase13\fixtures\bottleneck
+copying benchmarks\phase13\fixtures\connected\initial.json -> chronos_nexus-0.3.0\benchmarks\phase13\fixtures\connected
+copying benchmarks\phase13\fixtures\connected\manifest.private.json -> chronos_nexus-0.3.0\benchmarks\phase13\fixtures\connected
+copying benchmarks\phase13\fixtures\disconnected\initial.json -> chronos_nexus-0.3.0\benchmarks\phase13\fixtures\disconnected
+copying benchmarks\phase13\fixtures\disconnected\manifest.private.json -> chronos_nexus-0.3.0\benchmarks\phase13\fixtures\disconnected
+copying benchmarks\phase13\inspect\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\inspect
+copying benchmarks\phase13\inspect\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\inspect
+copying benchmarks\phase13\inspect\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\inspect
+copying benchmarks\phase13\invalid-duplicate\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\invalid-duplicate
+copying benchmarks\phase13\invalid-duplicate\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\invalid-duplicate
+copying benchmarks\phase13\invalid-duplicate\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\invalid-duplicate
+copying benchmarks\phase13\invalid-integer\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\invalid-integer
+copying benchmarks\phase13\invalid-integer\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\invalid-integer
+copying benchmarks\phase13\invalid-integer\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\invalid-integer
+copying benchmarks\phase13\invalid-planning-limit\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\invalid-planning-limit
+copying benchmarks\phase13\invalid-planning-limit\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\invalid-planning-limit
+copying benchmarks\phase13\invalid-planning-limit\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\invalid-planning-limit
+copying benchmarks\phase13\minimal-adaptive-cooperative\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-adaptive-cooperative
+copying benchmarks\phase13\minimal-adaptive-cooperative\result.json -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-adaptive-cooperative
+copying benchmarks\phase13\minimal-adaptive-cooperative\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-adaptive-cooperative
+copying benchmarks\phase13\minimal-adaptive-cooperative\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-adaptive-cooperative
+copying benchmarks\phase13\minimal-adaptive-cooperative\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-adaptive-cooperative
+copying benchmarks\phase13\minimal-adaptive-process\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-adaptive-process
+copying benchmarks\phase13\minimal-adaptive-process\result.json -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-adaptive-process
+copying benchmarks\phase13\minimal-adaptive-process\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-adaptive-process
+copying benchmarks\phase13\minimal-adaptive-process\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-adaptive-process
+copying benchmarks\phase13\minimal-adaptive-process\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-adaptive-process
+copying benchmarks\phase13\minimal-baseline-process\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-baseline-process
+copying benchmarks\phase13\minimal-baseline-process\result.json -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-baseline-process
+copying benchmarks\phase13\minimal-baseline-process\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-baseline-process
+copying benchmarks\phase13\minimal-baseline-process\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-baseline-process
+copying benchmarks\phase13\minimal-baseline-process\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-baseline-process
+copying benchmarks\phase13\minimal-greedy-process\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-greedy-process
+copying benchmarks\phase13\minimal-greedy-process\result.json -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-greedy-process
+copying benchmarks\phase13\minimal-greedy-process\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-greedy-process
+copying benchmarks\phase13\minimal-greedy-process\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-greedy-process
+copying benchmarks\phase13\minimal-greedy-process\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-greedy-process
+copying benchmarks\phase13\minimal-hybrid-process\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-hybrid-process
+copying benchmarks\phase13\minimal-hybrid-process\result.json -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-hybrid-process
+copying benchmarks\phase13\minimal-hybrid-process\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-hybrid-process
+copying benchmarks\phase13\minimal-hybrid-process\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-hybrid-process
+copying benchmarks\phase13\minimal-hybrid-process\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\minimal-hybrid-process
+copying benchmarks\phase13\normalize\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\normalize
+copying benchmarks\phase13\normalize\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\normalize
+copying benchmarks\phase13\normalize\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\normalize
+copying benchmarks\phase13\normalized-validate\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\normalized-validate
+copying benchmarks\phase13\normalized-validate\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\normalized-validate
+copying benchmarks\phase13\normalized-validate\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\normalized-validate
+copying benchmarks\phase13\parent-memory-limit\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\parent-memory-limit
+copying benchmarks\phase13\parent-memory-limit\result.json -> chronos_nexus-0.3.0\benchmarks\phase13\parent-memory-limit
+copying benchmarks\phase13\parent-memory-limit\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase13\parent-memory-limit
+copying benchmarks\phase13\parent-memory-limit\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\parent-memory-limit
+copying benchmarks\phase13\parent-memory-limit\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\parent-memory-limit
+copying benchmarks\phase13\raw-input-limit\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\raw-input-limit
+copying benchmarks\phase13\raw-input-limit\result.json -> chronos_nexus-0.3.0\benchmarks\phase13\raw-input-limit
+copying benchmarks\phase13\raw-input-limit\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase13\raw-input-limit
+copying benchmarks\phase13\raw-input-limit\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\raw-input-limit
+copying benchmarks\phase13\raw-input-limit\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\raw-input-limit
+copying benchmarks\phase13\route-astar\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\route-astar
+copying benchmarks\phase13\route-astar\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\route-astar
+copying benchmarks\phase13\route-astar\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\route-astar
+copying benchmarks\phase13\route-bounded\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\route-bounded
+copying benchmarks\phase13\route-bounded\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\route-bounded
+copying benchmarks\phase13\route-bounded\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\route-bounded
+copying benchmarks\phase13\route-dijkstra\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\route-dijkstra
+copying benchmarks\phase13\route-dijkstra\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\route-dijkstra
+copying benchmarks\phase13\route-dijkstra\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\route-dijkstra
+copying benchmarks\phase13\route-pareto\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\route-pareto
+copying benchmarks\phase13\route-pareto\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\route-pareto
+copying benchmarks\phase13\route-pareto\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\route-pareto
+copying benchmarks\phase13\startup-time-limit\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\startup-time-limit
+copying benchmarks\phase13\startup-time-limit\result.json -> chronos_nexus-0.3.0\benchmarks\phase13\startup-time-limit
+copying benchmarks\phase13\startup-time-limit\result.json.control.json -> chronos_nexus-0.3.0\benchmarks\phase13\startup-time-limit
+copying benchmarks\phase13\startup-time-limit\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\startup-time-limit
+copying benchmarks\phase13\startup-time-limit\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\startup-time-limit
+copying benchmarks\phase13\validate\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\validate
+copying benchmarks\phase13\validate\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\validate
+copying benchmarks\phase13\validate\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\validate
+copying benchmarks\phase13\version\record.json -> chronos_nexus-0.3.0\benchmarks\phase13\version
+copying benchmarks\phase13\version\stderr.txt -> chronos_nexus-0.3.0\benchmarks\phase13\version
+copying benchmarks\phase13\version\stdout.txt -> chronos_nexus-0.3.0\benchmarks\phase13\version
+copying chronos_nexus\__init__.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\__main__.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\_worker.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\accounting.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\allocation.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\bounded.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\cli.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\construction.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\control.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\datasets.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\dependencies.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\flow.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\graph.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\horizon.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\hybrid.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\infrastructure.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\io.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\knapsack.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\models.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\output.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\path_reuse.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\planning.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\prediction.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\process_limits.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\replanning.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\reservations.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\retained_validation.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\routing.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\runner.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\runtime.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\scenario.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\schedule_execution.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\schedule_reference.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\schedule_validation.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\scheduling.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\search_budget.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\simulation.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\simulation_metrics.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\supervisor.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\uncertainty.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus\validation.py -> chronos_nexus-0.3.0\chronos_nexus
+copying chronos_nexus.egg-info\PKG-INFO -> chronos_nexus-0.3.0\chronos_nexus.egg-info
+copying chronos_nexus.egg-info\SOURCES.txt -> chronos_nexus-0.3.0\chronos_nexus.egg-info
+copying chronos_nexus.egg-info\dependency_links.txt -> chronos_nexus-0.3.0\chronos_nexus.egg-info
+copying chronos_nexus.egg-info\entry_points.txt -> chronos_nexus-0.3.0\chronos_nexus.egg-info
+copying chronos_nexus.egg-info\top_level.txt -> chronos_nexus-0.3.0\chronos_nexus.egg-info
+copying docs\architecture.md -> chronos_nexus-0.3.0\docs
+copying docs\professor-requirements.txt -> chronos_nexus-0.3.0\docs
+copying docs\progress.md -> chronos_nexus-0.3.0\docs
+copying docs\schema.md -> chronos_nexus-0.3.0\docs
+copying docs\specification.md -> chronos_nexus-0.3.0\docs
+copying docs\traceability.md -> chronos_nexus-0.3.0\docs
+copying examples\minimal.json -> chronos_nexus-0.3.0\examples
+copying examples\oracles.json -> chronos_nexus-0.3.0\examples
+copying tests\__init__.py -> chronos_nexus-0.3.0\tests
+copying tests\test_allocation.py -> chronos_nexus-0.3.0\tests
+copying tests\test_control.py -> chronos_nexus-0.3.0\tests
+copying tests\test_datasets.py -> chronos_nexus-0.3.0\tests
+copying tests\test_experiments.py -> chronos_nexus-0.3.0\tests
+copying tests\test_foundation.py -> chronos_nexus-0.3.0\tests
+copying tests\test_hybrid.py -> chronos_nexus-0.3.0\tests
+copying tests\test_infrastructure.py -> chronos_nexus-0.3.0\tests
+copying tests\test_replanning.py -> chronos_nexus-0.3.0\tests
+copying tests\test_routing.py -> chronos_nexus-0.3.0\tests
+copying tests\test_scheduling.py -> chronos_nexus-0.3.0\tests
+copying tests\test_simulation.py -> chronos_nexus-0.3.0\tests
+copying tests\test_submission.py -> chronos_nexus-0.3.0\tests
+copying tests\test_uncertainty.py -> chronos_nexus-0.3.0\tests
+Writing chronos_nexus-0.3.0\setup.cfg
+Creating tar archive
+removing 'chronos_nexus-0.3.0' (and everything under it)
+chronos_nexus-0.3.0.tar.gz

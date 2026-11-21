@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "status": "resource_limit",
+  "plan": {
+    "world_version": 0,
+    "generated_at": 0,
+    "assignments": [],
+    "allocations": [],
+    "mission_schedule": [],
+    "construction": [],
+    "predicted_shortages": [],
+    "replanning": [],
+    "refueling": [],
+    "transport_requests": [],
+    "allocation_demands": [],
+    "jobs": [],
+    "cancel_jobs": [],
+    "infrastructure_decisions": []
+  },
+  "civilization_score": null,
+  "statistics": {
+    "states_explored": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "completed_missions": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "resources_delivered": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "civilization_score": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "average_replanning_seconds": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "resource_waste": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "fuel_consumed": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "total_risk": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "candidate_solutions_evaluated": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "search_space_reduction_percent": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "transportation_cost": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "graph_nodes_explored": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "failed_missions": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "population_survival_rate": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "dynamic_events_handled": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "execution_seconds": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "peak_memory_bytes": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "distance_travelled": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    },
+    "resource_shortages": {
+      "value": null,
+      "unit": "not_measured",
+      "reason": "No completed, validated simulation snapshot"
+    }
+  },
+  "score_components": {},
+  "accounting": {},
+  "diagnostics": [
+    "Resource limit during loading: independent wall-time watchdog. No world feasibility or final score is certified."
+  ],
+  "routing_statistics": {},
+  "allocation_statistics": {},
+  "scheduling_statistics": {},
+  "infrastructure_statistics": {},
+  "replanning_statistics": {},
+  "hybrid_statistics": {},
+  "hybrid_trace": [],
+  "uncertainty_statistics": {},
+  "control_statistics": {},
+  "control_trace": [],
+  "runtime_statistics": {}
+}

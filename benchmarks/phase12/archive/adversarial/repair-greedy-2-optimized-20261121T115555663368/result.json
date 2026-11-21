@@ -1,0 +1,545 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "plan": {
+    "world_version": 8,
+    "generated_at": 0,
+    "assignments": [],
+    "allocations": [
+      {
+        "origin": "p0",
+        "destination": "q0",
+        "resource": "food",
+        "proposed": 2,
+        "scheduled": 0,
+        "unmet": 2
+      },
+      {
+        "origin": "p1",
+        "destination": "q1",
+        "resource": "food",
+        "proposed": 2,
+        "scheduled": 0,
+        "unmet": 2
+      },
+      {
+        "origin": "p10",
+        "destination": "q10",
+        "resource": "food",
+        "proposed": 2,
+        "scheduled": 0,
+        "unmet": 2
+      },
+      {
+        "origin": "p11",
+        "destination": "q11",
+        "resource": "food",
+        "proposed": 2,
+        "scheduled": 0,
+        "unmet": 2
+      },
+      {
+        "origin": "p2",
+        "destination": "q2",
+        "resource": "food",
+        "proposed": 2,
+        "scheduled": 0,
+        "unmet": 2
+      },
+      {
+        "origin": "p3",
+        "destination": "q3",
+        "resource": "food",
+        "proposed": 2,
+        "scheduled": 0,
+        "unmet": 2
+      },
+      {
+        "origin": "p4",
+        "destination": "q4",
+        "resource": "food",
+        "proposed": 2,
+        "scheduled": 0,
+        "unmet": 2
+      },
+      {
+        "origin": "p5",
+        "destination": "q5",
+        "resource": "food",
+        "proposed": 2,
+        "scheduled": 0,
+        "unmet": 2
+      },
+      {
+        "origin": "p6",
+        "destination": "q6",
+        "resource": "food",
+        "proposed": 2,
+        "scheduled": 0,
+        "unmet": 2
+      },
+      {
+        "origin": "p7",
+        "destination": "q7",
+        "resource": "food",
+        "proposed": 2,
+        "scheduled": 0,
+        "unmet": 2
+      },
+      {
+        "origin": "p8",
+        "destination": "q8",
+        "resource": "food",
+        "proposed": 2,
+        "scheduled": 0,
+        "unmet": 2
+      },
+      {
+        "origin": "p9",
+        "destination": "q9",
+        "resource": "food",
+        "proposed": 2,
+        "scheduled": 0,
+        "unmet": 2
+      }
+    ],
+    "mission_schedule": [
+      {
+        "mission_id": "m0",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m1",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m10",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m11",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m2",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m3",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m4",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m5",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m6",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m7",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m8",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m9",
+        "status": "failed",
+        "reason": "deadline expired"
+      }
+    ],
+    "construction": [],
+    "predicted_shortages": [],
+    "replanning": [
+      {
+        "event_id": "release:m0:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m1:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m10:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m11:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m2:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m3:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m4:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m5:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m6:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m7:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m8:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m9:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "change0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (production_decrease)"
+      },
+      {
+        "event_id": "change1",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (production_decrease)"
+      },
+      {
+        "event_id": "change2",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (production_decrease)"
+      },
+      {
+        "event_id": "change3",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (production_decrease)"
+      }
+    ],
+    "refueling": [],
+    "transport_requests": [],
+    "allocation_demands": [],
+    "jobs": [],
+    "cancel_jobs": [],
+    "infrastructure_decisions": []
+  },
+  "civilization_score": 54.99999999999999,
+  "statistics": {
+    "states_explored": {
+      "value": 0,
+      "unit": "states",
+      "reason": ""
+    },
+    "completed_missions": {
+      "value": 0,
+      "unit": "missions",
+      "reason": ""
+    },
+    "resources_delivered": {
+      "value": {
+        "food": 0.0,
+        "fuel": 0.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    },
+    "civilization_score": {
+      "value": 54.99999999999999,
+      "unit": "points",
+      "reason": ""
+    },
+    "average_replanning_seconds": {
+      "value": 0.40478375715403153,
+      "unit": "seconds_per_planning_call",
+      "reason": ""
+    },
+    "resource_waste": {
+      "value": {
+        "food": 0.0,
+        "fuel": 0.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    },
+    "fuel_consumed": {
+      "value": 0,
+      "unit": "fuel_units",
+      "reason": ""
+    },
+    "total_risk": {
+      "value": 0.0,
+      "unit": "risk_ship_minutes",
+      "reason": ""
+    },
+    "candidate_solutions_evaluated": {
+      "value": 4288,
+      "unit": "candidates",
+      "reason": ""
+    },
+    "search_space_reduction_percent": {
+      "value": null,
+      "unit": "percent",
+      "reason": "requires a paired search on the same observation with matching limits"
+    },
+    "transportation_cost": {
+      "value": 0.0,
+      "unit": "credits",
+      "reason": ""
+    },
+    "graph_nodes_explored": {
+      "value": 0,
+      "unit": "forward_and_heuristic_node_expansions",
+      "reason": ""
+    },
+    "failed_missions": {
+      "value": 12,
+      "unit": "missions",
+      "reason": ""
+    },
+    "population_survival_rate": {
+      "value": 1.0,
+      "unit": "fraction",
+      "reason": ""
+    },
+    "dynamic_events_handled": {
+      "value": 4,
+      "unit": "external_events",
+      "reason": ""
+    },
+    "execution_seconds": {
+      "value": 2.8989874999970198,
+      "unit": "simulation_seconds",
+      "reason": ""
+    },
+    "peak_memory_bytes": {
+      "value": 28483584,
+      "unit": "process_peak_resident_bytes",
+      "reason": ""
+    },
+    "distance_travelled": {
+      "value": 0.0,
+      "unit": "distance_units",
+      "reason": ""
+    },
+    "resource_shortages": {
+      "value": {
+        "food": 0.0,
+        "fuel": 0.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    }
+  },
+  "score_components": {
+    "survival": 1.0,
+    "resource_security": 1.0,
+    "economy": 0.0,
+    "science": 0.0,
+    "expansion": 0.0,
+    "mission_success": 0.0,
+    "mission_failure": 1.0,
+    "quality": 0.6,
+    "admitted_population": 1250,
+    "deaths": 0,
+    "final_population": 1250,
+    "construction_spent": 0,
+    "construction_remaining": 1000,
+    "completed_facilities": 0,
+    "final_strategic_importance": 24,
+    "local_evaluation_utility": 54.619094960857176
+  },
+  "accounting": {
+    "initial": {
+      "food": 2400.0,
+      "fuel": 2400.0
+    },
+    "introduced": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "produced": {
+      "food": 4.0672,
+      "fuel": 0.0
+    },
+    "consumed": {
+      "food": 40.0,
+      "fuel": 0.0
+    },
+    "requested": {
+      "food": 40.0,
+      "fuel": 0.0
+    },
+    "shortage": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "waste": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "lost": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "delivered": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "materials": {
+      "food": 0.0,
+      "fuel": 0.0
+    }
+  },
+  "diagnostics": [
+    "Allocation is a priority-ordered, single-resource static flow relaxation; unmet demand includes requests without spacecraft assignments. Forecast rows are snapshots, not additive.",
+    "End-to-end process timing and budget compliance are reported in the adjacent .control.json file."
+  ],
+  "routing_statistics": {
+    "queries": 0,
+    "expanded": 0,
+    "generated": 0,
+    "edge_checks": 0,
+    "dominated": 0,
+    "infeasible": 0,
+    "truncated": 0,
+    "heuristic_nodes": 0,
+    "heuristic_edges": 0,
+    "prepared_edges": 0,
+    "incomplete_searches": 0
+  },
+  "allocation_statistics": {
+    "calls": 7,
+    "augmentations": 0,
+    "flow_nodes_expanded": 0,
+    "candidate_nodes": 0,
+    "candidate_edges": 0,
+    "reduced_calls": 0,
+    "requests": 0
+  },
+  "scheduling_statistics": {
+    "calls": 7,
+    "candidate_jobs": 4288,
+    "path_expanded": 1078,
+    "path_generated": 359,
+    "incomplete_paths": 0,
+    "local_trials": 27,
+    "accepted_moves": 0,
+    "rollbacks": 21,
+    "replacements": 0,
+    "candidate_reductions": 0,
+    "heuristic_nodes": 1438,
+    "heuristic_edges": 1582,
+    "allocation_candidates": 0,
+    "bound_signature_edges": 0,
+    "bound_invalidations": 0,
+    "reused_bounds": 0,
+    "retention_checks": 0
+  },
+  "infrastructure_statistics": {
+    "candidates": 0,
+    "states": 0,
+    "trials": 0,
+    "improvements": 0,
+    "omitted": 0,
+    "dp_calls": 0,
+    "greedy_calls": 0
+  },
+  "replanning_statistics": {
+    "batches": 5,
+    "changes": 16,
+    "affected_decisions": 0,
+    "validations": 0,
+    "invalidated_jobs": 0,
+    "invalidated_legacy": 0,
+    "retained_jobs": 0,
+    "opportunity_candidates": 0,
+    "opportunity_omitted": 0,
+    "index_updates": 0,
+    "dependency_links_visited": 0
+  },
+  "hybrid_statistics": {},
+  "hybrid_trace": [],
+  "uncertainty_statistics": {},
+  "control_statistics": {
+    "budget_stops": 6,
+    "work_forecast_segments": 1344,
+    "work_schedule_candidates": 4283,
+    "work_bound_nodes": 1438,
+    "work_path_expanded": 1078,
+    "work_path_generated": 359
+  },
+  "control_trace": [],
+  "runtime_statistics": {
+    "elapsed_seconds": 4.121931300032884,
+    "memory_limit_bytes": 536870912,
+    "time_limit_seconds": 30.0,
+    "observed_simulation_time": 40,
+    "worker_peak_resident_bytes": 28483584,
+    "requested_horizon": 40
+  }
+}

@@ -1,0 +1,5646 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "plan": {
+    "world_version": 28,
+    "generated_at": 0,
+    "assignments": [
+      {
+        "mission_id": "proactive:40:0:p0:colony6:food",
+        "spacecraft_id": "s3",
+        "departure": 66,
+        "arrival": 77,
+        "route_ids": [
+          "event_r6"
+        ],
+        "cargo_type": "food",
+        "cargo_amount": 100
+      },
+      {
+        "mission_id": "proactive:40:2:p0:colony6:water",
+        "spacecraft_id": "s1",
+        "departure": 114,
+        "arrival": 125,
+        "route_ids": [
+          "event_r6"
+        ],
+        "cargo_type": "water",
+        "cargo_amount": 85
+      }
+    ],
+    "allocations": [
+      {
+        "origin": "p1",
+        "destination": "p3",
+        "resource": "food",
+        "proposed": 53,
+        "scheduled": 0,
+        "unmet": 53
+      },
+      {
+        "origin": "p6",
+        "destination": "p5",
+        "resource": "water",
+        "proposed": 81,
+        "scheduled": 0,
+        "unmet": 81
+      },
+      {
+        "origin": "p11",
+        "destination": "p6",
+        "resource": "energy",
+        "proposed": 19,
+        "scheduled": 0,
+        "unmet": 19
+      },
+      {
+        "origin": "p0",
+        "destination": "p3",
+        "resource": "fuel",
+        "proposed": 11,
+        "scheduled": 0,
+        "unmet": 11
+      },
+      {
+        "origin": "p2",
+        "destination": "p11",
+        "resource": "medicine",
+        "proposed": 55,
+        "scheduled": 0,
+        "unmet": 55
+      },
+      {
+        "origin": "p3",
+        "destination": "p0",
+        "resource": "rare_minerals",
+        "proposed": 57,
+        "scheduled": 0,
+        "unmet": 57
+      },
+      {
+        "origin": "p0",
+        "destination": "p1",
+        "resource": "medicine",
+        "proposed": 30,
+        "scheduled": 0,
+        "unmet": 30
+      },
+      {
+        "origin": "p0",
+        "destination": "colony6",
+        "resource": "food",
+        "proposed": 100,
+        "scheduled": 100,
+        "unmet": 0
+      },
+      {
+        "origin": "p0",
+        "destination": "colony6",
+        "resource": "water",
+        "proposed": 85,
+        "scheduled": 85,
+        "unmet": 0
+      },
+      {
+        "origin": "p0",
+        "destination": "p1",
+        "resource": "food",
+        "proposed": 30,
+        "scheduled": 0,
+        "unmet": 30
+      }
+    ],
+    "mission_schedule": [
+      {
+        "mission_id": "event_m4",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "event_m9",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m0",
+        "status": "pending",
+        "reason": "awaiting service"
+      },
+      {
+        "mission_id": "m1",
+        "status": "pending",
+        "reason": "awaiting service"
+      },
+      {
+        "mission_id": "m2",
+        "status": "pending",
+        "reason": "awaiting service"
+      },
+      {
+        "mission_id": "m3",
+        "status": "pending",
+        "reason": "awaiting service"
+      },
+      {
+        "mission_id": "m4",
+        "status": "pending",
+        "reason": "awaiting service"
+      },
+      {
+        "mission_id": "m5",
+        "status": "pending",
+        "reason": "awaiting service"
+      },
+      {
+        "mission_id": "proactive:40:0:p0:colony6:food",
+        "status": "completed",
+        "reason": "delivered"
+      },
+      {
+        "mission_id": "proactive:40:2:p0:colony6:water",
+        "status": "completed",
+        "reason": "delivered"
+      }
+    ],
+    "construction": [
+      {
+        "infrastructure_id": "f0",
+        "start": 40,
+        "completion": 100,
+        "cost": 50
+      },
+      {
+        "infrastructure_id": "f1",
+        "start": 40,
+        "completion": 100,
+        "cost": 51
+      },
+      {
+        "infrastructure_id": "f2",
+        "start": 40,
+        "completion": 100,
+        "cost": 52
+      },
+      {
+        "infrastructure_id": "f3",
+        "start": 40,
+        "completion": 100,
+        "cost": 53
+      },
+      {
+        "infrastructure_id": "f4",
+        "start": 40,
+        "completion": 100,
+        "cost": 54
+      },
+      {
+        "infrastructure_id": "f5",
+        "start": 40,
+        "completion": 100,
+        "cost": 55
+      },
+      {
+        "infrastructure_id": "f6",
+        "start": 40,
+        "completion": 100,
+        "cost": 56
+      },
+      {
+        "infrastructure_id": "f7",
+        "start": 40,
+        "completion": 100,
+        "cost": 57
+      }
+    ],
+    "predicted_shortages": [
+      {
+        "location": "p0",
+        "resource": "energy",
+        "time": 76,
+        "assumptions": "Observed rates/population plus known construction completions; nominal confirmed arrivals; no private events, mortality feedback or unknown late ETAs. Time is rounded down; bounded through minute 160.",
+        "generated_at": 40
+      },
+      {
+        "location": "p0",
+        "resource": "construction_materials",
+        "time": 122,
+        "assumptions": "Observed rates/population plus known construction completions; nominal confirmed arrivals; no private events, mortality feedback or unknown late ETAs. Time is rounded down; bounded through minute 160.",
+        "generated_at": 40
+      },
+      {
+        "location": "p1",
+        "resource": "rare_minerals",
+        "time": 81,
+        "assumptions": "Observed rates/population plus known construction completions; nominal confirmed arrivals; no private events, mortality feedback or unknown late ETAs. Time is rounded down; bounded through minute 160.",
+        "generated_at": 40
+      },
+      {
+        "location": "p3",
+        "resource": "fuel",
+        "time": 145,
+        "assumptions": "Observed rates/population plus known construction completions; nominal confirmed arrivals; no private events, mortality feedback or unknown late ETAs. Time is rounded down; bounded through minute 160.",
+        "generated_at": 40
+      },
+      {
+        "location": "p3",
+        "resource": "rare_minerals",
+        "time": 96,
+        "assumptions": "Observed rates/population plus known construction completions; nominal confirmed arrivals; no private events, mortality feedback or unknown late ETAs. Time is rounded down; bounded through minute 160.",
+        "generated_at": 40
+      },
+      {
+        "location": "p6",
+        "resource": "fuel",
+        "time": 115,
+        "assumptions": "Observed rates/population plus known construction completions; nominal confirmed arrivals; no private events, mortality feedback or unknown late ETAs. Time is rounded down; bounded through minute 160.",
+        "generated_at": 40
+      },
+      {
+        "location": "p10",
+        "resource": "fuel",
+        "time": 144,
+        "assumptions": "Observed rates/population plus known construction completions; nominal confirmed arrivals; no private events, mortality feedback or unknown late ETAs. Time is rounded down; bounded through minute 160.",
+        "generated_at": 40
+      },
+      {
+        "location": "colony6",
+        "resource": "food",
+        "time": 45,
+        "assumptions": "Observed rates/population plus known construction completions; nominal confirmed arrivals; no private events, mortality feedback or unknown late ETAs. Time is rounded down; bounded through minute 160.",
+        "generated_at": 40
+      },
+      {
+        "location": "colony6",
+        "resource": "water",
+        "time": 45,
+        "assumptions": "Observed rates/population plus known construction completions; nominal confirmed arrivals; no private events, mortality feedback or unknown late ETAs. Time is rounded down; bounded through minute 160.",
+        "generated_at": 40
+      },
+      {
+        "location": "colony6",
+        "resource": "construction_materials",
+        "time": 131,
+        "assumptions": "Observed rates/population plus known construction completions; nominal confirmed arrivals; no private events, mortality feedback or unknown late ETAs. Time is rounded down; bounded through minute 160.",
+        "generated_at": 40
+      }
+    ],
+    "replanning": [
+      {
+        "event_id": "release:m0:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m1:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m2:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m3:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m4:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m5:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "inventory:p0:10",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:10",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:10",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:10",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:10",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:10",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:10",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:10",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:10",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:10",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:10",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:10",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "e00000000",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (wormhole_collapse)"
+      },
+      {
+        "event_id": "inventory:p0:15",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:15",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:15",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:15",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:15",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:15",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:15",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:15",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:15",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:15",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:15",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:15",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "e00000001",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (route_unavailable)"
+      },
+      {
+        "event_id": "inventory:p0:20",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:20",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:20",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:20",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:20",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:20",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:20",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:20",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:20",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:20",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:20",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:20",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "e00000002",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (pirate_blockade)"
+      },
+      {
+        "event_id": "inventory:p0:25",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:25",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:25",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:25",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:25",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:25",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:25",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:25",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:25",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:25",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:25",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:25",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "e00000003",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (spacecraft_destroyed)"
+      },
+      {
+        "event_id": "inventory:p0:30",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:30",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:30",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:30",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:30",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:30",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:30",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:30",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:30",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:30",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:30",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:30",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "e00000004",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (emergency_medicine)"
+      },
+      {
+        "event_id": "release:event_m4:30",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "inventory:p0:35",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:35",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:35",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:35",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:35",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:35",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:35",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:35",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:35",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:35",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:35",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:35",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "e00000005",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (production_decrease)"
+      },
+      {
+        "event_id": "inventory:p0:40",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "proactive:40:0:p0:colony6:food",
+          "proactive:40:2:p0:colony6:water"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:40",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "proactive:40:0:p0:colony6:food",
+          "proactive:40:2:p0:colony6:water"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:40",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "proactive:40:0:p0:colony6:food",
+          "proactive:40:2:p0:colony6:water"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:40",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "proactive:40:0:p0:colony6:food",
+          "proactive:40:2:p0:colony6:water"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:40",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "proactive:40:0:p0:colony6:food",
+          "proactive:40:2:p0:colony6:water"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:40",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "proactive:40:0:p0:colony6:food",
+          "proactive:40:2:p0:colony6:water"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:40",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "proactive:40:0:p0:colony6:food",
+          "proactive:40:2:p0:colony6:water"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:40",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "proactive:40:0:p0:colony6:food",
+          "proactive:40:2:p0:colony6:water"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:40",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "proactive:40:0:p0:colony6:food",
+          "proactive:40:2:p0:colony6:water"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:40",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "proactive:40:0:p0:colony6:food",
+          "proactive:40:2:p0:colony6:water"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:40",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "proactive:40:0:p0:colony6:food",
+          "proactive:40:2:p0:colony6:water"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:40",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "proactive:40:0:p0:colony6:food",
+          "proactive:40:2:p0:colony6:water"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "e00000006",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "proactive:40:0:p0:colony6:food",
+          "proactive:40:2:p0:colony6:water"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (new_colony)"
+      },
+      {
+        "event_id": "inventory:p0:45",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:45",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:45",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:45",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:45",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:45",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:45",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:45",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:45",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:45",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:45",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:45",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:colony6:45",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "recovery:e00000001:45",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (recovery)"
+      },
+      {
+        "event_id": "e00000007",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (population_increase)"
+      },
+      {
+        "event_id": "inventory:p0:50",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:50",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:50",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:50",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:50",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:50",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:50",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:50",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:50",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:50",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:50",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:50",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:colony6:50",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "recovery:e00000002:50",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (recovery)"
+      },
+      {
+        "event_id": "e00000008",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (resource_unavailable)"
+      },
+      {
+        "event_id": "inventory:p0:55",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:55",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:55",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:55",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:55",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:55",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:55",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:55",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:55",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:55",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:55",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:55",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:colony6:55",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "e00000009",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (new_mission)"
+      },
+      {
+        "event_id": "release:event_m9:55",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "inventory:p0:60",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:60",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:60",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:60",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:60",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:60",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:60",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:60",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:60",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:60",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:60",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:60",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:colony6:60",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "e00000010",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (route_danger_increase)"
+      },
+      {
+        "event_id": "inventory:p0:65",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:65",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:65",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:65",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:65",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:65",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:65",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:65",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:65",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:65",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:65",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:65",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:colony6:65",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "e00000011",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mechanical_failure)"
+      },
+      {
+        "event_id": "inventory:p0:66",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:66",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:66",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:66",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:66",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:66",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:66",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:66",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:66",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:66",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:66",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:66",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:colony6:66",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "delay:schedule:8:proactive:40:0:p0:colony6:food:s3:0:66",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (observed_delay)"
+      },
+      {
+        "event_id": "inventory:p0:70",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:70",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:70",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:70",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:70",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:70",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:70",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:70",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:70",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:70",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:70",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:70",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:colony6:70",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "recovery:e00000008:70",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (recovery)"
+      },
+      {
+        "event_id": "inventory:p0:85",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:85",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:85",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:85",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:85",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:85",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:85",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:85",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:85",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:85",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:85",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:85",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:colony6:85",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "recovery:e00000011:85",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (recovery)"
+      },
+      {
+        "event_id": "inventory:p0:86",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:86",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:86",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:86",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:86",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:86",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:86",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:86",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:86",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:86",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:86",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:86",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:colony6:86",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "delay:schedule:8:proactive:40:0:p0:colony6:food:s3:1:86",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (observed_delay)"
+      },
+      {
+        "event_id": "inventory:p0:87",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:87",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:87",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:87",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:87",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:87",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:87",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:87",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:87",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:87",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:87",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:87",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:colony6:87",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "delay:schedule:8:proactive:40:0:p0:colony6:food:s3:2:87",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (observed_delay)"
+      },
+      {
+        "event_id": "inventory:p0:90",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:90",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:90",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:90",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:90",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:90",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:90",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:90",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:90",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:90",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:90",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:90",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:colony6:90",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p0:97",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:97",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:97",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:97",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:97",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:97",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:97",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:97",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:97",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:97",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:97",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:97",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:colony6:97",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "delivery:proactive:40:0:p0:colony6:food:97",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (delivery)"
+      },
+      {
+        "event_id": "available:schedule:8:proactive:40:0:p0:colony6:food:s3:97",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (ship_available)"
+      },
+      {
+        "event_id": "inventory:p0:100",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:100",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:100",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:100",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:100",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:100",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:100",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:100",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:100",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:100",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:100",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:100",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:colony6:100",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "construction:p0:100",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (construction_complete)"
+      },
+      {
+        "event_id": "construction:p1:100",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (construction_complete)"
+      },
+      {
+        "event_id": "construction:p2:100",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (construction_complete)"
+      },
+      {
+        "event_id": "construction:p3:100",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (construction_complete)"
+      },
+      {
+        "event_id": "construction:p4:100",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (construction_complete)"
+      },
+      {
+        "event_id": "construction:p5:100",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (construction_complete)"
+      },
+      {
+        "event_id": "construction:p6:100",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (construction_complete)"
+      },
+      {
+        "event_id": "construction:p7:100",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (construction_complete)"
+      },
+      {
+        "event_id": "inventory:p0:114",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:114",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:114",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:114",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:114",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:114",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:114",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:114",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:114",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:114",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:114",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:114",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:colony6:114",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p0:115",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:115",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:115",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:115",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:115",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:115",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:115",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:115",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:115",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:115",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:115",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:115",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:colony6:115",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p0:120",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:120",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:120",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:120",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:120",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:120",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:120",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:120",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:120",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:120",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:120",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:120",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:colony6:120",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p0:125",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:125",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:125",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:125",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:125",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:125",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:125",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:125",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:125",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:125",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:125",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:125",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:colony6:125",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "delivery:proactive:40:2:p0:colony6:water:125",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (delivery)"
+      },
+      {
+        "event_id": "available:schedule:8:proactive:40:2:p0:colony6:water:s1:125",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (ship_available)"
+      },
+      {
+        "event_id": "inventory:p0:160",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:160",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:160",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:160",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:160",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:160",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:160",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:160",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:160",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:160",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:160",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:160",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:colony6:160",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p0:180",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p1:180",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p2:180",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p3:180",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p4:180",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p5:180",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p6:180",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p7:180",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p8:180",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p9:180",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p10:180",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:p11:180",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      },
+      {
+        "event_id": "inventory:colony6:180",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (inventory_growth)"
+      }
+    ],
+    "refueling": [],
+    "transport_requests": [
+      {
+        "id": "proactive:40:0:p0:colony6:food",
+        "origin": "p0",
+        "destination": "colony6",
+        "cargo_type": "food",
+        "cargo_amount": 100,
+        "deadline": 160,
+        "priority": 2,
+        "importance": 3,
+        "required_capabilities": [],
+        "release_time": 40
+      },
+      {
+        "id": "proactive:40:2:p0:colony6:water",
+        "origin": "p0",
+        "destination": "colony6",
+        "cargo_type": "water",
+        "cargo_amount": 85,
+        "deadline": 160,
+        "priority": 2,
+        "importance": 3,
+        "required_capabilities": [],
+        "release_time": 40
+      }
+    ],
+    "allocation_demands": [
+      {
+        "generated_at": 40,
+        "horizon_end": 160,
+        "location": "p0",
+        "resource": "energy",
+        "demand": 131,
+        "relaxed": 131,
+        "requested": 0,
+        "scheduled": 0,
+        "unmet": 131,
+        "covered_by_promises": 0
+      },
+      {
+        "generated_at": 40,
+        "horizon_end": 160,
+        "location": "p0",
+        "resource": "construction_materials",
+        "demand": 112,
+        "relaxed": 112,
+        "requested": 0,
+        "scheduled": 0,
+        "unmet": 112,
+        "covered_by_promises": 0
+      },
+      {
+        "generated_at": 40,
+        "horizon_end": 160,
+        "location": "p1",
+        "resource": "rare_minerals",
+        "demand": 235,
+        "relaxed": 235,
+        "requested": 0,
+        "scheduled": 0,
+        "unmet": 235,
+        "covered_by_promises": 0
+      },
+      {
+        "generated_at": 40,
+        "horizon_end": 160,
+        "location": "p3",
+        "resource": "fuel",
+        "demand": 44,
+        "relaxed": 33,
+        "requested": 0,
+        "scheduled": 0,
+        "unmet": 44,
+        "covered_by_promises": 11
+      },
+      {
+        "generated_at": 40,
+        "horizon_end": 160,
+        "location": "p3",
+        "resource": "rare_minerals",
+        "demand": 256,
+        "relaxed": 256,
+        "requested": 0,
+        "scheduled": 0,
+        "unmet": 256,
+        "covered_by_promises": 0
+      },
+      {
+        "generated_at": 40,
+        "horizon_end": 160,
+        "location": "p6",
+        "resource": "fuel",
+        "demand": 180,
+        "relaxed": 180,
+        "requested": 0,
+        "scheduled": 0,
+        "unmet": 180,
+        "covered_by_promises": 0
+      },
+      {
+        "generated_at": 40,
+        "horizon_end": 160,
+        "location": "p10",
+        "resource": "fuel",
+        "demand": 62,
+        "relaxed": 62,
+        "requested": 0,
+        "scheduled": 0,
+        "unmet": 62,
+        "covered_by_promises": 0
+      },
+      {
+        "generated_at": 40,
+        "horizon_end": 160,
+        "location": "colony6",
+        "resource": "food",
+        "demand": 115,
+        "relaxed": 115,
+        "requested": 100,
+        "scheduled": 100,
+        "unmet": 15,
+        "covered_by_promises": 0
+      },
+      {
+        "generated_at": 40,
+        "horizon_end": 160,
+        "location": "colony6",
+        "resource": "water",
+        "demand": 115,
+        "relaxed": 85,
+        "requested": 85,
+        "scheduled": 85,
+        "unmet": 30,
+        "covered_by_promises": 0
+      },
+      {
+        "generated_at": 40,
+        "horizon_end": 160,
+        "location": "colony6",
+        "resource": "construction_materials",
+        "demand": 86,
+        "relaxed": 0,
+        "requested": 0,
+        "scheduled": 0,
+        "unmet": 86,
+        "covered_by_promises": 0
+      }
+    ],
+    "jobs": [
+      {
+        "id": "schedule:8:proactive:40:0:p0:colony6:food:s3",
+        "spacecraft_ids": [
+          "s3"
+        ],
+        "cargo_assignments": {
+          "proactive:40:0:p0:colony6:food": "s3"
+        },
+        "steps": [
+          {
+            "kind": "travel",
+            "start": 40,
+            "end": 66,
+            "location": "p5",
+            "route_id": "r17",
+            "fuel": {}
+          },
+          {
+            "kind": "load",
+            "start": 66,
+            "end": 67,
+            "location": "p0",
+            "route_id": null,
+            "fuel": {}
+          },
+          {
+            "kind": "travel",
+            "start": 67,
+            "end": 77,
+            "location": "p0",
+            "route_id": "event_r6",
+            "fuel": {}
+          }
+        ],
+        "predecessors": [],
+        "fleet_id": null
+      },
+      {
+        "id": "schedule:8:proactive:40:2:p0:colony6:water:s1",
+        "spacecraft_ids": [
+          "s1"
+        ],
+        "cargo_assignments": {
+          "proactive:40:2:p0:colony6:water": "s1"
+        },
+        "steps": [
+          {
+            "kind": "travel",
+            "start": 40,
+            "end": 114,
+            "location": "p8",
+            "route_id": "r21",
+            "fuel": {}
+          },
+          {
+            "kind": "load",
+            "start": 114,
+            "end": 115,
+            "location": "p0",
+            "route_id": null,
+            "fuel": {}
+          },
+          {
+            "kind": "travel",
+            "start": 115,
+            "end": 125,
+            "location": "p0",
+            "route_id": "event_r6",
+            "fuel": {}
+          }
+        ],
+        "predecessors": [],
+        "fleet_id": null
+      }
+    ],
+    "cancel_jobs": [],
+    "infrastructure_decisions": [
+      {
+        "generated_at": 0,
+        "horizon_end": 120,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 73.8436543348281,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 8,
+        "omitted": 0
+      },
+      {
+        "generated_at": 10,
+        "horizon_end": 130,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 73.70931002069679,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 8,
+        "omitted": 0
+      },
+      {
+        "generated_at": 15,
+        "horizon_end": 135,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 73.64363502740409,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 8,
+        "omitted": 0
+      },
+      {
+        "generated_at": 20,
+        "horizon_end": 140,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 73.579883247918,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 8,
+        "omitted": 0
+      },
+      {
+        "generated_at": 25,
+        "horizon_end": 145,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 73.51708257306325,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 8,
+        "omitted": 0
+      },
+      {
+        "generated_at": 30,
+        "horizon_end": 150,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 53.443927130044834,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 8,
+        "omitted": 0
+      },
+      {
+        "generated_at": 35,
+        "horizon_end": 155,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 53.372629755533055,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 8,
+        "omitted": 0
+      },
+      {
+        "generated_at": 40,
+        "horizon_end": 160,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [
+          "f0",
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5",
+          "f6",
+          "f7"
+        ],
+        "cost": 428,
+        "value": 58.04311715425363,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 8,
+        "omitted": 0
+      },
+      {
+        "generated_at": 45,
+        "horizon_end": 165,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 57.74587493545388,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 0,
+        "omitted": 0
+      },
+      {
+        "generated_at": 50,
+        "horizon_end": 170,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 52.411476600322324,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 0,
+        "omitted": 0
+      },
+      {
+        "generated_at": 55,
+        "horizon_end": 175,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 52.32364734781145,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 0,
+        "omitted": 0
+      },
+      {
+        "generated_at": 60,
+        "horizon_end": 180,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 52.2381355844296,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 0,
+        "omitted": 0
+      },
+      {
+        "generated_at": 65,
+        "horizon_end": 180,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 52.23588558442961,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 0,
+        "omitted": 0
+      },
+      {
+        "generated_at": 66,
+        "horizon_end": 180,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 52.2354355844296,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 0,
+        "omitted": 0
+      },
+      {
+        "generated_at": 70,
+        "horizon_end": 180,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 52.39553912160516,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 0,
+        "omitted": 0
+      },
+      {
+        "generated_at": 85,
+        "horizon_end": 180,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 52.388789121605164,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 0,
+        "omitted": 0
+      },
+      {
+        "generated_at": 86,
+        "horizon_end": 180,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 52.38833912160516,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 0,
+        "omitted": 0
+      },
+      {
+        "generated_at": 87,
+        "horizon_end": 180,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 52.38625578827183,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 0,
+        "omitted": 0
+      },
+      {
+        "generated_at": 90,
+        "horizon_end": 180,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 52.38490578827183,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 0,
+        "omitted": 0
+      },
+      {
+        "generated_at": 97,
+        "horizon_end": 180,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 57.451934865024334,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 0,
+        "omitted": 0
+      },
+      {
+        "generated_at": 100,
+        "horizon_end": 180,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 57.451934865024334,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 0,
+        "omitted": 0
+      },
+      {
+        "generated_at": 114,
+        "horizon_end": 180,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 57.451934865024334,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 0,
+        "omitted": 0
+      },
+      {
+        "generated_at": 115,
+        "horizon_end": 180,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 57.451934865024334,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 0,
+        "omitted": 0
+      },
+      {
+        "generated_at": 120,
+        "horizon_end": 180,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 57.451934865024334,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 0,
+        "omitted": 0
+      },
+      {
+        "generated_at": 125,
+        "horizon_end": 180,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 57.451934865024334,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 0,
+        "omitted": 0
+      },
+      {
+        "generated_at": 160,
+        "horizon_end": 180,
+        "algorithm": "hybrid",
+        "exact": false,
+        "selected": [],
+        "cost": 0,
+        "value": 57.451934865024334,
+        "reason": "Joint heuristic; value is the whole-plan nominal CivilizationScore estimate, not independent facility utility. Restricted DP may seed the search; it does not certify this final decision.",
+        "candidates": 0,
+        "omitted": 0
+      }
+    ]
+  },
+  "civilization_score": 57.451934865024334,
+  "statistics": {
+    "states_explored": {
+      "value": 144916,
+      "unit": "states",
+      "reason": ""
+    },
+    "completed_missions": {
+      "value": 2,
+      "unit": "missions",
+      "reason": ""
+    },
+    "resources_delivered": {
+      "value": {
+        "food": 100.0,
+        "water": 85.0,
+        "energy": 0.0,
+        "fuel": 0.0,
+        "medicine": 0.0,
+        "rare_minerals": 0.0,
+        "construction_materials": 0.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    },
+    "civilization_score": {
+      "value": 57.451934865024334,
+      "unit": "points",
+      "reason": ""
+    },
+    "average_replanning_seconds": {
+      "value": 0.4861636384515665,
+      "unit": "seconds_per_planning_call",
+      "reason": ""
+    },
+    "resource_waste": {
+      "value": {
+        "food": 0.0,
+        "water": 0.0,
+        "energy": 0.0,
+        "fuel": 0.0,
+        "medicine": 0.0,
+        "rare_minerals": 0.0,
+        "construction_materials": 0.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    },
+    "fuel_consumed": {
+      "value": 41,
+      "unit": "fuel_units",
+      "reason": ""
+    },
+    "total_risk": {
+      "value": 16.96,
+      "unit": "risk_ship_minutes",
+      "reason": ""
+    },
+    "candidate_solutions_evaluated": {
+      "value": 323,
+      "unit": "candidates",
+      "reason": ""
+    },
+    "search_space_reduction_percent": {
+      "value": null,
+      "unit": "percent",
+      "reason": "requires a paired search on the same observation with matching limits"
+    },
+    "transportation_cost": {
+      "value": 181.0,
+      "unit": "credits",
+      "reason": ""
+    },
+    "graph_nodes_explored": {
+      "value": 117359,
+      "unit": "forward_and_heuristic_node_expansions",
+      "reason": ""
+    },
+    "failed_missions": {
+      "value": 2,
+      "unit": "missions",
+      "reason": ""
+    },
+    "population_survival_rate": {
+      "value": 1.0,
+      "unit": "fraction",
+      "reason": ""
+    },
+    "dynamic_events_handled": {
+      "value": 12,
+      "unit": "external_events",
+      "reason": ""
+    },
+    "execution_seconds": {
+      "value": 13.456948500010185,
+      "unit": "simulation_seconds",
+      "reason": ""
+    },
+    "peak_memory_bytes": {
+      "value": 31870976,
+      "unit": "process_peak_resident_bytes",
+      "reason": ""
+    },
+    "distance_travelled": {
+      "value": 340.99999999999994,
+      "unit": "distance_units",
+      "reason": ""
+    },
+    "resource_shortages": {
+      "value": {
+        "food": 124.81481481481481,
+        "water": 80.0,
+        "energy": 551.0,
+        "fuel": 506.0,
+        "medicine": 0.0,
+        "rare_minerals": 631.0,
+        "construction_materials": 818.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    }
+  },
+  "score_components": {
+    "survival": 1.0,
+    "resource_security": 0.9648208979648875,
+    "economy": 0.0008333333333333334,
+    "science": 0.00025,
+    "expansion": 1.0,
+    "mission_success": 0.0,
+    "mission_failure": 1.0,
+    "quality": 0.6413135578245552,
+    "admitted_population": 8028,
+    "deaths": 0,
+    "final_population": 8028,
+    "construction_spent": 428,
+    "construction_remaining": 772,
+    "completed_facilities": 8,
+    "final_strategic_importance": 46,
+    "local_evaluation_utility": 56.32674366065806
+  },
+  "accounting": {
+    "initial": {
+      "food": 5863.0,
+      "water": 5317.0,
+      "energy": 6003.0,
+      "fuel": 7870.0,
+      "medicine": 6287.0,
+      "rare_minerals": 6032.0,
+      "construction_materials": 5191.0
+    },
+    "introduced": {
+      "food": 5.0,
+      "water": 5.0,
+      "energy": 799.0,
+      "fuel": 555.0,
+      "medicine": 533.0,
+      "rare_minerals": 207.0,
+      "construction_materials": 274.0
+    },
+    "produced": {
+      "food": 9532.0,
+      "water": 9360.0,
+      "energy": 9720.0,
+      "fuel": 7700.0,
+      "medicine": 7600.0,
+      "rare_minerals": 10460.0,
+      "construction_materials": 10340.0
+    },
+    "consumed": {
+      "food": 6779.588854909955,
+      "water": 6947.339449541284,
+      "energy": 6393.40366972477,
+      "fuel": 8276.467889908257,
+      "medicine": 5222.935779816514,
+      "rare_minerals": 6874.871559633028,
+      "construction_materials": 7227.871559633028
+    },
+    "requested": {
+      "food": 6904.40366972477,
+      "water": 7027.339449541284,
+      "energy": 6944.40366972477,
+      "fuel": 8741.467889908257,
+      "medicine": 5222.935779816514,
+      "rare_minerals": 7505.871559633028,
+      "construction_materials": 8045.871559633028
+    },
+    "shortage": {
+      "food": 124.81481481481481,
+      "water": 80.0,
+      "energy": 551.0,
+      "fuel": 506.0,
+      "medicine": 0.0,
+      "rare_minerals": 631.0,
+      "construction_materials": 818.0
+    },
+    "waste": {
+      "food": 0.0,
+      "water": 0.0,
+      "energy": 0.0,
+      "fuel": 0.0,
+      "medicine": 0.0,
+      "rare_minerals": 0.0,
+      "construction_materials": 0.0
+    },
+    "lost": {
+      "food": 0.0,
+      "water": 0.0,
+      "energy": 0.0,
+      "fuel": 500.0,
+      "medicine": 0.0,
+      "rare_minerals": 0.0,
+      "construction_materials": 0.0
+    },
+    "delivered": {
+      "food": 100.0,
+      "water": 85.0,
+      "energy": 0.0,
+      "fuel": 0.0,
+      "medicine": 0.0,
+      "rare_minerals": 0.0,
+      "construction_materials": 0.0
+    },
+    "materials": {
+      "food": 0.0,
+      "water": 0.0,
+      "energy": 0.0,
+      "fuel": 0.0,
+      "medicine": 0.0,
+      "rare_minerals": 0.0,
+      "construction_materials": 0.0
+    }
+  },
+  "diagnostics": [
+    "Allocation is a priority-ordered, single-resource static flow relaxation; unmet demand includes requests without spacecraft assignments. Forecast rows are snapshots, not additive.",
+    "Hybrid/control acceptance uses a public nominal rollout with an optional reliability penalty, not expected nonlinear stochastic utility. Cooperative search budgets are not hard whole-run limits; trace score is not final realized score.",
+    "End-to-end process timing and budget compliance are reported in the adjacent .control.json file."
+  ],
+  "routing_statistics": {
+    "queries": 0,
+    "expanded": 0,
+    "generated": 0,
+    "edge_checks": 0,
+    "dominated": 0,
+    "infeasible": 0,
+    "truncated": 0,
+    "heuristic_nodes": 0,
+    "heuristic_edges": 0,
+    "prepared_edges": 0,
+    "incomplete_searches": 0
+  },
+  "allocation_statistics": {
+    "calls": 63,
+    "augmentations": 3924,
+    "flow_nodes_expanded": 105875,
+    "candidate_nodes": 3971,
+    "candidate_edges": 11265,
+    "reduced_calls": 0,
+    "requests": 2
+  },
+  "scheduling_statistics": {
+    "calls": 26,
+    "candidate_jobs": 245,
+    "path_expanded": 1279,
+    "path_generated": 2163,
+    "incomplete_paths": 0,
+    "local_trials": 0,
+    "accepted_moves": 0,
+    "rollbacks": 0,
+    "replacements": 0,
+    "candidate_reductions": 0,
+    "heuristic_nodes": 673,
+    "heuristic_edges": 2165,
+    "allocation_candidates": 0,
+    "bound_signature_edges": 0,
+    "bound_invalidations": 0,
+    "reused_bounds": 0,
+    "retention_checks": 0
+  },
+  "infrastructure_statistics": {
+    "candidates": 64,
+    "states": 27456,
+    "trials": 0,
+    "improvements": 0,
+    "omitted": 0,
+    "dp_calls": 26,
+    "greedy_calls": 0
+  },
+  "replanning_statistics": {
+    "batches": 27,
+    "changes": 370,
+    "affected_decisions": 42,
+    "validations": 0,
+    "invalidated_jobs": 0,
+    "invalidated_legacy": 0,
+    "retained_jobs": 0,
+    "opportunity_candidates": 0,
+    "opportunity_omitted": 0,
+    "index_updates": 170,
+    "dependency_links_visited": 52
+  },
+  "hybrid_statistics": {
+    "calls": 26,
+    "facility_omissions": 0,
+    "screened_targets": 1838,
+    "impossible_targets": 1747,
+    "target_omissions": 0,
+    "evaluated_plans": 53,
+    "trials": 53,
+    "transport_trials": 33,
+    "budget_stops": 26,
+    "stopped_parent_time": 26,
+    "work_evaluations": 79,
+    "work_rollout_segments": 1963,
+    "work_portfolio_evaluations": 256,
+    "work_forecast_segments": 41067,
+    "work_dp_cells": 27456,
+    "work_allocation_nodes": 5152,
+    "work_flow_augmentations": 4271,
+    "work_flow_nodes": 115297,
+    "work_screening": 16817,
+    "work_schedule_candidates": 244,
+    "work_bound_nodes": 783,
+    "work_path_expanded": 1279,
+    "work_path_generated": 2163,
+    "allocation_trials": 20
+  },
+  "hybrid_trace": [
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "fallback",
+      "elapsed": 0.02031099994201213,
+      "score": 73.8436543348281,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 16
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "seed",
+      "elapsed": 0.327767499955371,
+      "score": 73.8436543348281,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 44,
+        "portfolio_evaluations": 32,
+        "forecast_segments": 896,
+        "dp_cells": 3432,
+        "allocation_nodes": 40,
+        "flow_augmentations": 33,
+        "flow_nodes": 860,
+        "screening": 164,
+        "schedule_candidates": 36,
+        "bound_nodes": 143,
+        "path_expanded": 110,
+        "path_generated": 164
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "return",
+      "elapsed": 0.4506389999296516,
+      "score": 73.8436543348281,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 44,
+        "portfolio_evaluations": 32,
+        "forecast_segments": 1456,
+        "dp_cells": 3432,
+        "allocation_nodes": 80,
+        "flow_augmentations": 66,
+        "flow_nodes": 1720,
+        "screening": 328,
+        "schedule_candidates": 38,
+        "bound_nodes": 143,
+        "path_expanded": 152,
+        "path_generated": 225
+      }
+    },
+    {
+      "time": 10,
+      "call": 2,
+      "operator": "fallback",
+      "elapsed": 0.019402100006118417,
+      "score": 73.70931002069679,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 17
+      }
+    },
+    {
+      "time": 10,
+      "call": 2,
+      "operator": "seed",
+      "elapsed": 0.3057184999343008,
+      "score": 73.70931002069679,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 44,
+        "portfolio_evaluations": 32,
+        "forecast_segments": 896,
+        "dp_cells": 3432,
+        "allocation_nodes": 56,
+        "flow_augmentations": 45,
+        "flow_nodes": 1184,
+        "screening": 184,
+        "schedule_candidates": 32,
+        "bound_nodes": 129,
+        "path_expanded": 259,
+        "path_generated": 466
+      }
+    },
+    {
+      "time": 10,
+      "call": 2,
+      "operator": "return",
+      "elapsed": 0.459705299930647,
+      "score": 73.70931002069679,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 44,
+        "portfolio_evaluations": 32,
+        "forecast_segments": 1456,
+        "dp_cells": 3432,
+        "allocation_nodes": 112,
+        "flow_augmentations": 90,
+        "flow_nodes": 2368,
+        "screening": 368,
+        "schedule_candidates": 48,
+        "bound_nodes": 143,
+        "path_expanded": 312,
+        "path_generated": 543
+      }
+    },
+    {
+      "time": 15,
+      "call": 3,
+      "operator": "fallback",
+      "elapsed": 0.022765800007618964,
+      "score": 73.64363502740409,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 17
+      }
+    },
+    {
+      "time": 15,
+      "call": 3,
+      "operator": "seed",
+      "elapsed": 0.31115239998325706,
+      "score": 73.64363502740409,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 44,
+        "portfolio_evaluations": 32,
+        "forecast_segments": 896,
+        "dp_cells": 3432,
+        "allocation_nodes": 56,
+        "flow_augmentations": 45,
+        "flow_nodes": 1184,
+        "screening": 184,
+        "schedule_candidates": 32,
+        "bound_nodes": 126,
+        "path_expanded": 200,
+        "path_generated": 358
+      }
+    },
+    {
+      "time": 15,
+      "call": 3,
+      "operator": "return",
+      "elapsed": 0.45025059999898076,
+      "score": 73.64363502740409,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 44,
+        "portfolio_evaluations": 32,
+        "forecast_segments": 1456,
+        "dp_cells": 3432,
+        "allocation_nodes": 112,
+        "flow_augmentations": 90,
+        "flow_nodes": 2368,
+        "screening": 368,
+        "schedule_candidates": 34,
+        "bound_nodes": 140,
+        "path_expanded": 211,
+        "path_generated": 369
+      }
+    },
+    {
+      "time": 20,
+      "call": 4,
+      "operator": "fallback",
+      "elapsed": 0.023943699896335602,
+      "score": 73.579883247918,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 17
+      }
+    },
+    {
+      "time": 20,
+      "call": 4,
+      "operator": "seed",
+      "elapsed": 0.24295459990389645,
+      "score": 73.579883247918,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 44,
+        "portfolio_evaluations": 32,
+        "forecast_segments": 896,
+        "dp_cells": 3432,
+        "allocation_nodes": 53,
+        "flow_augmentations": 43,
+        "flow_nodes": 1076,
+        "screening": 177,
+        "schedule_candidates": 32,
+        "bound_nodes": 120,
+        "path_expanded": 179,
+        "path_generated": 311
+      }
+    },
+    {
+      "time": 20,
+      "call": 4,
+      "operator": "transport",
+      "elapsed": 0.4388997999485582,
+      "score": 73.579883247918,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 71,
+        "portfolio_evaluations": 32,
+        "forecast_segments": 1456,
+        "dp_cells": 3432,
+        "allocation_nodes": 106,
+        "flow_augmentations": 86,
+        "flow_nodes": 2152,
+        "screening": 354,
+        "schedule_candidates": 64,
+        "bound_nodes": 133,
+        "path_expanded": 373,
+        "path_generated": 635
+      }
+    },
+    {
+      "time": 20,
+      "call": 4,
+      "operator": "return",
+      "elapsed": 0.4690847999881953,
+      "score": 73.579883247918,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 71,
+        "portfolio_evaluations": 32,
+        "forecast_segments": 1456,
+        "dp_cells": 3432,
+        "allocation_nodes": 106,
+        "flow_augmentations": 86,
+        "flow_nodes": 2152,
+        "screening": 354,
+        "schedule_candidates": 64,
+        "bound_nodes": 133,
+        "path_expanded": 373,
+        "path_generated": 635
+      }
+    },
+    {
+      "time": 25,
+      "call": 5,
+      "operator": "fallback",
+      "elapsed": 0.018248099950142205,
+      "score": 73.51708257306325,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 18
+      }
+    },
+    {
+      "time": 25,
+      "call": 5,
+      "operator": "seed",
+      "elapsed": 0.34104530001059175,
+      "score": 73.51708257306325,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 46,
+        "portfolio_evaluations": 32,
+        "forecast_segments": 896,
+        "dp_cells": 3432,
+        "allocation_nodes": 53,
+        "flow_augmentations": 44,
+        "flow_nodes": 1111,
+        "screening": 181,
+        "schedule_candidates": 12,
+        "bound_nodes": 62,
+        "path_expanded": 37,
+        "path_generated": 68
+      }
+    },
+    {
+      "time": 25,
+      "call": 5,
+      "operator": "return",
+      "elapsed": 0.45059229992330074,
+      "score": 73.51708257306325,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 46,
+        "portfolio_evaluations": 32,
+        "forecast_segments": 1456,
+        "dp_cells": 3432,
+        "allocation_nodes": 106,
+        "flow_augmentations": 88,
+        "flow_nodes": 2222,
+        "screening": 181,
+        "schedule_candidates": 12,
+        "bound_nodes": 62,
+        "path_expanded": 37,
+        "path_generated": 68
+      }
+    },
+    {
+      "time": 30,
+      "call": 6,
+      "operator": "fallback",
+      "elapsed": 0.06785669992677867,
+      "score": 53.443927130044834,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 19
+      }
+    },
+    {
+      "time": 30,
+      "call": 6,
+      "operator": "seed",
+      "elapsed": 0.36389329994563013,
+      "score": 53.443927130044834,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 48,
+        "portfolio_evaluations": 32,
+        "forecast_segments": 896,
+        "dp_cells": 3432,
+        "allocation_nodes": 54,
+        "flow_augmentations": 46,
+        "flow_nodes": 1197,
+        "screening": 207,
+        "schedule_candidates": 9,
+        "bound_nodes": 49,
+        "path_expanded": 37,
+        "path_generated": 68
+      }
+    },
+    {
+      "time": 30,
+      "call": 6,
+      "operator": "return",
+      "elapsed": 0.44985909992828965,
+      "score": 53.443927130044834,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 48,
+        "portfolio_evaluations": 32,
+        "forecast_segments": 1456,
+        "dp_cells": 3432,
+        "allocation_nodes": 80,
+        "flow_augmentations": 64,
+        "flow_nodes": 1631,
+        "screening": 207,
+        "schedule_candidates": 9,
+        "bound_nodes": 49,
+        "path_expanded": 37,
+        "path_generated": 68
+      }
+    },
+    {
+      "time": 35,
+      "call": 7,
+      "operator": "fallback",
+      "elapsed": 0.020113800070248544,
+      "score": 53.372629755533055,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 19
+      }
+    },
+    {
+      "time": 35,
+      "call": 7,
+      "operator": "seed",
+      "elapsed": 0.2565233000786975,
+      "score": 53.372629755533055,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 48,
+        "portfolio_evaluations": 32,
+        "forecast_segments": 896,
+        "dp_cells": 3432,
+        "allocation_nodes": 54,
+        "flow_augmentations": 46,
+        "flow_nodes": 1197,
+        "screening": 207,
+        "schedule_candidates": 9,
+        "bound_nodes": 49,
+        "path_expanded": 37,
+        "path_generated": 68
+      }
+    },
+    {
+      "time": 35,
+      "call": 7,
+      "operator": "return",
+      "elapsed": 0.45196460001170635,
+      "score": 53.372629755533055,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 48,
+        "portfolio_evaluations": 32,
+        "forecast_segments": 1456,
+        "dp_cells": 3432,
+        "allocation_nodes": 108,
+        "flow_augmentations": 92,
+        "flow_nodes": 2394,
+        "screening": 414,
+        "schedule_candidates": 18,
+        "bound_nodes": 49,
+        "path_expanded": 74,
+        "path_generated": 136
+      }
+    },
+    {
+      "time": 40,
+      "call": 8,
+      "operator": "fallback",
+      "elapsed": 0.024673499981872737,
+      "score": 52.98614165782962,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 22
+      }
+    },
+    {
+      "time": 40,
+      "call": 8,
+      "operator": "seed",
+      "elapsed": 0.296503399964422,
+      "score": 58.04311715425363,
+      "accepted": true,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 56,
+        "portfolio_evaluations": 32,
+        "forecast_segments": 924,
+        "dp_cells": 3432,
+        "allocation_nodes": 83,
+        "flow_augmentations": 71,
+        "flow_nodes": 1870,
+        "screening": 232,
+        "schedule_candidates": 18,
+        "bound_nodes": 64,
+        "path_expanded": 53,
+        "path_generated": 75
+      }
+    },
+    {
+      "time": 40,
+      "call": 8,
+      "operator": "return",
+      "elapsed": 0.48048789997119457,
+      "score": 58.04311715425363,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 56,
+        "portfolio_evaluations": 32,
+        "forecast_segments": 1512,
+        "dp_cells": 3432,
+        "allocation_nodes": 166,
+        "flow_augmentations": 142,
+        "flow_nodes": 3740,
+        "screening": 464,
+        "schedule_candidates": 21,
+        "bound_nodes": 64,
+        "path_expanded": 83,
+        "path_generated": 119
+      }
+    },
+    {
+      "time": 45,
+      "call": 9,
+      "operator": "fallback",
+      "elapsed": 0.06338509998749942,
+      "score": 57.74587493545388,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 33
+      }
+    },
+    {
+      "time": 45,
+      "call": 9,
+      "operator": "seed",
+      "elapsed": 0.28376019990537316,
+      "score": 57.74587493545388,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 66,
+        "dp_cells": 0,
+        "forecast_segments": 600,
+        "allocation_nodes": 84,
+        "flow_augmentations": 72,
+        "flow_nodes": 1897,
+        "screening": 284
+      }
+    },
+    {
+      "time": 45,
+      "call": 9,
+      "operator": "return",
+      "elapsed": 0.4449697999516502,
+      "score": 57.74587493545388,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 66,
+        "dp_cells": 0,
+        "forecast_segments": 1200,
+        "allocation_nodes": 168,
+        "flow_augmentations": 144,
+        "flow_nodes": 3794,
+        "screening": 568
+      }
+    },
+    {
+      "time": 50,
+      "call": 10,
+      "operator": "fallback",
+      "elapsed": 0.03772879997268319,
+      "score": 52.411476600322324,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 33
+      }
+    },
+    {
+      "time": 50,
+      "call": 10,
+      "operator": "seed",
+      "elapsed": 0.17827119992580265,
+      "score": 52.411476600322324,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 66,
+        "dp_cells": 0,
+        "forecast_segments": 598,
+        "allocation_nodes": 89,
+        "flow_augmentations": 75,
+        "flow_nodes": 2069,
+        "screening": 305
+      }
+    },
+    {
+      "time": 50,
+      "call": 10,
+      "operator": "transport",
+      "elapsed": 0.29908879997674376,
+      "score": 52.411476600322324,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 99,
+        "dp_cells": 0,
+        "forecast_segments": 1196,
+        "allocation_nodes": 178,
+        "flow_augmentations": 150,
+        "flow_nodes": 4138,
+        "screening": 610
+      }
+    },
+    {
+      "time": 50,
+      "call": 10,
+      "operator": "allocation",
+      "elapsed": 0.42317299998831004,
+      "score": 52.411476600322324,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 132,
+        "dp_cells": 0,
+        "forecast_segments": 1794,
+        "allocation_nodes": 267,
+        "flow_augmentations": 224,
+        "flow_nodes": 6166,
+        "screening": 915
+      }
+    },
+    {
+      "time": 50,
+      "call": 10,
+      "operator": "return",
+      "elapsed": 0.4545798000181094,
+      "score": 52.411476600322324,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 132,
+        "dp_cells": 0,
+        "forecast_segments": 1807,
+        "allocation_nodes": 267,
+        "flow_augmentations": 224,
+        "flow_nodes": 6166,
+        "screening": 915
+      }
+    },
+    {
+      "time": 55,
+      "call": 11,
+      "operator": "fallback",
+      "elapsed": 0.04050710005685687,
+      "score": 52.32364734781145,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 33
+      }
+    },
+    {
+      "time": 55,
+      "call": 11,
+      "operator": "seed",
+      "elapsed": 0.20183819998055696,
+      "score": 52.32364734781145,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 66,
+        "dp_cells": 0,
+        "forecast_segments": 598,
+        "allocation_nodes": 89,
+        "flow_augmentations": 76,
+        "flow_nodes": 2098,
+        "screening": 311
+      }
+    },
+    {
+      "time": 55,
+      "call": 11,
+      "operator": "transport",
+      "elapsed": 0.3477821999695152,
+      "score": 52.32364734781145,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 99,
+        "dp_cells": 0,
+        "forecast_segments": 1196,
+        "allocation_nodes": 178,
+        "flow_augmentations": 152,
+        "flow_nodes": 4196,
+        "screening": 622
+      }
+    },
+    {
+      "time": 55,
+      "call": 11,
+      "operator": "return",
+      "elapsed": 0.44667289999779314,
+      "score": 52.32364734781145,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 99,
+        "dp_cells": 0,
+        "forecast_segments": 1794,
+        "allocation_nodes": 224,
+        "flow_augmentations": 178,
+        "flow_nodes": 4926,
+        "screening": 622
+      }
+    },
+    {
+      "time": 60,
+      "call": 12,
+      "operator": "fallback",
+      "elapsed": 0.040652900002896786,
+      "score": 52.2381355844296,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 33
+      }
+    },
+    {
+      "time": 60,
+      "call": 12,
+      "operator": "seed",
+      "elapsed": 0.22530290007125586,
+      "score": 52.2381355844296,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 66,
+        "dp_cells": 0,
+        "forecast_segments": 598,
+        "allocation_nodes": 86,
+        "flow_augmentations": 75,
+        "flow_nodes": 2059,
+        "screening": 311
+      }
+    },
+    {
+      "time": 60,
+      "call": 12,
+      "operator": "transport",
+      "elapsed": 0.3671838000882417,
+      "score": 52.2381355844296,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 99,
+        "dp_cells": 0,
+        "forecast_segments": 1196,
+        "allocation_nodes": 172,
+        "flow_augmentations": 150,
+        "flow_nodes": 4118,
+        "screening": 622
+      }
+    },
+    {
+      "time": 60,
+      "call": 12,
+      "operator": "return",
+      "elapsed": 0.44830500008538365,
+      "score": 52.2381355844296,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 99,
+        "dp_cells": 0,
+        "forecast_segments": 1794,
+        "allocation_nodes": 229,
+        "flow_augmentations": 196,
+        "flow_nodes": 5393,
+        "screening": 622
+      }
+    },
+    {
+      "time": 65,
+      "call": 13,
+      "operator": "fallback",
+      "elapsed": 0.03323830000590533,
+      "score": 52.23588558442961,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 32
+      }
+    },
+    {
+      "time": 65,
+      "call": 13,
+      "operator": "seed",
+      "elapsed": 0.17265259998384863,
+      "score": 52.23588558442961,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 64,
+        "dp_cells": 0,
+        "forecast_segments": 598,
+        "allocation_nodes": 86,
+        "flow_augmentations": 74,
+        "flow_nodes": 2031,
+        "screening": 317
+      }
+    },
+    {
+      "time": 65,
+      "call": 13,
+      "operator": "transport",
+      "elapsed": 0.33217559999320656,
+      "score": 52.23588558442961,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 96,
+        "dp_cells": 0,
+        "forecast_segments": 1196,
+        "allocation_nodes": 172,
+        "flow_augmentations": 148,
+        "flow_nodes": 4062,
+        "screening": 634
+      }
+    },
+    {
+      "time": 65,
+      "call": 13,
+      "operator": "return",
+      "elapsed": 0.45309299998916686,
+      "score": 52.23588558442961,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 96,
+        "dp_cells": 0,
+        "forecast_segments": 1794,
+        "allocation_nodes": 243,
+        "flow_augmentations": 203,
+        "flow_nodes": 5570,
+        "screening": 634
+      }
+    },
+    {
+      "time": 66,
+      "call": 14,
+      "operator": "fallback",
+      "elapsed": 0.030053299968130887,
+      "score": 52.2354355844296,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 31
+      }
+    },
+    {
+      "time": 66,
+      "call": 14,
+      "operator": "seed",
+      "elapsed": 0.2030715000582859,
+      "score": 52.2354355844296,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 62,
+        "dp_cells": 0,
+        "forecast_segments": 598,
+        "allocation_nodes": 86,
+        "flow_augmentations": 75,
+        "flow_nodes": 2059,
+        "screening": 317
+      }
+    },
+    {
+      "time": 66,
+      "call": 14,
+      "operator": "transport",
+      "elapsed": 0.3675585000310093,
+      "score": 52.2354355844296,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 93,
+        "dp_cells": 0,
+        "forecast_segments": 1196,
+        "allocation_nodes": 172,
+        "flow_augmentations": 150,
+        "flow_nodes": 4118,
+        "screening": 634
+      }
+    },
+    {
+      "time": 66,
+      "call": 14,
+      "operator": "return",
+      "elapsed": 0.4449629000155255,
+      "score": 52.2354355844296,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 93,
+        "dp_cells": 0,
+        "forecast_segments": 1794,
+        "allocation_nodes": 217,
+        "flow_augmentations": 173,
+        "flow_nodes": 4751,
+        "screening": 634
+      }
+    },
+    {
+      "time": 70,
+      "call": 15,
+      "operator": "fallback",
+      "elapsed": 0.03928419994190335,
+      "score": 52.39553912160516,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 31
+      }
+    },
+    {
+      "time": 70,
+      "call": 15,
+      "operator": "seed",
+      "elapsed": 0.19873289996758103,
+      "score": 52.39553912160516,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 62,
+        "dp_cells": 0,
+        "forecast_segments": 598,
+        "allocation_nodes": 86,
+        "flow_augmentations": 76,
+        "flow_nodes": 2100,
+        "screening": 317
+      }
+    },
+    {
+      "time": 70,
+      "call": 15,
+      "operator": "transport",
+      "elapsed": 0.34215499996207654,
+      "score": 52.39553912160516,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 93,
+        "dp_cells": 0,
+        "forecast_segments": 1196,
+        "allocation_nodes": 172,
+        "flow_augmentations": 152,
+        "flow_nodes": 4200,
+        "screening": 634
+      }
+    },
+    {
+      "time": 70,
+      "call": 15,
+      "operator": "return",
+      "elapsed": 0.44887459999881685,
+      "score": 52.39553912160516,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 93,
+        "dp_cells": 0,
+        "forecast_segments": 1794,
+        "allocation_nodes": 258,
+        "flow_augmentations": 224,
+        "flow_nodes": 6159,
+        "screening": 634
+      }
+    },
+    {
+      "time": 85,
+      "call": 16,
+      "operator": "fallback",
+      "elapsed": 0.03532170003745705,
+      "score": 52.388789121605164,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 29
+      }
+    },
+    {
+      "time": 85,
+      "call": 16,
+      "operator": "seed",
+      "elapsed": 0.17784150002989918,
+      "score": 52.388789121605164,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 58,
+        "dp_cells": 0,
+        "forecast_segments": 598,
+        "allocation_nodes": 86,
+        "flow_augmentations": 74,
+        "flow_nodes": 2020,
+        "screening": 311
+      }
+    },
+    {
+      "time": 85,
+      "call": 16,
+      "operator": "transport",
+      "elapsed": 0.31686529994476587,
+      "score": 52.388789121605164,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 87,
+        "dp_cells": 0,
+        "forecast_segments": 1196,
+        "allocation_nodes": 172,
+        "flow_augmentations": 148,
+        "flow_nodes": 4040,
+        "screening": 622
+      }
+    },
+    {
+      "time": 85,
+      "call": 16,
+      "operator": "return",
+      "elapsed": 0.4559867000207305,
+      "score": 52.388789121605164,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 87,
+        "dp_cells": 0,
+        "forecast_segments": 1794,
+        "allocation_nodes": 258,
+        "flow_augmentations": 221,
+        "flow_nodes": 6022,
+        "screening": 933
+      }
+    },
+    {
+      "time": 86,
+      "call": 17,
+      "operator": "fallback",
+      "elapsed": 0.058568299980834126,
+      "score": 52.38833912160516,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 29
+      }
+    },
+    {
+      "time": 86,
+      "call": 17,
+      "operator": "seed",
+      "elapsed": 0.2857679999433458,
+      "score": 52.38833912160516,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 58,
+        "dp_cells": 0,
+        "forecast_segments": 594,
+        "allocation_nodes": 86,
+        "flow_augmentations": 74,
+        "flow_nodes": 2020,
+        "screening": 311
+      }
+    },
+    {
+      "time": 86,
+      "call": 17,
+      "operator": "return",
+      "elapsed": 0.44876179995480925,
+      "score": 52.38833912160516,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 58,
+        "dp_cells": 0,
+        "forecast_segments": 1188,
+        "allocation_nodes": 172,
+        "flow_augmentations": 148,
+        "flow_nodes": 4040,
+        "screening": 622
+      }
+    },
+    {
+      "time": 87,
+      "call": 18,
+      "operator": "fallback",
+      "elapsed": 0.04554279998410493,
+      "score": 52.38625578827183,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 29
+      }
+    },
+    {
+      "time": 87,
+      "call": 18,
+      "operator": "seed",
+      "elapsed": 0.2238160000415519,
+      "score": 52.38625578827183,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 58,
+        "dp_cells": 0,
+        "forecast_segments": 594,
+        "allocation_nodes": 86,
+        "flow_augmentations": 74,
+        "flow_nodes": 2020,
+        "screening": 308
+      }
+    },
+    {
+      "time": 87,
+      "call": 18,
+      "operator": "transport",
+      "elapsed": 0.40272810007445514,
+      "score": 52.38625578827183,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 87,
+        "dp_cells": 0,
+        "forecast_segments": 1188,
+        "allocation_nodes": 172,
+        "flow_augmentations": 148,
+        "flow_nodes": 4040,
+        "screening": 616
+      }
+    },
+    {
+      "time": 87,
+      "call": 18,
+      "operator": "return",
+      "elapsed": 0.4519620999926701,
+      "score": 52.38625578827183,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 87,
+        "dp_cells": 0,
+        "forecast_segments": 1665,
+        "allocation_nodes": 172,
+        "flow_augmentations": 148,
+        "flow_nodes": 4040,
+        "screening": 616
+      }
+    },
+    {
+      "time": 90,
+      "call": 19,
+      "operator": "fallback",
+      "elapsed": 0.03759700001683086,
+      "score": 52.38490578827183,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 29
+      }
+    },
+    {
+      "time": 90,
+      "call": 19,
+      "operator": "seed",
+      "elapsed": 0.19427139998879284,
+      "score": 52.38490578827183,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 58,
+        "dp_cells": 0,
+        "forecast_segments": 594,
+        "allocation_nodes": 88,
+        "flow_augmentations": 73,
+        "flow_nodes": 1991,
+        "screening": 299
+      }
+    },
+    {
+      "time": 90,
+      "call": 19,
+      "operator": "transport",
+      "elapsed": 0.3449877999955788,
+      "score": 52.38490578827183,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 87,
+        "dp_cells": 0,
+        "forecast_segments": 1188,
+        "allocation_nodes": 176,
+        "flow_augmentations": 146,
+        "flow_nodes": 3982,
+        "screening": 598
+      }
+    },
+    {
+      "time": 90,
+      "call": 19,
+      "operator": "return",
+      "elapsed": 0.4598348999861628,
+      "score": 52.38490578827183,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 87,
+        "dp_cells": 0,
+        "forecast_segments": 1782,
+        "allocation_nodes": 235,
+        "flow_augmentations": 187,
+        "flow_nodes": 5118,
+        "screening": 598
+      }
+    },
+    {
+      "time": 97,
+      "call": 20,
+      "operator": "fallback",
+      "elapsed": 0.0310786000918597,
+      "score": 57.451934865024334,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 28
+      }
+    },
+    {
+      "time": 97,
+      "call": 20,
+      "operator": "seed",
+      "elapsed": 0.18432770005892962,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 56,
+        "dp_cells": 0,
+        "forecast_segments": 594,
+        "allocation_nodes": 71,
+        "flow_augmentations": 62,
+        "flow_nodes": 1682,
+        "screening": 299
+      }
+    },
+    {
+      "time": 97,
+      "call": 20,
+      "operator": "transport",
+      "elapsed": 0.3210105000762269,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 84,
+        "dp_cells": 0,
+        "forecast_segments": 1188,
+        "allocation_nodes": 142,
+        "flow_augmentations": 124,
+        "flow_nodes": 3364,
+        "screening": 598
+      }
+    },
+    {
+      "time": 97,
+      "call": 20,
+      "operator": "return",
+      "elapsed": 0.45842770009767264,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 84,
+        "dp_cells": 0,
+        "forecast_segments": 1782,
+        "allocation_nodes": 213,
+        "flow_augmentations": 185,
+        "flow_nodes": 5008,
+        "screening": 897
+      }
+    },
+    {
+      "time": 100,
+      "call": 21,
+      "operator": "fallback",
+      "elapsed": 0.018416200065985322,
+      "score": 57.451934865024334,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 20
+      }
+    },
+    {
+      "time": 100,
+      "call": 21,
+      "operator": "seed",
+      "elapsed": 0.1153630999615416,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 40,
+        "dp_cells": 0,
+        "forecast_segments": 370,
+        "allocation_nodes": 71,
+        "flow_augmentations": 62,
+        "flow_nodes": 1682,
+        "screening": 296
+      }
+    },
+    {
+      "time": 100,
+      "call": 21,
+      "operator": "transport",
+      "elapsed": 0.20126780006103218,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 60,
+        "dp_cells": 0,
+        "forecast_segments": 740,
+        "allocation_nodes": 142,
+        "flow_augmentations": 124,
+        "flow_nodes": 3364,
+        "screening": 592
+      }
+    },
+    {
+      "time": 100,
+      "call": 21,
+      "operator": "allocation",
+      "elapsed": 0.28957909997552633,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 80,
+        "dp_cells": 0,
+        "forecast_segments": 1110,
+        "allocation_nodes": 213,
+        "flow_augmentations": 185,
+        "flow_nodes": 5008,
+        "screening": 888
+      }
+    },
+    {
+      "time": 100,
+      "call": 21,
+      "operator": "transport",
+      "elapsed": 0.3766202999977395,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 5,
+        "rollout_segments": 100,
+        "dp_cells": 0,
+        "forecast_segments": 1480,
+        "allocation_nodes": 284,
+        "flow_augmentations": 247,
+        "flow_nodes": 6690,
+        "screening": 1184
+      }
+    },
+    {
+      "time": 100,
+      "call": 21,
+      "operator": "return",
+      "elapsed": 0.4495113999582827,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 5,
+        "rollout_segments": 100,
+        "dp_cells": 0,
+        "forecast_segments": 1850,
+        "allocation_nodes": 355,
+        "flow_augmentations": 308,
+        "flow_nodes": 8317,
+        "screening": 1184
+      }
+    },
+    {
+      "time": 114,
+      "call": 22,
+      "operator": "fallback",
+      "elapsed": 0.026363200042396784,
+      "score": 57.451934865024334,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 19
+      }
+    },
+    {
+      "time": 114,
+      "call": 22,
+      "operator": "seed",
+      "elapsed": 0.1350056000519544,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 38,
+        "dp_cells": 0,
+        "forecast_segments": 366,
+        "allocation_nodes": 73,
+        "flow_augmentations": 60,
+        "flow_nodes": 1626,
+        "screening": 284
+      }
+    },
+    {
+      "time": 114,
+      "call": 22,
+      "operator": "transport",
+      "elapsed": 0.23089780006557703,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 57,
+        "dp_cells": 0,
+        "forecast_segments": 732,
+        "allocation_nodes": 146,
+        "flow_augmentations": 120,
+        "flow_nodes": 3252,
+        "screening": 568
+      }
+    },
+    {
+      "time": 114,
+      "call": 22,
+      "operator": "allocation",
+      "elapsed": 0.3189072000095621,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 76,
+        "dp_cells": 0,
+        "forecast_segments": 1098,
+        "allocation_nodes": 219,
+        "flow_augmentations": 179,
+        "flow_nodes": 4840,
+        "screening": 852
+      }
+    },
+    {
+      "time": 114,
+      "call": 22,
+      "operator": "transport",
+      "elapsed": 0.4176208000862971,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 5,
+        "rollout_segments": 95,
+        "dp_cells": 0,
+        "forecast_segments": 1464,
+        "allocation_nodes": 292,
+        "flow_augmentations": 239,
+        "flow_nodes": 6466,
+        "screening": 1136
+      }
+    },
+    {
+      "time": 114,
+      "call": 22,
+      "operator": "return",
+      "elapsed": 0.4497033000225201,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 5,
+        "rollout_segments": 95,
+        "dp_cells": 0,
+        "forecast_segments": 1814,
+        "allocation_nodes": 292,
+        "flow_augmentations": 239,
+        "flow_nodes": 6466,
+        "screening": 1136
+      }
+    },
+    {
+      "time": 115,
+      "call": 23,
+      "operator": "fallback",
+      "elapsed": 0.02544040000066161,
+      "score": 57.451934865024334,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 18
+      }
+    },
+    {
+      "time": 115,
+      "call": 23,
+      "operator": "seed",
+      "elapsed": 0.12948580004740506,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 36,
+        "dp_cells": 0,
+        "forecast_segments": 366,
+        "allocation_nodes": 73,
+        "flow_augmentations": 60,
+        "flow_nodes": 1626,
+        "screening": 281
+      }
+    },
+    {
+      "time": 115,
+      "call": 23,
+      "operator": "transport",
+      "elapsed": 0.22613920003641397,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 54,
+        "dp_cells": 0,
+        "forecast_segments": 732,
+        "allocation_nodes": 146,
+        "flow_augmentations": 120,
+        "flow_nodes": 3252,
+        "screening": 562
+      }
+    },
+    {
+      "time": 115,
+      "call": 23,
+      "operator": "allocation",
+      "elapsed": 0.3205961000639945,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 72,
+        "dp_cells": 0,
+        "forecast_segments": 1098,
+        "allocation_nodes": 219,
+        "flow_augmentations": 179,
+        "flow_nodes": 4840,
+        "screening": 843
+      }
+    },
+    {
+      "time": 115,
+      "call": 23,
+      "operator": "transport",
+      "elapsed": 0.40741139999590814,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 5,
+        "rollout_segments": 90,
+        "dp_cells": 0,
+        "forecast_segments": 1464,
+        "allocation_nodes": 292,
+        "flow_augmentations": 239,
+        "flow_nodes": 6466,
+        "screening": 1124
+      }
+    },
+    {
+      "time": 115,
+      "call": 23,
+      "operator": "return",
+      "elapsed": 0.44893760001286864,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 5,
+        "rollout_segments": 90,
+        "dp_cells": 0,
+        "forecast_segments": 1830,
+        "allocation_nodes": 307,
+        "flow_augmentations": 240,
+        "flow_nodes": 6481,
+        "screening": 1124
+      }
+    },
+    {
+      "time": 120,
+      "call": 24,
+      "operator": "fallback",
+      "elapsed": 0.021629000082612038,
+      "score": 57.451934865024334,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 18
+      }
+    },
+    {
+      "time": 120,
+      "call": 24,
+      "operator": "seed",
+      "elapsed": 0.12101980007719249,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 36,
+        "dp_cells": 0,
+        "forecast_segments": 366,
+        "allocation_nodes": 73,
+        "flow_augmentations": 60,
+        "flow_nodes": 1626,
+        "screening": 278
+      }
+    },
+    {
+      "time": 120,
+      "call": 24,
+      "operator": "transport",
+      "elapsed": 0.2826221000868827,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 54,
+        "dp_cells": 0,
+        "forecast_segments": 732,
+        "allocation_nodes": 146,
+        "flow_augmentations": 120,
+        "flow_nodes": 3252,
+        "screening": 556
+      }
+    },
+    {
+      "time": 120,
+      "call": 24,
+      "operator": "allocation",
+      "elapsed": 0.4299887000815943,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 72,
+        "dp_cells": 0,
+        "forecast_segments": 1098,
+        "allocation_nodes": 219,
+        "flow_augmentations": 179,
+        "flow_nodes": 4840,
+        "screening": 834
+      }
+    },
+    {
+      "time": 120,
+      "call": 24,
+      "operator": "return",
+      "elapsed": 0.45090650010388345,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 72,
+        "dp_cells": 0,
+        "forecast_segments": 1133,
+        "allocation_nodes": 219,
+        "flow_augmentations": 179,
+        "flow_nodes": 4840,
+        "screening": 834
+      }
+    },
+    {
+      "time": 125,
+      "call": 25,
+      "operator": "fallback",
+      "elapsed": 0.017694000038318336,
+      "score": 57.451934865024334,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 17
+      }
+    },
+    {
+      "time": 125,
+      "call": 25,
+      "operator": "seed",
+      "elapsed": 0.1451584999449551,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 34,
+        "dp_cells": 0,
+        "forecast_segments": 364,
+        "allocation_nodes": 73,
+        "flow_augmentations": 59,
+        "flow_nodes": 1597,
+        "screening": 278
+      }
+    },
+    {
+      "time": 125,
+      "call": 25,
+      "operator": "transport",
+      "elapsed": 0.2858210999984294,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 51,
+        "dp_cells": 0,
+        "forecast_segments": 728,
+        "allocation_nodes": 146,
+        "flow_augmentations": 118,
+        "flow_nodes": 3194,
+        "screening": 556
+      }
+    },
+    {
+      "time": 125,
+      "call": 25,
+      "operator": "allocation",
+      "elapsed": 0.40855549997650087,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 68,
+        "dp_cells": 0,
+        "forecast_segments": 1092,
+        "allocation_nodes": 219,
+        "flow_augmentations": 176,
+        "flow_nodes": 4753,
+        "screening": 834
+      }
+    },
+    {
+      "time": 125,
+      "call": 25,
+      "operator": "return",
+      "elapsed": 0.4505480999359861,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 68,
+        "dp_cells": 0,
+        "forecast_segments": 1456,
+        "allocation_nodes": 234,
+        "flow_augmentations": 180,
+        "flow_nodes": 4858,
+        "screening": 834
+      }
+    },
+    {
+      "time": 160,
+      "call": 26,
+      "operator": "fallback",
+      "elapsed": 0.03641449997667223,
+      "score": 57.451934865024334,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 14
+      }
+    },
+    {
+      "time": 160,
+      "call": 26,
+      "operator": "seed",
+      "elapsed": 0.16323059995193034,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 28,
+        "dp_cells": 0,
+        "forecast_segments": 364,
+        "allocation_nodes": 73,
+        "flow_augmentations": 59,
+        "flow_nodes": 1597,
+        "screening": 242
+      }
+    },
+    {
+      "time": 160,
+      "call": 26,
+      "operator": "transport",
+      "elapsed": 0.31284179992508143,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 42,
+        "dp_cells": 0,
+        "forecast_segments": 728,
+        "allocation_nodes": 146,
+        "flow_augmentations": 118,
+        "flow_nodes": 3194,
+        "screening": 484
+      }
+    },
+    {
+      "time": 160,
+      "call": 26,
+      "operator": "allocation",
+      "elapsed": 0.4448375999927521,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 56,
+        "dp_cells": 0,
+        "forecast_segments": 1092,
+        "allocation_nodes": 219,
+        "flow_augmentations": 176,
+        "flow_nodes": 4753,
+        "screening": 726
+      }
+    },
+    {
+      "time": 160,
+      "call": 26,
+      "operator": "return",
+      "elapsed": 0.4563312999671325,
+      "score": 57.451934865024334,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 56,
+        "dp_cells": 0,
+        "forecast_segments": 1092,
+        "allocation_nodes": 219,
+        "flow_augmentations": 176,
+        "flow_nodes": 4753,
+        "screening": 726
+      }
+    }
+  ],
+  "uncertainty_statistics": {
+    "route_trials": 4,
+    "route_failures": 0,
+    "spacecraft_trials": 4,
+    "spacecraft_failures": 0,
+    "traversals": 4
+  },
+  "control_statistics": {
+    "work_evaluations": 79,
+    "work_rollout_segments": 1963,
+    "work_portfolio_evaluations": 256,
+    "work_forecast_segments": 41067,
+    "work_dp_cells": 27456,
+    "work_allocation_nodes": 5152,
+    "work_flow_augmentations": 4271,
+    "work_flow_nodes": 115297,
+    "work_screening": 16817,
+    "work_schedule_candidates": 244,
+    "work_bound_nodes": 783,
+    "work_path_expanded": 1279,
+    "work_path_generated": 2163
+  },
+  "control_trace": [],
+  "runtime_statistics": {
+    "elapsed_seconds": 15.096938500064425,
+    "memory_limit_bytes": 536870912,
+    "time_limit_seconds": 30.0,
+    "observed_simulation_time": 180,
+    "worker_peak_resident_bytes": 31870976,
+    "requested_horizon": 180
+  }
+}

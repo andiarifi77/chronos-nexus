@@ -1,0 +1,34 @@
+{
+  "complete": true,
+  "reason": "complete",
+  "solutions": [
+    {
+      "route_ids": [
+        "out"
+      ],
+      "cost": 1.1643524200097535,
+      "arrival": 10,
+      "objectives": {
+        "distance": 15.0,
+        "fuel": 25.0,
+        "time": 10.0,
+        "risk": 1.0,
+        "reliability": 0.040509543338210025
+      },
+      "success_probability": 0.9603
+    }
+  ],
+  "statistics": {
+    "expanded": 2,
+    "generated": 2,
+    "edge_checks": 1,
+    "dominated": 0,
+    "infeasible": 0,
+    "truncated": 0,
+    "heuristic_nodes": 2,
+    "heuristic_edges": 2,
+    "distinct_nodes": 2,
+    "peak_queue": 1,
+    "prepared_edges": 2
+  }
+}

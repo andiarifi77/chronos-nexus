@@ -32,6 +32,7 @@ class DatasetConfig:
     topology: str = "connected"
     shortages: bool = False
     tight_deadlines: bool = False
+    event_seed: int | None = None
 
     def __post_init__(self):
         for name in ("planets", "routes", "missions", "ships", "events", "facilities", "seed"):
@@ -43,6 +44,7 @@ class DatasetConfig:
               "invalid entity count")
         check(self.topology in ("connected", "disconnected", "bottleneck"), "unknown topology")
         check(type(self.shortages) is bool and type(self.tight_deadlines) is bool, "flags must be boolean")
+        check(self.event_seed is None or type(self.event_seed) is int,"event_seed must be an integer")
 
     @classmethod
     def preset(cls, name, **options):
@@ -138,7 +140,7 @@ def infrastructure(c):
 
 
 def events(c):
-    rng = _rng(c.seed, "events")
+    rng = _rng(c.seed if c.event_seed is None else c.event_seed, "events")
     kinds = ("wormhole_collapse", "route_unavailable", "pirate_blockade", "spacecraft_destroyed",
              "emergency_medicine", "production_decrease", "new_colony", "population_increase",
              "resource_unavailable", "new_mission", "route_danger_increase", "mechanical_failure")

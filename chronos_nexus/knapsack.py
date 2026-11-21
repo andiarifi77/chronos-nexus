@@ -5,6 +5,7 @@ from fractions import Fraction as F
 from itertools import chain, combinations
 
 from .validation import check
+from .search_budget import charge
 
 
 @dataclass(frozen=True)
@@ -53,10 +54,13 @@ def exact_knapsack(items, budget, *, max_cells=2_000_000):
     capacity = min(budget, sum(i.cost for i in paid))
     cells = len(paid) * (capacity + 1)
     check(cells <= max_cells, "exact DP cell limit exceeded")
+    charge("dp_cells", cells)
     values, choices = [F(0)] * (capacity + 1), []
     for item in paid:
+        charge()
         row = bytearray(capacity + 1)
         for b in range(capacity, item.cost - 1, -1):
+            if b % 256 == 0: charge()
             candidate = values[b - item.cost] + item.value
             if candidate > values[b]:
                 values[b], row[b] = candidate, 1
@@ -88,6 +92,7 @@ def greedy_knapsack(items, budget, *, evaluate=None, max_trials=96, window=12):
 
     def score(ids):
         nonlocal calls
+        charge("portfolio_evaluations")
         calls += 1
         if sum(by_id[i].cost for i in ids) > budget: return None
         return evaluate(tuple(sorted(ids)))

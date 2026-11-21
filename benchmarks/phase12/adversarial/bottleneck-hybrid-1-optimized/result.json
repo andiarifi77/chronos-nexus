@@ -1,0 +1,2240 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "plan": {
+    "world_version": 14,
+    "generated_at": 0,
+    "assignments": [
+      {
+        "mission_id": "m2",
+        "spacecraft_id": "s",
+        "departure": 0,
+        "arrival": 2,
+        "route_ids": [
+          "ab"
+        ],
+        "cargo_type": "fuel",
+        "cargo_amount": 2
+      },
+      {
+        "mission_id": "m5",
+        "spacecraft_id": "t",
+        "departure": 0,
+        "arrival": 3,
+        "route_ids": [
+          "ab"
+        ],
+        "cargo_type": "food",
+        "cargo_amount": 2
+      },
+      {
+        "mission_id": "m1",
+        "spacecraft_id": "s",
+        "departure": 3,
+        "arrival": 5,
+        "route_ids": [
+          "ab"
+        ],
+        "cargo_type": "food",
+        "cargo_amount": 2
+      },
+      {
+        "mission_id": "m4",
+        "spacecraft_id": "t",
+        "departure": 4,
+        "arrival": 6,
+        "route_ids": [
+          "ab"
+        ],
+        "cargo_type": "fuel",
+        "cargo_amount": 2
+      },
+      {
+        "mission_id": "m7",
+        "spacecraft_id": "s",
+        "departure": 6,
+        "arrival": 8,
+        "route_ids": [
+          "ab"
+        ],
+        "cargo_type": "food",
+        "cargo_amount": 2
+      },
+      {
+        "mission_id": "m6",
+        "spacecraft_id": "t",
+        "departure": 7,
+        "arrival": 9,
+        "route_ids": [
+          "ab"
+        ],
+        "cargo_type": "fuel",
+        "cargo_amount": 2
+      }
+    ],
+    "allocations": [
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "fuel",
+        "proposed": 2,
+        "scheduled": 0,
+        "unmet": 2
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 2,
+        "scheduled": 2,
+        "unmet": 0
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "fuel",
+        "proposed": 2,
+        "scheduled": 2,
+        "unmet": 0
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 2,
+        "scheduled": 0,
+        "unmet": 2
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "fuel",
+        "proposed": 2,
+        "scheduled": 2,
+        "unmet": 0
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 2,
+        "scheduled": 2,
+        "unmet": 0
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "fuel",
+        "proposed": 2,
+        "scheduled": 2,
+        "unmet": 0
+      },
+      {
+        "origin": "a",
+        "destination": "b",
+        "resource": "food",
+        "proposed": 2,
+        "scheduled": 2,
+        "unmet": 0
+      }
+    ],
+    "mission_schedule": [
+      {
+        "mission_id": "m0",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m1",
+        "status": "completed",
+        "reason": "delivered"
+      },
+      {
+        "mission_id": "m2",
+        "status": "completed",
+        "reason": "delivered"
+      },
+      {
+        "mission_id": "m3",
+        "status": "failed",
+        "reason": "deadline expired"
+      },
+      {
+        "mission_id": "m4",
+        "status": "completed",
+        "reason": "delivered"
+      },
+      {
+        "mission_id": "m5",
+        "status": "completed",
+        "reason": "delivered"
+      },
+      {
+        "mission_id": "m6",
+        "status": "completed",
+        "reason": "delivered"
+      },
+      {
+        "mission_id": "m7",
+        "status": "completed",
+        "reason": "delivered"
+      }
+    ],
+    "construction": [],
+    "predicted_shortages": [],
+    "replanning": [
+      {
+        "event_id": "release:m0:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m1",
+          "m2",
+          "m4",
+          "m5",
+          "m6",
+          "m7"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m1:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m1",
+          "m2",
+          "m4",
+          "m5",
+          "m6",
+          "m7"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m2:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m1",
+          "m2",
+          "m4",
+          "m5",
+          "m6",
+          "m7"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m3:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m1",
+          "m2",
+          "m4",
+          "m5",
+          "m6",
+          "m7"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m4:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m1",
+          "m2",
+          "m4",
+          "m5",
+          "m6",
+          "m7"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m5:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m1",
+          "m2",
+          "m4",
+          "m5",
+          "m6",
+          "m7"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m6:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m1",
+          "m2",
+          "m4",
+          "m5",
+          "m6",
+          "m7"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "release:m7:0",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [
+          "m1",
+          "m2",
+          "m4",
+          "m5",
+          "m6",
+          "m7"
+        ],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (mission_release)"
+      },
+      {
+        "event_id": "delivery:m2:2",
+        "invalidated": [],
+        "retained": [
+          "m1",
+          "m4",
+          "m6",
+          "m7"
+        ],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (delivery)"
+      },
+      {
+        "event_id": "available:schedule:1:m2:s:2",
+        "invalidated": [],
+        "retained": [
+          "m1",
+          "m4",
+          "m6",
+          "m7"
+        ],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (ship_available)"
+      },
+      {
+        "event_id": "delivery:m5:3",
+        "invalidated": [],
+        "retained": [
+          "m4",
+          "m6",
+          "m7"
+        ],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (delivery)"
+      },
+      {
+        "event_id": "available:schedule:1:m5:t:3",
+        "invalidated": [],
+        "retained": [
+          "m4",
+          "m6",
+          "m7"
+        ],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (ship_available)"
+      },
+      {
+        "event_id": "delivery:m1:5",
+        "invalidated": [],
+        "retained": [
+          "m6",
+          "m7"
+        ],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (delivery)"
+      },
+      {
+        "event_id": "available:schedule:1:m1:s:5",
+        "invalidated": [],
+        "retained": [
+          "m6",
+          "m7"
+        ],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (ship_available)"
+      },
+      {
+        "event_id": "delivery:m4:6",
+        "invalidated": [],
+        "retained": [
+          "m6"
+        ],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (delivery)"
+      },
+      {
+        "event_id": "available:schedule:1:m4:t:6",
+        "invalidated": [],
+        "retained": [
+          "m6"
+        ],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (ship_available)"
+      },
+      {
+        "event_id": "delivery:m7:8",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (delivery)"
+      },
+      {
+        "event_id": "available:schedule:1:m7:s:8",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (ship_available)"
+      },
+      {
+        "event_id": "delivery:m6:9",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (delivery)"
+      },
+      {
+        "event_id": "available:schedule:1:m6:t:9",
+        "invalidated": [],
+        "retained": [],
+        "repaired": [],
+        "reason": "incremental: validate affected promises; bounded opportunity repair (ship_available)"
+      }
+    ],
+    "refueling": [],
+    "transport_requests": [],
+    "allocation_demands": [],
+    "jobs": [
+      {
+        "id": "schedule:1:m2:s",
+        "spacecraft_ids": [
+          "s"
+        ],
+        "cargo_assignments": {
+          "m2": "s"
+        },
+        "steps": [
+          {
+            "kind": "load",
+            "start": 0,
+            "end": 1,
+            "location": "a",
+            "route_id": null,
+            "fuel": {}
+          },
+          {
+            "kind": "travel",
+            "start": 1,
+            "end": 2,
+            "location": "a",
+            "route_id": "ab",
+            "fuel": {}
+          }
+        ],
+        "predecessors": [],
+        "fleet_id": null
+      },
+      {
+        "id": "schedule:1:m5:t",
+        "spacecraft_ids": [
+          "t"
+        ],
+        "cargo_assignments": {
+          "m5": "t"
+        },
+        "steps": [
+          {
+            "kind": "load",
+            "start": 0,
+            "end": 1,
+            "location": "a",
+            "route_id": null,
+            "fuel": {}
+          },
+          {
+            "kind": "travel",
+            "start": 2,
+            "end": 3,
+            "location": "a",
+            "route_id": "ab",
+            "fuel": {}
+          }
+        ],
+        "predecessors": [],
+        "fleet_id": null
+      },
+      {
+        "id": "schedule:1:m1:s",
+        "spacecraft_ids": [
+          "s"
+        ],
+        "cargo_assignments": {
+          "m1": "s"
+        },
+        "steps": [
+          {
+            "kind": "travel",
+            "start": 2,
+            "end": 3,
+            "location": "b",
+            "route_id": "ba",
+            "fuel": {}
+          },
+          {
+            "kind": "load",
+            "start": 3,
+            "end": 4,
+            "location": "a",
+            "route_id": null,
+            "fuel": {}
+          },
+          {
+            "kind": "travel",
+            "start": 4,
+            "end": 5,
+            "location": "a",
+            "route_id": "ab",
+            "fuel": {}
+          }
+        ],
+        "predecessors": [
+          "schedule:1:m2:s"
+        ],
+        "fleet_id": null
+      },
+      {
+        "id": "schedule:1:m4:t",
+        "spacecraft_ids": [
+          "t"
+        ],
+        "cargo_assignments": {
+          "m4": "t"
+        },
+        "steps": [
+          {
+            "kind": "travel",
+            "start": 3,
+            "end": 4,
+            "location": "b",
+            "route_id": "ba",
+            "fuel": {}
+          },
+          {
+            "kind": "load",
+            "start": 4,
+            "end": 5,
+            "location": "a",
+            "route_id": null,
+            "fuel": {}
+          },
+          {
+            "kind": "travel",
+            "start": 5,
+            "end": 6,
+            "location": "a",
+            "route_id": "ab",
+            "fuel": {}
+          }
+        ],
+        "predecessors": [
+          "schedule:1:m5:t"
+        ],
+        "fleet_id": null
+      },
+      {
+        "id": "schedule:1:m7:s",
+        "spacecraft_ids": [
+          "s"
+        ],
+        "cargo_assignments": {
+          "m7": "s"
+        },
+        "steps": [
+          {
+            "kind": "travel",
+            "start": 5,
+            "end": 6,
+            "location": "b",
+            "route_id": "ba",
+            "fuel": {}
+          },
+          {
+            "kind": "load",
+            "start": 6,
+            "end": 7,
+            "location": "a",
+            "route_id": null,
+            "fuel": {}
+          },
+          {
+            "kind": "travel",
+            "start": 7,
+            "end": 8,
+            "location": "a",
+            "route_id": "ab",
+            "fuel": {}
+          }
+        ],
+        "predecessors": [
+          "schedule:1:m1:s"
+        ],
+        "fleet_id": null
+      },
+      {
+        "id": "schedule:1:m6:t",
+        "spacecraft_ids": [
+          "t"
+        ],
+        "cargo_assignments": {
+          "m6": "t"
+        },
+        "steps": [
+          {
+            "kind": "travel",
+            "start": 6,
+            "end": 7,
+            "location": "b",
+            "route_id": "ba",
+            "fuel": {}
+          },
+          {
+            "kind": "load",
+            "start": 7,
+            "end": 8,
+            "location": "a",
+            "route_id": null,
+            "fuel": {}
+          },
+          {
+            "kind": "travel",
+            "start": 8,
+            "end": 9,
+            "location": "a",
+            "route_id": "ab",
+            "fuel": {}
+          }
+        ],
+        "predecessors": [
+          "schedule:1:m4:t"
+        ],
+        "fleet_id": null
+      }
+    ],
+    "cancel_jobs": [],
+    "infrastructure_decisions": []
+  },
+  "civilization_score": 72.28333333333333,
+  "statistics": {
+    "states_explored": {
+      "value": 323,
+      "unit": "states",
+      "reason": ""
+    },
+    "completed_missions": {
+      "value": 6,
+      "unit": "missions",
+      "reason": ""
+    },
+    "resources_delivered": {
+      "value": {
+        "food": 6.0,
+        "fuel": 6.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    },
+    "civilization_score": {
+      "value": 72.28333333333333,
+      "unit": "points",
+      "reason": ""
+    },
+    "average_replanning_seconds": {
+      "value": 0.0804569083362973,
+      "unit": "seconds_per_planning_call",
+      "reason": ""
+    },
+    "resource_waste": {
+      "value": {
+        "food": 0.0,
+        "fuel": 0.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    },
+    "fuel_consumed": {
+      "value": 0,
+      "unit": "fuel_units",
+      "reason": ""
+    },
+    "total_risk": {
+      "value": 0.0,
+      "unit": "risk_ship_minutes",
+      "reason": ""
+    },
+    "candidate_solutions_evaluated": {
+      "value": 315,
+      "unit": "candidates",
+      "reason": ""
+    },
+    "search_space_reduction_percent": {
+      "value": null,
+      "unit": "percent",
+      "reason": "requires a paired search on the same observation with matching limits"
+    },
+    "transportation_cost": {
+      "value": 10.0,
+      "unit": "credits",
+      "reason": ""
+    },
+    "graph_nodes_explored": {
+      "value": 714,
+      "unit": "forward_and_heuristic_node_expansions",
+      "reason": ""
+    },
+    "failed_missions": {
+      "value": 2,
+      "unit": "missions",
+      "reason": ""
+    },
+    "population_survival_rate": {
+      "value": 1.0,
+      "unit": "fraction",
+      "reason": ""
+    },
+    "dynamic_events_handled": {
+      "value": 0,
+      "unit": "external_events",
+      "reason": ""
+    },
+    "execution_seconds": {
+      "value": 1.0118698999285698,
+      "unit": "simulation_seconds",
+      "reason": ""
+    },
+    "peak_memory_bytes": {
+      "value": 28418048,
+      "unit": "process_peak_resident_bytes",
+      "reason": ""
+    },
+    "distance_travelled": {
+      "value": 10.0,
+      "unit": "distance_units",
+      "reason": ""
+    },
+    "resource_shortages": {
+      "value": {
+        "food": 0.0,
+        "fuel": 0.0
+      },
+      "unit": "resource_units",
+      "reason": ""
+    }
+  },
+  "score_components": {
+    "survival": 1.0,
+    "resource_security": 1.0,
+    "economy": 0.0,
+    "science": 0.0,
+    "expansion": 0.0,
+    "mission_success": 0.8666666666666667,
+    "mission_failure": 0.13333333333333333,
+    "quality": 0.73,
+    "admitted_population": 200,
+    "deaths": 0,
+    "final_population": 200,
+    "construction_spent": 0,
+    "construction_remaining": 1000,
+    "completed_facilities": 0,
+    "final_strategic_importance": 3,
+    "local_evaluation_utility": 72.03576856815101
+  },
+  "accounting": {
+    "initial": {
+      "food": 300.0,
+      "fuel": 300.0
+    },
+    "introduced": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "produced": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "consumed": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "requested": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "shortage": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "waste": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "lost": {
+      "food": 0.0,
+      "fuel": 0.0
+    },
+    "delivered": {
+      "food": 6.0,
+      "fuel": 6.0
+    },
+    "materials": {
+      "food": 0.0,
+      "fuel": 0.0
+    }
+  },
+  "diagnostics": [
+    "Allocation is a priority-ordered, single-resource static flow relaxation; unmet demand includes requests without spacecraft assignments. Forecast rows are snapshots, not additive.",
+    "Hybrid/control acceptance uses a public nominal rollout with an optional reliability penalty, not expected nonlinear stochastic utility. Cooperative search budgets are not hard whole-run limits; trace score is not final realized score.",
+    "End-to-end process timing and budget compliance are reported in the adjacent .control.json file."
+  ],
+  "routing_statistics": {
+    "queries": 0,
+    "expanded": 0,
+    "generated": 0,
+    "edge_checks": 0,
+    "dominated": 0,
+    "infeasible": 0,
+    "truncated": 0,
+    "heuristic_nodes": 0,
+    "heuristic_edges": 0,
+    "prepared_edges": 0,
+    "incomplete_searches": 0
+  },
+  "allocation_statistics": {
+    "calls": 56,
+    "augmentations": 0,
+    "flow_nodes_expanded": 0,
+    "candidate_nodes": 0,
+    "candidate_edges": 0,
+    "reduced_calls": 0,
+    "requests": 0
+  },
+  "scheduling_statistics": {
+    "calls": 12,
+    "candidate_jobs": 247,
+    "path_expanded": 684,
+    "path_generated": 323,
+    "incomplete_paths": 0,
+    "local_trials": 0,
+    "accepted_moves": 0,
+    "rollbacks": 0,
+    "replacements": 0,
+    "candidate_reductions": 0,
+    "heuristic_nodes": 30,
+    "heuristic_edges": 60,
+    "allocation_candidates": 0,
+    "bound_signature_edges": 0,
+    "bound_invalidations": 0,
+    "reused_bounds": 0,
+    "retention_checks": 0
+  },
+  "infrastructure_statistics": {
+    "candidates": 0,
+    "states": 0,
+    "trials": 0,
+    "improvements": 0,
+    "omitted": 0,
+    "dp_calls": 12,
+    "greedy_calls": 0
+  },
+  "replanning_statistics": {
+    "batches": 7,
+    "changes": 20,
+    "affected_decisions": 10,
+    "validations": 9,
+    "invalidated_jobs": 0,
+    "invalidated_legacy": 0,
+    "retained_jobs": 10,
+    "opportunity_candidates": 10,
+    "opportunity_omitted": 0,
+    "index_updates": 372,
+    "dependency_links_visited": 16
+  },
+  "hybrid_statistics": {
+    "calls": 12,
+    "facility_omissions": 0,
+    "screened_targets": 185,
+    "target_omissions": 0,
+    "evaluated_plans": 56,
+    "trials": 44,
+    "transport_trials": 44,
+    "work_evaluations": 68,
+    "work_rollout_segments": 556,
+    "work_dp_cells": 0,
+    "work_forecast_segments": 1688,
+    "work_screening": 840,
+    "work_schedule_candidates": 247,
+    "work_bound_nodes": 30,
+    "work_path_expanded": 684,
+    "work_path_generated": 323,
+    "impossible_targets": 31
+  },
+  "hybrid_trace": [
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "fallback",
+      "elapsed": 0.00638559996150434,
+      "score": 54.99999999999999,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 3
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "seed",
+      "elapsed": 0.04515269992407411,
+      "score": 72.28333333333333,
+      "accepted": true,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 16,
+        "dp_cells": 0,
+        "forecast_segments": 24,
+        "screening": 26,
+        "schedule_candidates": 16,
+        "bound_nodes": 6,
+        "path_expanded": 43,
+        "path_generated": 20
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.07692419993691146,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 29,
+        "dp_cells": 0,
+        "forecast_segments": 48,
+        "screening": 52,
+        "schedule_candidates": 32,
+        "bound_nodes": 6,
+        "path_expanded": 86,
+        "path_generated": 40
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.10372989997267723,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 42,
+        "dp_cells": 0,
+        "forecast_segments": 72,
+        "screening": 78,
+        "schedule_candidates": 48,
+        "bound_nodes": 6,
+        "path_expanded": 131,
+        "path_generated": 61
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.13552479993086308,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 5,
+        "rollout_segments": 53,
+        "dp_cells": 0,
+        "forecast_segments": 96,
+        "screening": 104,
+        "schedule_candidates": 64,
+        "bound_nodes": 6,
+        "path_expanded": 174,
+        "path_generated": 81
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.16752879996784031,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 6,
+        "rollout_segments": 64,
+        "dp_cells": 0,
+        "forecast_segments": 120,
+        "screening": 130,
+        "schedule_candidates": 80,
+        "bound_nodes": 6,
+        "path_expanded": 217,
+        "path_generated": 101
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.20779719995334744,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 7,
+        "rollout_segments": 77,
+        "dp_cells": 0,
+        "forecast_segments": 144,
+        "screening": 156,
+        "schedule_candidates": 96,
+        "bound_nodes": 6,
+        "path_expanded": 264,
+        "path_generated": 123
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.24405739991925657,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 8,
+        "rollout_segments": 90,
+        "dp_cells": 0,
+        "forecast_segments": 168,
+        "screening": 182,
+        "schedule_candidates": 112,
+        "bound_nodes": 6,
+        "path_expanded": 309,
+        "path_generated": 144
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.27210129995364696,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 9,
+        "rollout_segments": 101,
+        "dp_cells": 0,
+        "forecast_segments": 192,
+        "screening": 208,
+        "schedule_candidates": 128,
+        "bound_nodes": 6,
+        "path_expanded": 350,
+        "path_generated": 163
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.3029178000288084,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 10,
+        "rollout_segments": 114,
+        "dp_cells": 0,
+        "forecast_segments": 216,
+        "screening": 234,
+        "schedule_candidates": 143,
+        "bound_nodes": 6,
+        "path_expanded": 390,
+        "path_generated": 182
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.33671429997775704,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 11,
+        "rollout_segments": 127,
+        "dp_cells": 0,
+        "forecast_segments": 240,
+        "screening": 260,
+        "schedule_candidates": 158,
+        "bound_nodes": 6,
+        "path_expanded": 427,
+        "path_generated": 199
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.3739724999759346,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 12,
+        "rollout_segments": 138,
+        "dp_cells": 0,
+        "forecast_segments": 264,
+        "screening": 286,
+        "schedule_candidates": 173,
+        "bound_nodes": 6,
+        "path_expanded": 470,
+        "path_generated": 219
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.4055417999625206,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 13,
+        "rollout_segments": 151,
+        "dp_cells": 0,
+        "forecast_segments": 288,
+        "screening": 312,
+        "schedule_candidates": 188,
+        "bound_nodes": 6,
+        "path_expanded": 509,
+        "path_generated": 237
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "transport",
+      "elapsed": 0.4388032000279054,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 14,
+        "rollout_segments": 164,
+        "dp_cells": 0,
+        "forecast_segments": 312,
+        "screening": 338,
+        "schedule_candidates": 203,
+        "bound_nodes": 6,
+        "path_expanded": 548,
+        "path_generated": 255
+      }
+    },
+    {
+      "time": 0,
+      "call": 1,
+      "operator": "return",
+      "elapsed": 0.4405342999380082,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 14,
+        "rollout_segments": 164,
+        "dp_cells": 0,
+        "forecast_segments": 312,
+        "screening": 338,
+        "schedule_candidates": 203,
+        "bound_nodes": 6,
+        "path_expanded": 548,
+        "path_generated": 255
+      }
+    },
+    {
+      "time": 1,
+      "call": 2,
+      "operator": "fallback",
+      "elapsed": 0.0034183000680059195,
+      "score": 72.28333333333333,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 13
+      }
+    },
+    {
+      "time": 1,
+      "call": 2,
+      "operator": "seed",
+      "elapsed": 0.013240400003269315,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 26,
+        "dp_cells": 0,
+        "forecast_segments": 52,
+        "screening": 14
+      }
+    },
+    {
+      "time": 1,
+      "call": 2,
+      "operator": "transport",
+      "elapsed": 0.023291300050914288,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 39,
+        "dp_cells": 0,
+        "forecast_segments": 104,
+        "screening": 28
+      }
+    },
+    {
+      "time": 1,
+      "call": 2,
+      "operator": "transport",
+      "elapsed": 0.0351655000122264,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 52,
+        "dp_cells": 0,
+        "forecast_segments": 156,
+        "screening": 42
+      }
+    },
+    {
+      "time": 1,
+      "call": 2,
+      "operator": "return",
+      "elapsed": 0.0363841000944376,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 52,
+        "dp_cells": 0,
+        "forecast_segments": 156,
+        "screening": 42
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "fallback",
+      "elapsed": 0.010276700020767748,
+      "score": 72.28333333333333,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 12
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "seed",
+      "elapsed": 0.021208800026215613,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 24,
+        "dp_cells": 0,
+        "forecast_segments": 38,
+        "screening": 18,
+        "schedule_candidates": 3,
+        "bound_nodes": 6,
+        "path_expanded": 8,
+        "path_generated": 4
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "transport",
+      "elapsed": 0.034162200056016445,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 34,
+        "dp_cells": 0,
+        "forecast_segments": 76,
+        "screening": 36,
+        "schedule_candidates": 6,
+        "bound_nodes": 6,
+        "path_expanded": 14,
+        "path_generated": 7
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "transport",
+      "elapsed": 0.04655309999361634,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 46,
+        "dp_cells": 0,
+        "forecast_segments": 114,
+        "screening": 54,
+        "schedule_candidates": 9,
+        "bound_nodes": 6,
+        "path_expanded": 22,
+        "path_generated": 11
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "transport",
+      "elapsed": 0.0548007000470534,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 5,
+        "rollout_segments": 56,
+        "dp_cells": 0,
+        "forecast_segments": 152,
+        "screening": 72,
+        "schedule_candidates": 11,
+        "bound_nodes": 6,
+        "path_expanded": 28,
+        "path_generated": 14
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "transport",
+      "elapsed": 0.06351810006890446,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 6,
+        "rollout_segments": 66,
+        "dp_cells": 0,
+        "forecast_segments": 190,
+        "screening": 90,
+        "schedule_candidates": 13,
+        "bound_nodes": 6,
+        "path_expanded": 34,
+        "path_generated": 17
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "transport",
+      "elapsed": 0.07497960003092885,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 7,
+        "rollout_segments": 78,
+        "dp_cells": 0,
+        "forecast_segments": 228,
+        "screening": 108,
+        "schedule_candidates": 16,
+        "bound_nodes": 6,
+        "path_expanded": 42,
+        "path_generated": 21
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "transport",
+      "elapsed": 0.09381230000872165,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 8,
+        "rollout_segments": 90,
+        "dp_cells": 0,
+        "forecast_segments": 266,
+        "screening": 126,
+        "schedule_candidates": 19,
+        "bound_nodes": 6,
+        "path_expanded": 50,
+        "path_generated": 25
+      }
+    },
+    {
+      "time": 2,
+      "call": 3,
+      "operator": "return",
+      "elapsed": 0.09453050000593066,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 8,
+        "rollout_segments": 90,
+        "dp_cells": 0,
+        "forecast_segments": 266,
+        "screening": 126,
+        "schedule_candidates": 19,
+        "bound_nodes": 6,
+        "path_expanded": 50,
+        "path_generated": 25
+      }
+    },
+    {
+      "time": 3,
+      "call": 4,
+      "operator": "fallback",
+      "elapsed": 0.008284100098535419,
+      "score": 72.28333333333333,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 10
+      }
+    },
+    {
+      "time": 3,
+      "call": 4,
+      "operator": "seed",
+      "elapsed": 0.0190032001119107,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 20,
+        "dp_cells": 0,
+        "forecast_segments": 32,
+        "screening": 18,
+        "schedule_candidates": 3,
+        "bound_nodes": 6,
+        "path_expanded": 10,
+        "path_generated": 5
+      }
+    },
+    {
+      "time": 3,
+      "call": 4,
+      "operator": "transport",
+      "elapsed": 0.031074100057594478,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 30,
+        "dp_cells": 0,
+        "forecast_segments": 64,
+        "screening": 36,
+        "schedule_candidates": 6,
+        "bound_nodes": 6,
+        "path_expanded": 20,
+        "path_generated": 10
+      }
+    },
+    {
+      "time": 3,
+      "call": 4,
+      "operator": "transport",
+      "elapsed": 0.03980900009628385,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 38,
+        "dp_cells": 0,
+        "forecast_segments": 96,
+        "screening": 54,
+        "schedule_candidates": 9,
+        "bound_nodes": 6,
+        "path_expanded": 28,
+        "path_generated": 14
+      }
+    },
+    {
+      "time": 3,
+      "call": 4,
+      "operator": "transport",
+      "elapsed": 0.04787340003531426,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 5,
+        "rollout_segments": 48,
+        "dp_cells": 0,
+        "forecast_segments": 128,
+        "screening": 72,
+        "schedule_candidates": 11,
+        "bound_nodes": 6,
+        "path_expanded": 36,
+        "path_generated": 18
+      }
+    },
+    {
+      "time": 3,
+      "call": 4,
+      "operator": "transport",
+      "elapsed": 0.05490080011077225,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 6,
+        "rollout_segments": 56,
+        "dp_cells": 0,
+        "forecast_segments": 160,
+        "screening": 90,
+        "schedule_candidates": 13,
+        "bound_nodes": 6,
+        "path_expanded": 42,
+        "path_generated": 21
+      }
+    },
+    {
+      "time": 3,
+      "call": 4,
+      "operator": "transport",
+      "elapsed": 0.06298370007425547,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 7,
+        "rollout_segments": 66,
+        "dp_cells": 0,
+        "forecast_segments": 192,
+        "screening": 108,
+        "schedule_candidates": 16,
+        "bound_nodes": 6,
+        "path_expanded": 52,
+        "path_generated": 26
+      }
+    },
+    {
+      "time": 3,
+      "call": 4,
+      "operator": "transport",
+      "elapsed": 0.07363630004692823,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 8,
+        "rollout_segments": 76,
+        "dp_cells": 0,
+        "forecast_segments": 224,
+        "screening": 126,
+        "schedule_candidates": 19,
+        "bound_nodes": 6,
+        "path_expanded": 62,
+        "path_generated": 31
+      }
+    },
+    {
+      "time": 3,
+      "call": 4,
+      "operator": "return",
+      "elapsed": 0.07483440008945763,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 8,
+        "rollout_segments": 76,
+        "dp_cells": 0,
+        "forecast_segments": 224,
+        "screening": 126,
+        "schedule_candidates": 19,
+        "bound_nodes": 6,
+        "path_expanded": 62,
+        "path_generated": 31
+      }
+    },
+    {
+      "time": 4,
+      "call": 5,
+      "operator": "fallback",
+      "elapsed": 0.004128000000491738,
+      "score": 72.28333333333333,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 9
+      }
+    },
+    {
+      "time": 4,
+      "call": 5,
+      "operator": "seed",
+      "elapsed": 0.011441500042565167,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 18,
+        "dp_cells": 0,
+        "forecast_segments": 40,
+        "screening": 12
+      }
+    },
+    {
+      "time": 4,
+      "call": 5,
+      "operator": "transport",
+      "elapsed": 0.0186149999499321,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 27,
+        "dp_cells": 0,
+        "forecast_segments": 80,
+        "screening": 24
+      }
+    },
+    {
+      "time": 4,
+      "call": 5,
+      "operator": "transport",
+      "elapsed": 0.02653709996957332,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 36,
+        "dp_cells": 0,
+        "forecast_segments": 120,
+        "screening": 36
+      }
+    },
+    {
+      "time": 4,
+      "call": 5,
+      "operator": "return",
+      "elapsed": 0.027521600015461445,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 36,
+        "dp_cells": 0,
+        "forecast_segments": 120,
+        "screening": 36
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "fallback",
+      "elapsed": 0.008425700012594461,
+      "score": 72.28333333333333,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 8
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "seed",
+      "elapsed": 0.015982900047674775,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 16,
+        "dp_cells": 0,
+        "forecast_segments": 32,
+        "screening": 14,
+        "schedule_candidates": 1,
+        "bound_nodes": 6,
+        "path_expanded": 4,
+        "path_generated": 2
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "transport",
+      "elapsed": 0.020306300022639334,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 22,
+        "dp_cells": 0,
+        "forecast_segments": 64,
+        "screening": 28,
+        "schedule_candidates": 1,
+        "bound_nodes": 6,
+        "path_expanded": 4,
+        "path_generated": 2
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "transport",
+      "elapsed": 0.026986600016243756,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 30,
+        "dp_cells": 0,
+        "forecast_segments": 96,
+        "screening": 42,
+        "schedule_candidates": 2,
+        "bound_nodes": 6,
+        "path_expanded": 8,
+        "path_generated": 4
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "transport",
+      "elapsed": 0.037253999966196716,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 5,
+        "rollout_segments": 38,
+        "dp_cells": 0,
+        "forecast_segments": 128,
+        "screening": 56,
+        "schedule_candidates": 3,
+        "bound_nodes": 6,
+        "path_expanded": 12,
+        "path_generated": 6
+      }
+    },
+    {
+      "time": 5,
+      "call": 6,
+      "operator": "return",
+      "elapsed": 0.03825810004491359,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 5,
+        "rollout_segments": 38,
+        "dp_cells": 0,
+        "forecast_segments": 128,
+        "screening": 56,
+        "schedule_candidates": 3,
+        "bound_nodes": 6,
+        "path_expanded": 12,
+        "path_generated": 6
+      }
+    },
+    {
+      "time": 6,
+      "call": 7,
+      "operator": "fallback",
+      "elapsed": 0.003618099959567189,
+      "score": 72.28333333333333,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 6
+      }
+    },
+    {
+      "time": 6,
+      "call": 7,
+      "operator": "seed",
+      "elapsed": 0.01298490003682673,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 12,
+        "dp_cells": 0,
+        "forecast_segments": 26,
+        "screening": 14,
+        "schedule_candidates": 1,
+        "bound_nodes": 6,
+        "path_expanded": 4,
+        "path_generated": 2
+      }
+    },
+    {
+      "time": 6,
+      "call": 7,
+      "operator": "transport",
+      "elapsed": 0.016959700034931302,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 16,
+        "dp_cells": 0,
+        "forecast_segments": 52,
+        "screening": 28,
+        "schedule_candidates": 1,
+        "bound_nodes": 6,
+        "path_expanded": 4,
+        "path_generated": 2
+      }
+    },
+    {
+      "time": 6,
+      "call": 7,
+      "operator": "transport",
+      "elapsed": 0.02313840005081147,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 22,
+        "dp_cells": 0,
+        "forecast_segments": 78,
+        "screening": 42,
+        "schedule_candidates": 2,
+        "bound_nodes": 6,
+        "path_expanded": 8,
+        "path_generated": 4
+      }
+    },
+    {
+      "time": 6,
+      "call": 7,
+      "operator": "transport",
+      "elapsed": 0.03117430000565946,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 5,
+        "rollout_segments": 28,
+        "dp_cells": 0,
+        "forecast_segments": 104,
+        "screening": 56,
+        "schedule_candidates": 3,
+        "bound_nodes": 6,
+        "path_expanded": 12,
+        "path_generated": 6
+      }
+    },
+    {
+      "time": 6,
+      "call": 7,
+      "operator": "return",
+      "elapsed": 0.032055099960416555,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 5,
+        "rollout_segments": 28,
+        "dp_cells": 0,
+        "forecast_segments": 104,
+        "screening": 56,
+        "schedule_candidates": 3,
+        "bound_nodes": 6,
+        "path_expanded": 12,
+        "path_generated": 6
+      }
+    },
+    {
+      "time": 7,
+      "call": 8,
+      "operator": "fallback",
+      "elapsed": 0.004047199967317283,
+      "score": 72.28333333333333,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 5
+      }
+    },
+    {
+      "time": 7,
+      "call": 8,
+      "operator": "seed",
+      "elapsed": 0.013570599956437945,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 10,
+        "dp_cells": 0,
+        "forecast_segments": 28,
+        "screening": 4
+      }
+    },
+    {
+      "time": 7,
+      "call": 8,
+      "operator": "transport",
+      "elapsed": 0.01892439997754991,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 15,
+        "dp_cells": 0,
+        "forecast_segments": 56,
+        "screening": 8
+      }
+    },
+    {
+      "time": 7,
+      "call": 8,
+      "operator": "transport",
+      "elapsed": 0.02376769995316863,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 20,
+        "dp_cells": 0,
+        "forecast_segments": 84,
+        "screening": 12
+      }
+    },
+    {
+      "time": 7,
+      "call": 8,
+      "operator": "return",
+      "elapsed": 0.024321699980646372,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 20,
+        "dp_cells": 0,
+        "forecast_segments": 84,
+        "screening": 12
+      }
+    },
+    {
+      "time": 8,
+      "call": 9,
+      "operator": "fallback",
+      "elapsed": 0.0021470999345183372,
+      "score": 72.28333333333333,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 4
+      }
+    },
+    {
+      "time": 8,
+      "call": 9,
+      "operator": "seed",
+      "elapsed": 0.006790400017052889,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 8,
+        "dp_cells": 0,
+        "forecast_segments": 26,
+        "screening": 4
+      }
+    },
+    {
+      "time": 8,
+      "call": 9,
+      "operator": "transport",
+      "elapsed": 0.010470799985341728,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 12,
+        "dp_cells": 0,
+        "forecast_segments": 52,
+        "screening": 8
+      }
+    },
+    {
+      "time": 8,
+      "call": 9,
+      "operator": "transport",
+      "elapsed": 0.014167999965138733,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 16,
+        "dp_cells": 0,
+        "forecast_segments": 78,
+        "screening": 12
+      }
+    },
+    {
+      "time": 8,
+      "call": 9,
+      "operator": "return",
+      "elapsed": 0.01468109991401434,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 16,
+        "dp_cells": 0,
+        "forecast_segments": 78,
+        "screening": 12
+      }
+    },
+    {
+      "time": 9,
+      "call": 10,
+      "operator": "fallback",
+      "elapsed": 0.0021514000836759806,
+      "score": 72.28333333333333,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 3
+      }
+    },
+    {
+      "time": 9,
+      "call": 10,
+      "operator": "seed",
+      "elapsed": 0.0073469000635668635,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 6,
+        "dp_cells": 0,
+        "forecast_segments": 24,
+        "screening": 4
+      }
+    },
+    {
+      "time": 9,
+      "call": 10,
+      "operator": "transport",
+      "elapsed": 0.011051899986341596,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 9,
+        "dp_cells": 0,
+        "forecast_segments": 48,
+        "screening": 8
+      }
+    },
+    {
+      "time": 9,
+      "call": 10,
+      "operator": "transport",
+      "elapsed": 0.0148265000898391,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 12,
+        "dp_cells": 0,
+        "forecast_segments": 72,
+        "screening": 12
+      }
+    },
+    {
+      "time": 9,
+      "call": 10,
+      "operator": "return",
+      "elapsed": 0.015369200031273067,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 12,
+        "dp_cells": 0,
+        "forecast_segments": 72,
+        "screening": 12
+      }
+    },
+    {
+      "time": 10,
+      "call": 11,
+      "operator": "fallback",
+      "elapsed": 0.002086800057440996,
+      "score": 72.28333333333333,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 3
+      }
+    },
+    {
+      "time": 10,
+      "call": 11,
+      "operator": "seed",
+      "elapsed": 0.006161199999041855,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 6,
+        "dp_cells": 0,
+        "forecast_segments": 24,
+        "screening": 4
+      }
+    },
+    {
+      "time": 10,
+      "call": 11,
+      "operator": "transport",
+      "elapsed": 0.0098869000794366,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 9,
+        "dp_cells": 0,
+        "forecast_segments": 48,
+        "screening": 8
+      }
+    },
+    {
+      "time": 10,
+      "call": 11,
+      "operator": "transport",
+      "elapsed": 0.013471500016748905,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 12,
+        "dp_cells": 0,
+        "forecast_segments": 72,
+        "screening": 12
+      }
+    },
+    {
+      "time": 10,
+      "call": 11,
+      "operator": "return",
+      "elapsed": 0.013955300091765821,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 12,
+        "dp_cells": 0,
+        "forecast_segments": 72,
+        "screening": 12
+      }
+    },
+    {
+      "time": 11,
+      "call": 12,
+      "operator": "fallback",
+      "elapsed": 0.002046799985691905,
+      "score": 72.28333333333333,
+      "accepted": true,
+      "work": {
+        "evaluations": 1,
+        "rollout_segments": 3
+      }
+    },
+    {
+      "time": 11,
+      "call": 12,
+      "operator": "seed",
+      "elapsed": 0.006123099941760302,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 2,
+        "rollout_segments": 6,
+        "dp_cells": 0,
+        "forecast_segments": 24,
+        "screening": 4
+      }
+    },
+    {
+      "time": 11,
+      "call": 12,
+      "operator": "transport",
+      "elapsed": 0.009678400005213916,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 3,
+        "rollout_segments": 9,
+        "dp_cells": 0,
+        "forecast_segments": 48,
+        "screening": 8
+      }
+    },
+    {
+      "time": 11,
+      "call": 12,
+      "operator": "transport",
+      "elapsed": 0.013404799974523485,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 12,
+        "dp_cells": 0,
+        "forecast_segments": 72,
+        "screening": 12
+      }
+    },
+    {
+      "time": 11,
+      "call": 12,
+      "operator": "return",
+      "elapsed": 0.014200499979779124,
+      "score": 72.28333333333333,
+      "accepted": false,
+      "work": {
+        "evaluations": 4,
+        "rollout_segments": 12,
+        "dp_cells": 0,
+        "forecast_segments": 72,
+        "screening": 12
+      }
+    }
+  ],
+  "uncertainty_statistics": {
+    "route_trials": 10,
+    "route_failures": 0,
+    "spacecraft_trials": 10,
+    "spacecraft_failures": 0,
+    "traversals": 10
+  },
+  "control_statistics": {
+    "work_evaluations": 68,
+    "work_rollout_segments": 556,
+    "work_dp_cells": 0,
+    "work_forecast_segments": 1688,
+    "work_screening": 840,
+    "work_schedule_candidates": 247,
+    "work_bound_nodes": 30,
+    "work_path_expanded": 684,
+    "work_path_generated": 323
+  },
+  "control_trace": [],
+  "runtime_statistics": {
+    "elapsed_seconds": 2.1254893000004813,
+    "memory_limit_bytes": 536870912,
+    "time_limit_seconds": 30.0,
+    "observed_simulation_time": 12,
+    "worker_peak_resident_bytes": 28418048,
+    "requested_horizon": 12
+  }
+}

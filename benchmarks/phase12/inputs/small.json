@@ -1,0 +1,31 @@
+{
+  "manifest": {
+    "generator_version": 1,
+    "config": {
+      "planets": 100,
+      "routes": 500,
+      "missions": 50,
+      "ships": 16,
+      "events": 24,
+      "facilities": 16,
+      "seed": 1201,
+      "topology": "connected",
+      "shortages": false,
+      "tight_deadlines": false,
+      "event_seed": 2201
+    },
+    "files": {
+      "initial.json": {
+        "sha256": "9a975e582c7b755701df015d29dd34a6e56c771b53aa545af795e4a0dbabcef1",
+        "bytes": 247461
+      },
+      "events.private.jsonl": {
+        "sha256": "59d4e92e9a630292e2c7f8b9c836d6c6088e897b9ef3440481062692fd2abee8",
+        "bytes": 8119
+      }
+    }
+  },
+  "generation_seconds": 0.1739778999472037,
+  "generator_process_peak_bytes": 29691904,
+  "generator_source": "772612256de87d5e84dc2a543a996abf614780fb6848d0e134abd5fe06c745f9"
+}

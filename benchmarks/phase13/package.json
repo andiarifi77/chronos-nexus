@@ -1,0 +1,142 @@
+{
+  "source": {
+    "sha256": "a57eea670ff4d1f14d2aecffe9b6eabf67b074daee8c9bc7f4968681055722c8",
+    "files": {
+      "chronos_nexus/__init__.py": "acea79f87d45046881a385fe3bc7ef3ae870761394d7421051a6abbe6450794b",
+      "chronos_nexus/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+      "chronos_nexus/_worker.py": "957876a9fb245222ea02bc66d44a318f14a1e1fdbafc4494674550dd512e4e12",
+      "chronos_nexus/accounting.py": "5d52710b3da3b301132396ad45349541f26e9007f8c714349c1d07b8e06a11e3",
+      "chronos_nexus/allocation.py": "e3aff31932b305d84936e2d447bc6f0146b4060f0eb679cf8c122d7271961ebb",
+      "chronos_nexus/bounded.py": "ba2b8622be3ec7618b1855c25d0a24382ab32b862dae5cb6eefc74110c160fcc",
+      "chronos_nexus/cli.py": "0895bf3a28a529de90cbecc6d0e2f9c273f136226b7918b8e1acfda4c182e003",
+      "chronos_nexus/construction.py": "47b2dc212a92fdf99f99531b24ff4bb9759479f513ea47a9369573633c2af971",
+      "chronos_nexus/control.py": "902997389ba69103379fbc829c8f864bc1ed0e92dc1ef7b133c313ffa6de4459",
+      "chronos_nexus/datasets.py": "35ea1e9670823e9886e8af3bc536b3a8fbda72308fc672007223fd969011a840",
+      "chronos_nexus/dependencies.py": "181f3921f982fc4c96c9b1eeaa57a5fa04a693dcad31b13f2c91bb57be7315fe",
+      "chronos_nexus/flow.py": "c93a6a1a39d742e5124c41d1c5ca7a8bf553ab415656958c335b4c14eca4efde",
+      "chronos_nexus/graph.py": "662be7dab7205b7f024cdd792ac61f9b2e02d9b9849bafd32441a6d391f2ddb7",
+      "chronos_nexus/horizon.py": "b78e727fbc853b27877e33f9d9c0ecae09997e989b54aa024497b9aef2d61797",
+      "chronos_nexus/hybrid.py": "5dafd41fc93f2ea3a73d1d73adc9a23391a16f3c8063e2098a28fe0f96631d3b",
+      "chronos_nexus/infrastructure.py": "e74341a93d919f9ad6de48cfb6499c7f56a1b815deafe25452633731f8cab43c",
+      "chronos_nexus/io.py": "cf626a84ad6683f4ed6730be9d9ae93b626afdd5a336e7358228e2f31a87f2d8",
+      "chronos_nexus/knapsack.py": "1d3f773631eb1b364a2246bae955ccd9eb90267c0be044ed2e12049734615d2a",
+      "chronos_nexus/models.py": "2b07ac5c76f4f7e73ab4a2e07e395668717cf2edb59011204345bfe8221badda",
+      "chronos_nexus/output.py": "9f0d022a588fa9a6d77a1108d0857404e5df3cdf20fb1f787ae6ce8da2b5fb84",
+      "chronos_nexus/path_reuse.py": "b4f7c1536b411ed04872df1936757802edfb691621cf039bf1cedc699386853c",
+      "chronos_nexus/planning.py": "c9cff474458a6b21bacfc46f76134a1a5e11700b72150c845f4cbb813b69d20a",
+      "chronos_nexus/prediction.py": "cc4a3d7d8e2b5efdd4c8f807b0c6fc888d2e4e64861f99fecd688a7a1e1fb869",
+      "chronos_nexus/process_limits.py": "4ede9d94687e074a50b1e2bd9bf126d776b9cb2faeba1eb086bf956332e317c3",
+      "chronos_nexus/replanning.py": "f2fca70cc0efaabf144f5246c3abebdeed27aa5bbbe2c46ab61bec239f60760e",
+      "chronos_nexus/reservations.py": "d8868a47ded5dbed038d68db67552e8c3c147764152e2c7eb83093717493f8bd",
+      "chronos_nexus/retained_validation.py": "467aa81adcf22334abc179ad05bffc763e9fd2fb5d29fe96b6e779c07ea8d8ec",
+      "chronos_nexus/routing.py": "ad73f82c71b351be1f160f26d61bde1fb03a1e68c0f9d2620e9e63aff89e90df",
+      "chronos_nexus/runner.py": "6982078c28e6a2fa950a01034a3b5312e33033e901c90a050b0eb09cddc747e3",
+      "chronos_nexus/runtime.py": "4d75474ad59e47e40f260be280f882ea090f53aa8843e25f49eee7f2b3d9a248",
+      "chronos_nexus/scenario.py": "6e0764335e7b10efa388803d3b4cbc1fba43c9a1889d3e2eaa6a61c05bd5a197",
+      "chronos_nexus/schedule_execution.py": "b69afe26b4dab4082df0d02c3c964fecd495402f2ffb287f5ecdaf875341c746",
+      "chronos_nexus/schedule_reference.py": "762997c10a3aa3f80c06fb21800841895dd2eb38638613c3d6a037c649d34202",
+      "chronos_nexus/schedule_validation.py": "73080ea45e3a6a6a70f37a0e2b00b8ff65010da8718038c7eee72bcda82ed25c",
+      "chronos_nexus/scheduling.py": "ec2c0ed338f318edf5b33527fc825ad2336a7ba12ab5c7ab56a9396d0c66e10f",
+      "chronos_nexus/search_budget.py": "a307c2abd86645b6f1f56a2dd87c5c34b23ac76e5182384d20c0904d7d7fcd72",
+      "chronos_nexus/simulation.py": "3a125e878f4048cab506b0bd1dafd86b4e7284d4f9e6b725ea212a8b863efcdf",
+      "chronos_nexus/simulation_metrics.py": "23edf25419e3b01621c453a30edfd34869bffc249eecb2588f7892a7fd2e7ed2",
+      "chronos_nexus/supervisor.py": "c3b63c87dfd4e42fc637de02cdf07468be463a83a01cf0034e62f23512b5b461",
+      "chronos_nexus/uncertainty.py": "948cf284c033fbabb7163dc74fb0701115cd29a1c3f0d5881f8d244897f10fcf",
+      "chronos_nexus/validation.py": "e115985772967696479d6df977d607fbe667642f12c58e93cf2a1f729a24f56b"
+    }
+  },
+  "build_packages": {
+    "packaging": "26.3",
+    "pip": "25.3",
+    "setuptools": "84.2.1",
+    "wheel": "0.48.0"
+  },
+  "sdist_inspection": "sdist-inspection.json",
+  "artifact_hashes": {
+    "chronos_nexus-0.3.0-py3-none-any.whl": {
+      "sha256": "8aef7c6b62c33c62978904fb2f19d1d07d3259e9f17c02041ef873f94a07de7b",
+      "bytes": 193006
+    },
+    "chronos_nexus-0.3.0.tar.gz": {
+      "sha256": "67eff0c5b2e848f4d97b1459f34154a8ff2e41617a6e3f572372822e538e0fde",
+      "bytes": 3387508
+    }
+  },
+  "core_identical_to_installed_full_test_wheel": true,
+  "readme_metadata_matches": true,
+  "metadata_comparison": "UTF-8 decoded with CRLF/LF normalization; email default payload decoding was unsuitable for unlabelled UTF-8 body.",
+  "source_wheel_built_from_extracted_sdist": true,
+  "offline_reinstall_log": "install-source-wheel.txt",
+  "smoke": [
+    {
+      "command": [
+        "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase13\\runtime-env\\Scripts\\python.exe",
+        "-I",
+        "-m",
+        "chronos_nexus",
+        "--version"
+      ],
+      "cwd": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase13\\checks",
+      "exit_code": 0,
+      "stdout": "0.3.0\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase13\\runtime-env\\Scripts\\python.exe",
+        "-I",
+        "-m",
+        "chronos_nexus",
+        "simulate",
+        "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase13\\checks\\examples\\minimal.json",
+        "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\benchmarks\\phase13\\source-wheel-smoke.json",
+        "--scheduler",
+        "adaptive",
+        "--horizon",
+        "60",
+        "--run-seconds",
+        "20",
+        "--planning-seconds",
+        "1"
+      ],
+      "cwd": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase13\\checks",
+      "exit_code": 0,
+      "stdout": "Simulation completed: score=74.821; output=C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\benchmarks\\phase13\\source-wheel-smoke.json; controls=C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\benchmarks\\phase13\\source-wheel-smoke.json.control.json\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase13\\runtime-env\\Scripts\\python.exe",
+        "-I",
+        "-m",
+        "chronos_nexus",
+        "validate",
+        "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\benchmarks\\phase13\\source-wheel-smoke.json",
+        "--kind",
+        "result"
+      ],
+      "cwd": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase13\\checks",
+      "exit_code": 0,
+      "stdout": "Valid result: C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\benchmarks\\phase13\\source-wheel-smoke.json\n",
+      "stderr": ""
+    }
+  ],
+  "commands": [
+    {
+      "cwd": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA",
+      "command": [
+        "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase13\\build-env\\Scripts\\python.exe",
+        "-c",
+        "from setuptools.build_meta import build_sdist; print(build_sdist('datasets/phase13/dist'))"
+      ]
+    },
+    {
+      "cwd": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase13\\source\\chronos_nexus-0.3.0",
+      "command": [
+        "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase13\\build-env\\Scripts\\python.exe",
+        "-c",
+        "from setuptools.build_meta import build_wheel; print(build_wheel('C:/Users/andia/Documents/ChatGPT/DAA/datasets/phase13/source-wheels'))"
+      ]
+    }
+  ]
+}

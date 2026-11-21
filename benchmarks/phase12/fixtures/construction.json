@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "planet_count": 1,
+  "route_count": 4,
+  "configuration": {
+    "score_scales": {
+      "cost": 1000,
+      "waste": 1000,
+      "risk": 1000,
+      "energy": 1000,
+      "economy": 100,
+      "science": 100,
+      "resource_units": {
+        "food": 1,
+        "fuel": 1
+      },
+      "economic_weights": {
+        "food": 1
+      },
+      "fuel_credit_price": 1
+    },
+    "construction_budget": 1000,
+    "horizon": 10,
+    "planning_horizon": 10,
+    "budget": {
+      "planning_seconds": 10,
+      "run_seconds": 120,
+      "memory_bytes": 536870912,
+      "output_reserve_fraction": 0.1
+    },
+    "mortality_per_day": 0,
+    "refueling_minutes": 1,
+    "loading_minutes": 1
+  },
+  "resources": [
+    {
+      "id": "food",
+      "unit": "unit",
+      "cargo_volume": 1,
+      "importance": 1,
+      "essential": true
+    },
+    {
+      "id": "fuel",
+      "unit": "unit",
+      "cargo_volume": 1,
+      "importance": 1,
+      "essential": false
+    }
+  ],
+  "locations": [
+    {
+      "id": "a",
+      "kind": "planet",
+      "coordinates": [
+        0,
+        0,
+        0
+      ],
+      "population": 100,
+      "resources": {
+        "food": {
+          "stock": 10,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 1,
+      "strategic_importance": 1,
+      "refueling": true,
+      "startup_bundle": {}
+    },
+    {
+      "id": "b",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    },
+    {
+      "id": "c",
+      "kind": "colony",
+      "coordinates": [
+        1,
+        0,
+        0
+      ],
+      "population": 50,
+      "resources": {
+        "food": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        },
+        "fuel": {
+          "stock": 100,
+          "capacity": 1000,
+          "production": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "consumption": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "available": true
+        }
+      },
+      "technology": 1,
+      "defense": 0,
+      "strategic_importance": 1,
+      "refueling": false,
+      "startup_bundle": {}
+    }
+  ],
+  "routes": [
+    {
+      "id": "ab",
+      "origin": "a",
+      "destination": "b",
+      "distance": 1,
+      "travel_time": 1,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "ba",
+      "origin": "b",
+      "destination": "a",
+      "distance": 1,
+      "travel_time": 1,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "ac",
+      "origin": "a",
+      "destination": "c",
+      "distance": 5,
+      "travel_time": 5,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    },
+    {
+      "id": "ca",
+      "origin": "c",
+      "destination": "a",
+      "distance": 5,
+      "travel_time": 5,
+      "fuel": 0,
+      "risk": 0,
+      "capacity": 100,
+      "reliability": 1,
+      "available": true,
+      "wormhole": false,
+      "reverse_id": null,
+      "travel_distribution": []
+    }
+  ],
+  "spacecraft": [
+    {
+      "id": "s",
+      "location": "a",
+      "cargo_capacity": 10,
+      "fuel_capacity": 0,
+      "speed": 1,
+      "current_fuel": 0,
+      "availability_time": 0,
+      "reliability": 1,
+      "operating_cost": 1,
+      "capabilities": [],
+      "cargo": {}
+    }
+  ],
+  "fleets": [],
+  "missions": [
+    {
+      "id": "urgent",
+      "origin": "a",
+      "destination": "b",
+      "cargo_type": "food",
+      "cargo_amount": 10,
+      "deadline": 6,
+      "priority": 5,
+      "importance": 1,
+      "required_capabilities": [],
+      "release_time": 0
+    }
+  ],
+  "infrastructure": [
+    {
+      "id": "lab",
+      "location": "a",
+      "kind": "research_station",
+      "construction_cost": 3,
+      "construction_time": 2,
+      "production_delta": {},
+      "consumption_delta": {},
+      "population_impact": 0,
+      "strategic_value": 1000,
+      "technology_delta": 1,
+      "defense_delta": 0,
+      "enables_refueling": false,
+      "materials": {
+        "food": 10
+      }
+    }
+  ],
+  "events": []
+}

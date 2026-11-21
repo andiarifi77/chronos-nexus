@@ -93,7 +93,7 @@ class Construction(Model):
 class InfrastructureDecision(Model):
     generated_at: Count
     horizon_end: Count
-    algorithm: Literal["dp", "greedy"]
+    algorithm: Literal["dp", "greedy", "hybrid"]
     exact: bool
     selected: tuple[ID, ...]
     cost: Count
@@ -204,6 +204,33 @@ class Plan(Model):
 
 
 @dataclass(frozen=True, slots=True)
+class HybridTrace(Model):
+    time: Count
+    call: Count
+    operator: ID
+    elapsed: Nonnegative
+    score: float
+    accepted: bool
+    work: dict[ID, Count]
+
+
+@dataclass(frozen=True, slots=True)
+class ControlDecision(Model):
+    time: Count
+    algorithm: Literal["hold", "fast", "greedy", "hybrid"]
+    reason: str
+    allowance_seconds: Nonnegative
+    size: Count
+    urgency: Count
+    uncertainty: Nonnegative
+    memory_headroom: Nonnegative
+    target_quality: float
+    estimated_quality: float | None
+    elapsed_seconds: Nonnegative
+    work: dict[ID, Count]
+
+
+@dataclass(frozen=True, slots=True)
 class Result(Model):
     schema_version: Literal[1]
     status: Literal["planned", "completed", "resource_limit", "infeasible"]
@@ -217,6 +244,13 @@ class Result(Model):
     allocation_statistics: dict[ID, Count] = field(default_factory=dict)
     scheduling_statistics: dict[ID, Count] = field(default_factory=dict)
     infrastructure_statistics: dict[ID, Count] = field(default_factory=dict)
+    replanning_statistics: dict[ID, Count] = field(default_factory=dict)
+    hybrid_statistics: dict[ID, Count] = field(default_factory=dict)
+    hybrid_trace: tuple[HybridTrace, ...] = ()
+    uncertainty_statistics: dict[ID, Count] = field(default_factory=dict)
+    control_statistics: dict[ID, Count] = field(default_factory=dict)
+    control_trace: tuple[ControlDecision, ...] = ()
+    runtime_statistics: dict[ID, Nonnegative] = field(default_factory=dict)
 
     def _validate(self):
         check(self.statistics.keys() == METRIC_NAMES, "statistics must contain exactly all 19 metrics")

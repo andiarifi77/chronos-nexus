@@ -1,0 +1,35 @@
+{
+  "rows": [
+    {
+      "policy": "baseline",
+      "value": 5,
+      "seconds": 0.021727000013925135,
+      "states": 5
+    },
+    {
+      "policy": "no_local",
+      "value": 5,
+      "seconds": 0.03500889998394996,
+      "states": 1
+    },
+    {
+      "policy": "pipeline",
+      "value": 6,
+      "seconds": 0.02994930010754615,
+      "states": 13
+    },
+    {
+      "policy": "hybrid",
+      "value": 6,
+      "seconds": 0.0794792000669986,
+      "states": 20
+    },
+    {
+      "policy": "exact",
+      "value": 6.0,
+      "seconds": 0.09293859999161214,
+      "states": 2674,
+      "complete": true
+    }
+  ]
+}

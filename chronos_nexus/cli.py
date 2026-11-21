@@ -14,6 +14,8 @@ from .validation import ValidationError
 
 
 def main(argv=None):
+    from time import perf_counter
+    entered = perf_counter()
     parser = argparse.ArgumentParser(prog="chronos-nexus")
     parser.add_argument("--version", action="version", version=__version__)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -28,8 +30,21 @@ def main(argv=None):
     run.add_argument("--allocation", choices=("flow", "off"), default="flow")
     run.add_argument("--planning-horizon", type=int, help="bounded prediction/replanning horizon in minutes")
     run.add_argument("--reserve-minutes", type=int, default=60)
-    run.add_argument("--scheduler",choices=("greedy","baseline"),default="greedy")
+    run.add_argument("--scheduler",choices=("greedy","baseline","hybrid","adaptive"),default="greedy")
+    run.add_argument("--control-mode",choices=("adaptive","fixed"),default="adaptive")
+    run.add_argument("--fixed-algorithm",choices=("fast","greedy","hybrid"),default="greedy")
+    run.add_argument("--target-quality",type=float,default=75)
+    run.add_argument("--planner-seed",type=int,default=0)
+    run.add_argument("--uncertainty",choices=("aware","off"),help="adaptive defaults to aware; existing planners default to off")
+    run.add_argument("--limits",choices=("process","cooperative"),default="process")
+    run.add_argument("--run-seconds",type=float,help="whole-run ceiling including input and output; default 120")
+    run.add_argument("--planning-seconds",type=float)
+    run.add_argument("--memory-mib",type=float,help="whole-run memory ceiling; default 512 MiB")
+    run.add_argument("--hybrid-trials",type=int,default=24)
+    run.add_argument("--hybrid-ablation",choices=("none","prediction","reduction","joint","repair_order","adaptive"),default="none")
     run.add_argument("--local-trials",type=int,default=12)
+    run.add_argument("--replanning",choices=("incremental","full"),default="incremental")
+    run.add_argument("--path-reuse",choices=("off","bounds"),default="off")
     run.add_argument("--infrastructure",choices=("auto","dp","greedy","id","off"),default="auto",
                      help="exact independent DP or bounded interacting heuristic; id preserves historical baseline")
     route = sub.add_parser("route",help="query nominal constrained routes in initial state")
@@ -47,6 +62,7 @@ def main(argv=None):
     generator.add_argument("output")
     generator.add_argument("--size", choices=("small", "medium", "large", "extreme"), default="small")
     generator.add_argument("--seed", type=int, default=0)
+    generator.add_argument("--event-seed",type=int,help="independent exogenous-event generation seed")
     generator.add_argument("--topology", choices=("connected", "disconnected", "bottleneck"), default="connected")
     generator.add_argument("--shortages", action="store_true")
     generator.add_argument("--tight-deadlines", action="store_true")
@@ -82,42 +98,16 @@ def main(argv=None):
                               "solutions":[s.as_dict() for s in result.solutions],"statistics":asdict(result.stats)},indent=2))
             return 0
         if args.command == "simulate":
-            from dataclasses import replace
-            from .datasets import load_initial, read_private_events
-            from .simulation import Simulator
-            bundle = Path(args.input).is_dir()
-            scenario = load_initial(args.input) if bundle else load(args.input)
-            if args.horizon is not None:
-                scenario = replace(scenario, configuration=replace(scenario.configuration, horizon=args.horizon))
-            simulator = Simulator(scenario, private_events=read_private_events(args.input) if bundle else None,
-                                  outcome_seed=args.outcome_seed)
-            from .planning import BaselinePlanner
-            from .allocation import AllocationPolicy
-            from .infrastructure import InfrastructurePolicy
-            infrastructure = InfrastructurePolicy(method=args.infrastructure)
-            policy = AllocationPolicy(horizon=args.planning_horizon if args.planning_horizon is not None
-                                      else scenario.configuration.planning_horizon,
-                                      reserve_minutes=args.reserve_minutes)
-            if args.planning_horizon is not None:
-                simulator.config = replace(simulator.config, planning_horizon=args.planning_horizon)
-            if args.scheduler=="greedy":
-                from .scheduling import GreedyScheduler, SchedulingLimits
-                planner = GreedyScheduler(allocation=args.allocation=="flow",allocation_policy=policy,
-                                          limits=SchedulingLimits(local_trials=args.local_trials),
-                                          infrastructure_policy=infrastructure)
-            else:
-                planner = BaselinePlanner(routing=args.routing,allocation=args.allocation=="flow",allocation_policy=policy,
-                                          infrastructure_policy=infrastructure)
-            result = simulator.run(planner)
-            save(result, args.output)
-            print(f"Simulation complete: score={result.civilization_score:.3f}; "
-                  f"completed={result.statistics['completed_missions'].value}; output={args.output}")
-            return 0
+            from .supervisor import run as controlled_run
+            report = controlled_run(vars(args),start=entered)
+            score = "unavailable" if report["score"] is None else f"{report['score']:.3f}"
+            print(f"Simulation {report['status']}: score={score}; output={args.output}; controls={args.output}.control.json")
+            return 0 if report["status"]=="completed" else 3
         if args.command == "generate":
             from .datasets import DatasetConfig, generate
             manifest = generate(args.output, DatasetConfig.preset(args.size, seed=args.seed,
                                 topology=args.topology, shortages=args.shortages,
-                                tight_deadlines=args.tight_deadlines))
+                                tight_deadlines=args.tight_deadlines,event_seed=args.event_seed))
             print(json.dumps(manifest, indent=2))
             return 0
         model = Result if getattr(args, "kind", "scenario") == "result" else Scenario

@@ -1,0 +1,16 @@
+{
+  "result_files_validated": 155,
+  "missing_results": [
+    "scales\\small-baseline-2-optimized\\result.json"
+  ],
+  "metric_keys_checked": 19,
+  "source_hash_counts": {
+    "f7e715ccf1ad503a99c1d42486cfbd770ed368fd4265b38742c1609c6f7af713": 146,
+    "772612256de87d5e84dc2a543a996abf614780fb6848d0e134abd5fe06c745f9": 10
+  },
+  "input_hashes_verified": true,
+  "rejected_plan_diagnostics": [],
+  "all_twelve_event_runs": 15,
+  "hybrid_trace_monotonic": true,
+  "note": "Schema/hash/trace audit; simulator checks exact conservation internally at consistent boundaries. Missing result belongs to the retained Windows checkpoint publication error."
+}

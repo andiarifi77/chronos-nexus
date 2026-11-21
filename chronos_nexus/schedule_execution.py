@@ -7,7 +7,8 @@ from math import ceil
 
 from .output import RefuelingRecord, Replanning
 from .prediction import DeliveryPromise
-from .schedule_validation import cancellation_closure, job_assignments
+from .schedule_validation import job_assignments
+from .validation import check
 
 
 @dataclass
@@ -48,10 +49,22 @@ class ScheduleExecution:
 
     def promises(self):
         output = []
-        jobs = [(j,False) for j,_ in self.pending.values()]+[(r.job,r.loaded) for r in self.active.values()]
-        for job,loaded in jobs:
+        jobs = [(j,False,None) for j,_ in self.pending.values()]+[(r.job,r.loaded,r) for r in self.active.values()]
+        for job,loaded,runtime in jobs:
             load = next(s for s in job.steps if s.kind=="load")
-            eta = job.end if job.end>=self.sim.time and not set(job.spacecraft_ids)&self.sim.disabled else None
+            live = set(job.spacecraft_ids)-self.sim.destroyed
+            known = job.end>=self.sim.time and not live&self.sim.disabled
+            if runtime is not None:
+                step = job.steps[runtime.index]
+                known &= self.sim.time<step.end if runtime.in_step else self.sim.time<=step.start
+                future = job.steps[runtime.index+int(runtime.in_step):]
+                for step in future:
+                    if step.kind=="travel": known &= self.sim.routes[step.route_id].available
+                    elif step.kind=="refuel": known &= self.sim.sites[step.location].stock["fuel"].available
+                    else:
+                        known &= all(self.sim.sites[step.location].stock[self.sim.missions[m].cargo_type].available
+                                     for m,s in job.cargo_assignments.items() if s in live)
+            eta = job.end if known else None
             for mid,sid in job.cargo_assignments.items():
                 if sid in self.sim.destroyed: continue
                 m = self.sim.missions[mid]
@@ -71,15 +84,20 @@ class ScheduleExecution:
             self.sim.history.extend(job_assignments(job,self.sim.missions))
             self.sim._push(job.start,5,job.id,"job_start",(job.id,self.serial))
         self.sim.reservations.entries.extend(validation.reservations)
+        for job in plan.jobs: self.sim.repair.track_job(job)
 
     def invalidate(self, roots, reason, repaired=()):
         if not roots: return
-        removed = cancellation_closure(tuple(j for j,_ in self.pending.values()),roots)
+        check(len(set(roots))==len(roots) and set(roots)<=self.pending.keys(), "only unstarted jobs can be replaced")
+        closure = self.sim.repair.index.descendants(tuple(("job",j) for j in roots))
+        removed = {jid for kind,jid in closure if kind=="job" and jid in self.pending}
+        self.sim.repair.statistics["invalidated_jobs"] += len(removed)
         invalidated = []
+        self.sim.reservations.entries = [r for r in self.sim.reservations.entries if r.owner not in removed]
         for jid in sorted(removed):
             job,_ = self.pending.pop(jid)
             self.holds.pop(jid,None)
-            self.sim.reservations.release(jid)
+            self.sim.repair.remove("job",jid)
             for mid in job.cargo_assignments:
                 invalidated.append(mid)
                 if self.sim.status[mid] not in ("failed","cancelled"):
@@ -92,11 +110,11 @@ class ScheduleExecution:
                                               tuple(invalidated),retained,repaired,reason))
 
     def descendants(self, jid, reason):
-        roots = tuple(j.id for j,_ in self.pending.values() if jid in j.predecessors)
+        roots = tuple(sorted(j for kind,j in self.sim.repair.index.children.get(("job",jid),()) if kind=="job" and j in self.pending))
         self.invalidate(roots,reason)
 
     def cancel_mission(self, mid, reason):
-        roots = tuple(j.id for j,_ in self.pending.values() if mid in j.cargo_assignments)
+        roots = tuple(sorted(j for kind,j in self.sim.repair.index.affected((("mission",mid),)) if kind=="job" and j in self.pending))
         if not roots: return False
         self.invalidate(roots,reason)
         return True
@@ -161,17 +179,9 @@ class ScheduleExecution:
                 sim.ships[sid] = replace(ship,current_fuel=ship.current_fuel-edge.fuel)
                 sim.fuel_burned += edge.fuel
                 sim.ledger.add("consumed","fuel",edge.fuel)
-                multiplier = F(1)
-                if edge.travel_distribution:
-                    u,total = sim._rng.random(),0
-                    for outcome in edge.travel_distribution:
-                        total += float(outcome.probability.fraction)
-                        if u<total:
-                            multiplier = outcome.multiplier.fraction
-                            break
-                travel = max(1,ceil(F(edge.travel_time)*multiplier/speed))
-                if sim._rng.random() >= edge.reliability*ship.reliability:
-                    sim._destroy(sid,"scheduled transit failure")
+                travel, alive, reason = sim._outcomes.traversal(edge,ship,speed)
+                if not alive:
+                    sim._destroy(sid,reason)
                 else: durations.append(travel)
             if not durations:
                 self.finish(runtime)
@@ -215,6 +225,8 @@ class ScheduleExecution:
         runtime.remaining = runtime.total = duration
         runtime.token += 1
         sim._push(sim.time+duration,1,job.id,"job_done",(job.id,runtime.generation,runtime.token))
+        if step.end>sim.time:
+            sim._push(step.end,1,job.id,"nominal_job",(job.id,runtime.generation,runtime.index))
 
     def complete_step(self,payload):
         jid,generation,token = payload
@@ -226,12 +238,15 @@ class ScheduleExecution:
         r.edge,r.in_step = None,False
         r.index += 1
         if r.index==len(r.job.steps): self.finish(r)
+        else: self.sim.repair.track_job(r.job,r.index)
 
     def finish(self,r):
         sim,job = self.sim,r.job
+        if job.id not in self.active: return
         self.active.pop(job.id,None)
         self.holds.pop(job.id,None)
         sim.reservations.release(job.id)
+        sim.repair.remove("job",job.id)
         for mid,sid in job.cargo_assignments.items():
             if sid in sim.destroyed: continue
             m,ship = sim.missions[mid],sim.ships[sid]
@@ -249,9 +264,13 @@ class ScheduleExecution:
                     sim.status[mid] = "completed" if sim.time<=m.deadline and accepted==m.cargo_amount else "failed"
                 sim.reasons[mid] = "delivered" if sim.status[mid]=="completed" else "late or insufficient accepted delivery"
                 sim.audit.append((sim.time,"delivery",mid,accepted))
+                sim.repair.note(f"delivery:{mid}:{sim.time}","delivery",
+                                (("inventory",(m.destination,m.cargo_type)),),opportunity=True,global_opportunity=True)
             else:
                 sim.status[mid],sim.reasons[mid] = "failed","preparation failed before loading"
         for sid in self.members(r): sim.ships[sid] = replace(sim.ships[sid],availability_time=sim.time)
+        sim.repair.note(f"available:{job.id}:{sim.time}","ship_available",
+                        tuple(("ship",s) for s in job.spacecraft_ids),opportunity=True)
         if sim.time>job.end: self.descendants(job.id,"predecessor completed late")
 
     def integrate(self,elapsed):
@@ -277,12 +296,41 @@ class ScheduleExecution:
                 r.token += 1
                 self.sim._push(self.sim.time+r.remaining,1,r.job.id,"job_done",(r.job.id,r.generation,r.token))
 
-    def destroyed(self,sid):
-        self.invalidate(tuple(j.id for j,_ in self.pending.values() if sid in j.spacecraft_ids),"member destroyed")
-        for r in self.active.values():
+    def destroyed(self,sid,old_ship):
+        roots = tuple(sorted(j for kind,j in self.sim.repair.index.affected((("ship",sid),)) if kind=="job" and j in self.pending))
+        self.invalidate(roots,"member destroyed")
+        for r in list(self.active.values()):
+            if sid not in r.job.spacecraft_ids: continue
+            # Release only the lost member's not-yet-consumed stock promises.
+            for n,step in enumerate(r.job.steps[r.index:],r.index):
+                if n==r.index and r.in_step: continue
+                withdrawals = []
+                if step.kind=="refuel" and sid in step.fuel:
+                    withdrawals.append((step.location,"fuel",step.fuel[sid],step.start))
+                elif step.kind=="load":
+                    withdrawals.extend((step.location,self.sim.missions[m].cargo_type,
+                                        self.sim.missions[m].cargo_amount,step.start)
+                                       for m,s in r.job.cargo_assignments.items() if s==sid)
+                for row in withdrawals:
+                    if row in self.holds.get(r.job.id,[]): self.holds[r.job.id].remove(row)
+            load = next(s for s in r.job.steps if s.kind=="load")
+            volume = sum(self.sim.resources[k].cargo_volume*q for k,q in old_ship.cargo.items())
+            extra = 0 if r.loaded else sum(self.sim.resources[self.sim.missions[m].cargo_type].cargo_volume
+                                           *self.sim.missions[m].cargo_amount for m,s in r.job.cargo_assignments.items() if s==sid)
+            entries = []
+            for row in self.sim.reservations.entries:
+                if row.owner==r.job.id:
+                    remaining = row.volume-max(1,volume+(extra if row.start>=load.end else 0))
+                    if remaining>0: entries.append(replace(row,volume=remaining))
+                else: entries.append(row)
+            self.sim.reservations.entries = entries
             for mid,member in r.job.cargo_assignments.items():
                 if member==sid:
                     self.sim.status[mid],self.sim.reasons[mid] = "failed","spacecraft destroyed"
+            if not self.members(r):
+                self.finish(r)
+                continue
+            self.sim.repair.track_job(r.job,r.index)
             if sid in r.job.spacecraft_ids and r.in_step and not set(self.members(r))&self.sim.disabled:
                 r.token += 1
                 self.sim._push(self.sim.time+r.remaining,1,r.job.id,"job_done",(r.job.id,r.generation,r.token))

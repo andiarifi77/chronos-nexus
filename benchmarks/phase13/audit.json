@@ -1,0 +1,429 @@
+{
+  "hardware": {
+    "recorded_utc": "2026-11-21T22:52:56.937328+00:00",
+    "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+    "implementation": "CPython",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "machine": "AMD64",
+    "processor": "AMD Ryzen 3 7320U with Radeon Graphics",
+    "logical_processors": 8,
+    "python_hash_seed": 0,
+    "available_disk_bytes": 317984968704,
+    "benchmark_parallelism": 1,
+    "power_mode": "not controlled",
+    "thermal_state": "not controlled",
+    "physical_memory_bytes": 6255276032,
+    "available_memory_bytes": 807055360,
+    "physical_cores": null,
+    "physical_cores_source": "optional separately recorded hardware query"
+  },
+  "source": {
+    "sha256": "a57eea670ff4d1f14d2aecffe9b6eabf67b074daee8c9bc7f4968681055722c8",
+    "files": {
+      "chronos_nexus/__init__.py": "acea79f87d45046881a385fe3bc7ef3ae870761394d7421051a6abbe6450794b",
+      "chronos_nexus/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+      "chronos_nexus/_worker.py": "957876a9fb245222ea02bc66d44a318f14a1e1fdbafc4494674550dd512e4e12",
+      "chronos_nexus/accounting.py": "5d52710b3da3b301132396ad45349541f26e9007f8c714349c1d07b8e06a11e3",
+      "chronos_nexus/allocation.py": "e3aff31932b305d84936e2d447bc6f0146b4060f0eb679cf8c122d7271961ebb",
+      "chronos_nexus/bounded.py": "ba2b8622be3ec7618b1855c25d0a24382ab32b862dae5cb6eefc74110c160fcc",
+      "chronos_nexus/cli.py": "0895bf3a28a529de90cbecc6d0e2f9c273f136226b7918b8e1acfda4c182e003",
+      "chronos_nexus/construction.py": "47b2dc212a92fdf99f99531b24ff4bb9759479f513ea47a9369573633c2af971",
+      "chronos_nexus/control.py": "902997389ba69103379fbc829c8f864bc1ed0e92dc1ef7b133c313ffa6de4459",
+      "chronos_nexus/datasets.py": "35ea1e9670823e9886e8af3bc536b3a8fbda72308fc672007223fd969011a840",
+      "chronos_nexus/dependencies.py": "181f3921f982fc4c96c9b1eeaa57a5fa04a693dcad31b13f2c91bb57be7315fe",
+      "chronos_nexus/flow.py": "c93a6a1a39d742e5124c41d1c5ca7a8bf553ab415656958c335b4c14eca4efde",
+      "chronos_nexus/graph.py": "662be7dab7205b7f024cdd792ac61f9b2e02d9b9849bafd32441a6d391f2ddb7",
+      "chronos_nexus/horizon.py": "b78e727fbc853b27877e33f9d9c0ecae09997e989b54aa024497b9aef2d61797",
+      "chronos_nexus/hybrid.py": "5dafd41fc93f2ea3a73d1d73adc9a23391a16f3c8063e2098a28fe0f96631d3b",
+      "chronos_nexus/infrastructure.py": "e74341a93d919f9ad6de48cfb6499c7f56a1b815deafe25452633731f8cab43c",
+      "chronos_nexus/io.py": "cf626a84ad6683f4ed6730be9d9ae93b626afdd5a336e7358228e2f31a87f2d8",
+      "chronos_nexus/knapsack.py": "1d3f773631eb1b364a2246bae955ccd9eb90267c0be044ed2e12049734615d2a",
+      "chronos_nexus/models.py": "2b07ac5c76f4f7e73ab4a2e07e395668717cf2edb59011204345bfe8221badda",
+      "chronos_nexus/output.py": "9f0d022a588fa9a6d77a1108d0857404e5df3cdf20fb1f787ae6ce8da2b5fb84",
+      "chronos_nexus/path_reuse.py": "b4f7c1536b411ed04872df1936757802edfb691621cf039bf1cedc699386853c",
+      "chronos_nexus/planning.py": "c9cff474458a6b21bacfc46f76134a1a5e11700b72150c845f4cbb813b69d20a",
+      "chronos_nexus/prediction.py": "cc4a3d7d8e2b5efdd4c8f807b0c6fc888d2e4e64861f99fecd688a7a1e1fb869",
+      "chronos_nexus/process_limits.py": "4ede9d94687e074a50b1e2bd9bf126d776b9cb2faeba1eb086bf956332e317c3",
+      "chronos_nexus/replanning.py": "f2fca70cc0efaabf144f5246c3abebdeed27aa5bbbe2c46ab61bec239f60760e",
+      "chronos_nexus/reservations.py": "d8868a47ded5dbed038d68db67552e8c3c147764152e2c7eb83093717493f8bd",
+      "chronos_nexus/retained_validation.py": "467aa81adcf22334abc179ad05bffc763e9fd2fb5d29fe96b6e779c07ea8d8ec",
+      "chronos_nexus/routing.py": "ad73f82c71b351be1f160f26d61bde1fb03a1e68c0f9d2620e9e63aff89e90df",
+      "chronos_nexus/runner.py": "6982078c28e6a2fa950a01034a3b5312e33033e901c90a050b0eb09cddc747e3",
+      "chronos_nexus/runtime.py": "4d75474ad59e47e40f260be280f882ea090f53aa8843e25f49eee7f2b3d9a248",
+      "chronos_nexus/scenario.py": "6e0764335e7b10efa388803d3b4cbc1fba43c9a1889d3e2eaa6a61c05bd5a197",
+      "chronos_nexus/schedule_execution.py": "b69afe26b4dab4082df0d02c3c964fecd495402f2ffb287f5ecdaf875341c746",
+      "chronos_nexus/schedule_reference.py": "762997c10a3aa3f80c06fb21800841895dd2eb38638613c3d6a037c649d34202",
+      "chronos_nexus/schedule_validation.py": "73080ea45e3a6a6a70f37a0e2b00b8ff65010da8718038c7eee72bcda82ed25c",
+      "chronos_nexus/scheduling.py": "ec2c0ed338f318edf5b33527fc825ad2336a7ba12ab5c7ab56a9396d0c66e10f",
+      "chronos_nexus/search_budget.py": "a307c2abd86645b6f1f56a2dd87c5c34b23ac76e5182384d20c0904d7d7fcd72",
+      "chronos_nexus/simulation.py": "3a125e878f4048cab506b0bd1dafd86b4e7284d4f9e6b725ea212a8b863efcdf",
+      "chronos_nexus/simulation_metrics.py": "23edf25419e3b01621c453a30edfd34869bffc249eecb2588f7892a7fd2e7ed2",
+      "chronos_nexus/supervisor.py": "c3b63c87dfd4e42fc637de02cdf07468be463a83a01cf0034e62f23512b5b461",
+      "chronos_nexus/uncertainty.py": "948cf284c033fbabb7163dc74fb0701115cd29a1c3f0d5881f8d244897f10fcf",
+      "chronos_nexus/validation.py": "e115985772967696479d6df977d607fbe667642f12c58e93cf2a1f729a24f56b"
+    }
+  },
+  "installed_source_matches": true,
+  "historical_source_verified": "f7e715ccf1ad503a99c1d42486cfbd770ed368fd4265b38742c1609c6f7af713",
+  "tests": {
+    "workspace-tests.txt": {
+      "tests": 311,
+      "seconds": 33.896,
+      "sha256": "70659422ad725bc563d14d5802681f68bbdd8974b0becff35d7c42a9b24b2f83"
+    },
+    "installed-tests.txt": {
+      "tests": 311,
+      "seconds": 42.129,
+      "sha256": "1f77fa55642610990bb97f1a755c9fa747c1184639657bdcfb986f9b103f33c7"
+    }
+  },
+  "checks": [
+    {
+      "command": [
+        "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+        "-m",
+        "compileall",
+        "-q",
+        "chronos_nexus",
+        "benchmarks",
+        "tests"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "warning: in the working copy of 'chronos_nexus/__init__.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'chronos_nexus/accounting.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'chronos_nexus/allocation.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'chronos_nexus/cli.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'chronos_nexus/datasets.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'chronos_nexus/flow.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'chronos_nexus/infrastructure.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'chronos_nexus/io.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'chronos_nexus/knapsack.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'chronos_nexus/output.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'chronos_nexus/planning.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'chronos_nexus/prediction.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'chronos_nexus/schedule_execution.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'chronos_nexus/scheduling.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'chronos_nexus/simulation.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'chronos_nexus/simulation_metrics.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'chronos_nexus/validation.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'pyproject.toml', LF will be replaced by CRLF the next time Git touches it\n"
+    }
+  ],
+  "readme_links_checked": 108,
+  "readme_sha256": "212219932b46b3a183125c9c9bfbeef4224a57ddf38a867d9f3be7ac028f66cd",
+  "current_distinct_cli_checks": 29,
+  "current_distinct_passes": 29,
+  "recorded_attempts": 32,
+  "expected_attempts": 31,
+  "failed_attempts": [
+    {
+      "command": [
+        "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase13\\runtime-env\\Scripts\\python.exe",
+        "-I",
+        "-m",
+        "chronos_nexus",
+        "simulate",
+        "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase13\\inputs\\disconnected",
+        "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\benchmarks\\phase13\\disconnected-hybrid\\result.json",
+        "--scheduler",
+        "hybrid",
+        "--horizon",
+        "180",
+        "--planning-horizon",
+        "120",
+        "--run-seconds",
+        "30",
+        "--planning-seconds",
+        "0.5",
+        "--memory-mib",
+        "512",
+        "--outcome-seed",
+        "33002",
+        "--planner-seed",
+        "43002"
+      ],
+      "cwd": "C:\\Users\\andia\\Documents\\ChatGPT\\DAA\\datasets\\phase13\\checks",
+      "exit_code": 124,
+      "expected": [
+        0,
+        3
+      ],
+      "passed": false,
+      "process_seconds": 855.9417557000415,
+      "source_sha256": "a57eea670ff4d1f14d2aecffe9b6eabf67b074daee8c9bc7f4968681055722c8",
+      "status": "resource_limit",
+      "statistics": {
+        "states_explored": {
+          "value": 0,
+          "unit": "states",
+          "reason": ""
+        },
+        "completed_missions": {
+          "value": 0,
+          "unit": "missions",
+          "reason": ""
+        },
+        "resources_delivered": {
+          "value": {
+            "food": 0.0,
+            "water": 0.0,
+            "energy": 0.0,
+            "fuel": 0.0,
+            "medicine": 0.0,
+            "rare_minerals": 0.0,
+            "construction_materials": 0.0
+          },
+          "unit": "resource_units",
+          "reason": ""
+        },
+        "civilization_score": {
+          "value": 75.0,
+          "unit": "points",
+          "reason": ""
+        },
+        "average_replanning_seconds": {
+          "value": null,
+          "unit": "not_measured",
+          "reason": "not collected for this run"
+        },
+        "resource_waste": {
+          "value": {
+            "food": 0.0,
+            "water": 0.0,
+            "energy": 0.0,
+            "fuel": 0.0,
+            "medicine": 0.0,
+            "rare_minerals": 0.0,
+            "construction_materials": 0.0
+          },
+          "unit": "resource_units",
+          "reason": ""
+        },
+        "fuel_consumed": {
+          "value": 0,
+          "unit": "fuel_units",
+          "reason": ""
+        },
+        "total_risk": {
+          "value": 0.0,
+          "unit": "risk_ship_minutes",
+          "reason": ""
+        },
+        "candidate_solutions_evaluated": {
+          "value": 0,
+          "unit": "candidates",
+          "reason": ""
+        },
+        "search_space_reduction_percent": {
+          "value": null,
+          "unit": "percent",
+          "reason": "requires a paired search on the same observation with matching limits"
+        },
+        "transportation_cost": {
+          "value": 0.0,
+          "unit": "credits",
+          "reason": ""
+        },
+        "graph_nodes_explored": {
+          "value": 0,
+          "unit": "forward_and_heuristic_node_expansions",
+          "reason": ""
+        },
+        "failed_missions": {
+          "value": 0,
+          "unit": "missions",
+          "reason": ""
+        },
+        "population_survival_rate": {
+          "value": 1.0,
+          "unit": "fraction",
+          "reason": ""
+        },
+        "dynamic_events_handled": {
+          "value": 0,
+          "unit": "external_events",
+          "reason": ""
+        },
+        "execution_seconds": {
+          "value": 1.453857299988158,
+          "unit": "simulation_seconds",
+          "reason": ""
+        },
+        "peak_memory_bytes": {
+          "value": 26923008,
+          "unit": "process_peak_resident_bytes",
+          "reason": ""
+        },
+        "distance_travelled": {
+          "value": 0.0,
+          "unit": "distance_units",
+          "reason": ""
+        },
+        "resource_shortages": {
+          "value": {
+            "food": 0.0,
+            "water": 0.0,
+            "energy": 0.0,
+            "fuel": 0.0,
+            "medicine": 0.0,
+            "rare_minerals": 0.0,
+            "construction_materials": 0.0
+          },
+          "unit": "resource_units",
+          "reason": ""
+        }
+      },
+      "score_components": {
+        "survival": 1.0,
+        "resource_security": 1.0,
+        "economy": 0.0,
+        "science": 0.0,
+        "expansion": 0.0,
+        "mission_success": 1.0,
+        "mission_failure": 0.0,
+        "quality": 0.75,
+        "admitted_population": 5992,
+        "deaths": 0,
+        "final_population": 5992,
+        "construction_spent": 0,
+        "construction_remaining": 1200,
+        "completed_facilities": 0,
+        "final_strategic_importance": 40,
+        "local_evaluation_utility": 74.80256768070007
+      },
+      "diagnostics": [
+        "Allocation is a priority-ordered, single-resource static flow relaxation; unmet demand includes requests without spacecraft assignments. Forecast rows are snapshots, not additive.",
+        "Hybrid/control acceptance uses a public nominal rollout with an optional reliability penalty, not expected nonlinear stochastic utility. Cooperative search budgets are not hard whole-run limits; trace score is not final realized score.",
+        "Validated checkpoint through minute 0; simulation did not certify the remaining horizon."
+      ],
+      "runtime": {
+        "elapsed_seconds": 1.4568156000459567,
+        "memory_limit_bytes": 536870912,
+        "time_limit_seconds": 30.0,
+        "observed_simulation_time": 0,
+        "worker_peak_resident_bytes": 26927104,
+        "requested_horizon": 180
+      },
+      "control": {
+        "mode": "process",
+        "time_limit_seconds": 30.0,
+        "memory_limit_bytes": 536870912,
+        "scope": "CLI entry through result publication; child startup, input and output included",
+        "outcome_stream_version": 2,
+        "outcome_seed": 33002,
+        "planner_seed": 43002,
+        "peak_worker_tree_commit_bytes": 20496384,
+        "kernel_memory_limit": "Windows job committed bytes",
+        "hard_worker_termination": true,
+        "validated_checkpoint": true,
+        "status": "resource_limit",
+        "reason": "independent wall-time watchdog",
+        "elapsed_seconds": 851.1936203000369,
+        "sampled_peak_tree_resident_bytes": 67829760,
+        "time_budget_met": false,
+        "sampled_resident_budget_met": true,
+        "output_bytes": 7965,
+        "score": null,
+        "local_evaluation_utility": null
+      }
+    }
+  ],
+  "results": [
+    {
+      "path": "benchmarks\\phase13\\archive\\20261121T224323163500Z-disconnected\\disconnected-adaptive\\result.json",
+      "sha256": "7dd2f4728a643883b466d2c45a63a778f1329dd1fed075151783cfa56234dbe2",
+      "status": "completed"
+    },
+    {
+      "path": "benchmarks\\phase13\\archive\\20261121T224323163500Z-disconnected\\disconnected-greedy\\result.json",
+      "sha256": "7bbc745b7db905de16e60cd3dee804cbcc8cc64e00c6a84cce17832bb0a97bcb",
+      "status": "completed"
+    },
+    {
+      "path": "benchmarks\\phase13\\archive\\20261121T224323163500Z-disconnected\\disconnected-hybrid\\result.json",
+      "sha256": "f1f084a007d5c31d0eadf98065a59bc7981a3eb829e976b498011701d9993e79",
+      "status": "resource_limit"
+    },
+    {
+      "path": "benchmarks\\phase13\\bottleneck-adaptive\\result.json",
+      "sha256": "6b7d5fe17b8c537c0ef407d4b11c16fa070e2982dceb4581b852d23ed3f61256",
+      "status": "completed"
+    },
+    {
+      "path": "benchmarks\\phase13\\bottleneck-greedy\\result.json",
+      "sha256": "fa7a8388be416e6a3d4a89537b17685f5c8d90e86092964f053649af9de165c4",
+      "status": "completed"
+    },
+    {
+      "path": "benchmarks\\phase13\\bottleneck-hybrid\\result.json",
+      "sha256": "5f472aaeb8b44e863b69081c769e4c67939f7628f41e5e9f50251b3bfe275eb5",
+      "status": "completed"
+    },
+    {
+      "path": "benchmarks\\phase13\\connected-adaptive\\result.json",
+      "sha256": "263af7216bc48556c513b00af18b8b4cb3a5ea812202fe168bcc7a5423ad653a",
+      "status": "completed"
+    },
+    {
+      "path": "benchmarks\\phase13\\connected-greedy\\result.json",
+      "sha256": "1b7331d4b777fd769ecf64a98fb372497f4dce5a607fd08b748aea2c7ba6bf8d",
+      "status": "completed"
+    },
+    {
+      "path": "benchmarks\\phase13\\connected-hybrid\\result.json",
+      "sha256": "c1f7038dc59bf82f05fd8fa3b54a553101d863a3170b1cc2b2a8abc01c16b285",
+      "status": "completed"
+    },
+    {
+      "path": "benchmarks\\phase13\\disconnected-adaptive\\result.json",
+      "sha256": "968bddf031d69d6f52ff5df9d70240c02f265782ede122159e44c2747ebb5b94",
+      "status": "completed"
+    },
+    {
+      "path": "benchmarks\\phase13\\disconnected-greedy\\result.json",
+      "sha256": "37322f958384814a32309f1f79281f8561af227ea7e229a70b8d46b4deb0b129",
+      "status": "completed"
+    },
+    {
+      "path": "benchmarks\\phase13\\disconnected-hybrid\\result.json",
+      "sha256": "ab98c6813da87cce1ce3d89cc635ccb87a805abd6ed492107f92e8e96686686c",
+      "status": "completed"
+    },
+    {
+      "path": "benchmarks\\phase13\\minimal-adaptive-cooperative\\result.json",
+      "sha256": "9156a6922fc9c12f4be56765f595044e372aaa43af791ef0702312979a3a9a2f",
+      "status": "completed"
+    },
+    {
+      "path": "benchmarks\\phase13\\minimal-adaptive-process\\result.json",
+      "sha256": "9a6849da1eecbe5ff136efc5ac8b41de29d730709fef98f2c9bc131b1d52146e",
+      "status": "completed"
+    },
+    {
+      "path": "benchmarks\\phase13\\minimal-baseline-process\\result.json",
+      "sha256": "b482f6c811927d3f4c0e9149036d6d9c00e5bd940e8055f176a24c25c5b64499",
+      "status": "completed"
+    },
+    {
+      "path": "benchmarks\\phase13\\minimal-greedy-process\\result.json",
+      "sha256": "eefbfe0ac468be2f821e4e0f71666a74533f17a3bb67d05c88a61cfc6a839b4e",
+      "status": "completed"
+    },
+    {
+      "path": "benchmarks\\phase13\\minimal-hybrid-process\\result.json",
+      "sha256": "ddc0a5215a79a18df75742470caab558b71e47dbe15b80b5711422c643c33484",
+      "status": "completed"
+    },
+    {
+      "path": "benchmarks\\phase13\\parent-memory-limit\\result.json",
+      "sha256": "ea58647fd98f4cc8ad22a7a2caed4a8a23d2406efa4c3d08a1eda8c731d3773e",
+      "status": "resource_limit"
+    },
+    {
+      "path": "benchmarks\\phase13\\raw-input-limit\\result.json",
+      "sha256": "52cea8a382e070295a97309143a63d9fa474a45679b1d7cc43e8b12bf56763dc",
+      "status": "resource_limit"
+    },
+    {
+      "path": "benchmarks\\phase13\\startup-time-limit\\result.json",
+      "sha256": "5fa11068dd52a3260be5fac798827cddfcb10dab5c42313fad3db560a9c5ed86",
+      "status": "resource_limit"
+    }
+  ],
+  "packaging_receipt": "Distribution hashes are recorded separately after packaging in package.json to avoid self-referential archive hashes."
+}

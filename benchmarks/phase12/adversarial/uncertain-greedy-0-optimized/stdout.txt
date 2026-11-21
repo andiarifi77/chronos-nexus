@@ -1,0 +1,1 @@
+Simulation completed: score=59.945; output=C:\Users\andia\Documents\ChatGPT\DAA\benchmarks\phase12\adversarial\uncertain-greedy-0-optimized\result.json; controls=C:\Users\andia\Documents\ChatGPT\DAA\benchmarks\phase12\adversarial\uncertain-greedy-0-optimized\result.json.control.json
