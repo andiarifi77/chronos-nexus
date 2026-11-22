@@ -57,6 +57,49 @@ class AdaptivePlanner:
 
     def bind_run(self, guard): self.guard = guard
 
+    def use_region(self, site_count, budget):
+        if self.policy.mode != "adaptive" or site_count < 64 or self.infrastructure_policy.method == "dp":
+            return False
+        self._regional_budget = budget
+        return True
+
+    def _regional(self, o):
+        from .planning import Proposal
+        from .output import Plan
+        from .infrastructure import select_infrastructure
+        config = self._regional_budget
+        allowance = min(self.guard.remaining(), config.planning_seconds)
+        budget = SearchBudget(allowance * .9, HybridPolicy().work_limits(), config.memory_bytes,
+                              clock=self.clock, memory=self.memory)
+        incumbent = Proposal(Plan(o.version, o.time))
+        up = UncertaintyPolicy() if self.policy.uncertainty else None
+        planner = self._planner("fast", up)
+        if planner.infrastructure_policy.method == "auto":
+            planner.infrastructure_policy = replace(planner.infrastructure_policy, method="greedy")
+        try:
+            with budget.activate():
+                # Finish a cheap construction incumbent before the transport search.
+                if o.infrastructure and planner.infrastructure_policy.method == "greedy":
+                    items, decision, stats = select_infrastructure(o, planner.infrastructure_policy)
+                    seed = Proposal(replace(incumbent.plan, construction=items, infrastructure_decisions=(decision,)))
+                    validate_schedule(o, seed)
+                    incumbent = seed
+                    self.infrastructure_statistics.update(stats)
+                candidate = planner(o)
+                validate_schedule(o, candidate)
+                incumbent = candidate
+        except SearchStopped:
+            self.control_statistics["budget_stops"] += 1
+        except ValidationError:
+            self.control_statistics["invalid_trials"] += 1
+        finally:
+            self._merge(planner)
+        self.control_statistics["calls"] += 1
+        self.control_statistics["selected_fast"] += 1
+        for name, count in budget.used.items():
+            self.control_statistics["work_"+name] += count
+        return incumbent
+
     def _features(self, o):
         rows = predict(o,min(o.planning_horizon,self.allocation_policy.horizon),reserve_minutes=self.allocation_policy.reserve_minutes)
         imminent = sum(p.unmet>0 and (p.exhaustion is None or p.exhaustion-o.time <= 60) for p in rows)
@@ -116,6 +159,8 @@ class AdaptivePlanner:
         self.states += planner.states; self.graph_nodes += planner.graph_nodes; self.candidates += planner.candidates
 
     def __call__(self, o):
+        if o.scoring is None and hasattr(self, "_regional_budget"):
+            return self._regional(o)
         self.control_statistics["calls"] += 1
         check(o.scoring is not None,"adaptive control requires a public scoring snapshot")
         start, config = self.clock(), o.scoring.configuration

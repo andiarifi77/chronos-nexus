@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-11-22T13:17:29.324589+00:00",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "C:\\Users\\andia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+  "implementation": "CPython",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "machine": "AMD64",
+  "processor": "AMD Ryzen 3 7320U with Radeon Graphics",
+  "logical_processors": 8,
+  "python_hash_seed": 0,
+  "available_disk_bytes": 319514030080,
+  "benchmark_parallelism": 1,
+  "power_mode": "not controlled",
+  "thermal_state": "not controlled",
+  "physical_memory_bytes": 6255276032,
+  "available_memory_bytes": 653156352,
+  "physical_cores": null,
+  "physical_cores_source": "optional separately recorded hardware query"
+}

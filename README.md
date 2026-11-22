@@ -2,7 +2,7 @@
 
 Python design and analysis of algorithms project for autonomous interstellar civilization planning.
 
-**Status: Phase 13 final submission audit, version 0.3.0.** The package includes simulation, constrained routing, shortage prediction/allocation, spacecraft scheduling, infrastructure selection, dependency-directed repair, the reviewed Predictive Budgeted Repair hybrid, independent uncertainty streams, reliability-aware scheduling, and budget-aware algorithm selection with process containment. Reproducible experiments cover all four required scales, restricted exact references and adversarial comparisons. Medium/large completion and extreme memory targets remain unmet, as documented below. Independent integer-budget infrastructure uses exact DP; interacting construction, scheduling and joint repair use bounded heuristics. This README is the technical report; the final audit states the evidence and remaining submission gaps.
+**Submission version 0.3.1.** Chronos Nexus integrates constrained routing, shortage prediction and allocation, spacecraft scheduling, infrastructure selection, dependency-directed repair, the Predictive Budgeted Repair hybrid, and reliability-aware adaptive planning. Independent integer-budget construction has an exact dynamic program. Interacting construction and scheduling use bounded heuristics. The [scale follow-up](#submission-scale-follow-up) reports the current implementation on the four professor datasets. The Phase 12 comparisons and Phase 13 installation audit below retain the measurements for their original revisions.
 
 ## Run the code
 
@@ -1282,9 +1282,40 @@ The harness refuses to overwrite an existing per-case record; retain the supplie
 
 The source, tests, executable CLI, report, raw experiments, graphs and reproduction commands form a reviewable submission. The implementation integrates more than three algorithmic techniques, states exact subproblem guarantees, preserves execution feasibility through independent checks, and presents a specified original hybrid with measured successes and failures. The final corrections improve input handling, normalized scoring and checkpoint resilience without changing the approved domain mechanics or tuning away failed comparisons.
 
-**Remaining gaps are material:** medium/large runs do not complete the evaluation horizon, the actual extreme attempt exhausts the 512-MiB limit before validating a world, and small-scale runs can spend their allowance with little useful work. Input parsing/snapshots/replay/history remain input-wide; candidate limits do not solve this. Pruning and path reuse show no measured benefit in their stated experiments, and PBR/adaptive selection have no universal quality or speed guarantee. A7 assumes independent per-traversal failures and declared discrete travel laws; it does not model unknown correlated hazards. Unknown recovery times can leave active operations waiting indefinitely under the approved semantics.
+In the archived runs, medium and large stopped early, extreme exhausted the memory limit during loading, and small-scale decisions delivered little useful work. The follow-up below revisits those measurements. The original pruning and path-reuse comparisons showed no measured benefit under their stated conditions. A7 assumes independent per-traversal failures and declared discrete travel laws. Unknown recovery times can leave active operations waiting indefinitely.
 
-Only Windows 11 / CPython 3.14.3 has clean-install verification here; POSIX containment and other declared Python versions remain unverified. An OS watchdog cannot promise an arbitrary end-to-end deadline under host suspension/starvation or blocking output, and persistent storage failures remain possible. The professor's official hidden input interface, score coefficients and final competition procedure were not supplied, so conformance to those unknown rules cannot be certified. The project is ready for academic review **with these disclosed gaps**, not a claim that every competition-scale performance target has been achieved.
+The original 0.3.0 clean-install audit ran on Windows 11 with CPython 3.14.3. Host suspension, blocking output, and persistent storage failures can still prevent timely publication. The professor has yet to supply a hidden evaluation interface or official scoring coefficients. The reported scores use the published local scoring model.
+
+### Submission scale follow-up
+
+Version 0.3.1 reads large scenario arrays incrementally and validates each decoded field and each cross-record reference. Above 64 MiB, the adaptive CLI stores routes in fixed-width rows with an outgoing adjacency index when the input permits it. Reciprocal arcs, travel distributions and numeric exceptions retain their validated model records. The common normalized route layout has a specialized reader. Other layouts use the regular schema decoder. Private discoveries use a separate validation map until their event time.
+
+At 64 or more starting locations the adaptive controller chooses a fixed neighborhood from initially visible ships, facilities and outgoing routes. It admits at most seven sites, 32 routes, four independently usable spacecraft and eight facilities. It prefers a site with an independent ship and a construction opportunity, ranks neighboring sites by the same rule, and fills remaining project coverage when possible. The scheduler validates a construction incumbent before searching for executable transport. Explicit exact-DP requests retain the full candidate universe. Restricted actions can miss remote emergencies, coordinated fleets and globally valuable work. Unserved missions still expire and contribute to the global score.
+
+The simulator advances admitted sites at each event. Elsewhere it integrates to the event minute before changing population, rates or resource availability, and settles all sites before global observation, conservation checks and result publication. With constant population, cumulative unmet demand follows from stock exhaustion and the time integral of the largest essential shortage fraction. If a death changes demand, the integrator returns to the coupled boundary calculation. This preserves whole-galaxy accounting while reducing repeated site scans. Graph storage grows as O(V + E), with additional space for exceptional rows. Outside-region settlement takes O(R log R) per site for a fixed-population interval with R resource types, plus the cost of any death-boundary integration. Input validation, checkpoints and the final list of mission outcomes still scale with the full input.
+
+These six sequential attempts use the Phase 12 worlds and private event streams (seeds 1201 and 2201), outcome seed 3201, planner seed 4201, a 360-minute horizon, a 120-minute forecast and 512 MiB. The 30-second series allows 0.25 seconds per planning call. The 120-second series allows 10 seconds per call. Wall time starts before launching the CLI and includes startup, raw input, simulation and output. Resident memory is the supervisor's peak sampled process-tree total. The Windows worker also has a kernel commitment limit. Dataset generation, independent result validation and archiving take place outside this timing boundary. The OS file cache and machine load were uncontrolled. Each row is one attempt. [Hardware and interpreter](benchmarks/scale-followup/hardware.json) · [runtime source hashes](benchmarks/scale-followup/source.json).
+
+| Input and budget | Verified minute | Wall seconds | Peak MiB | Completed / failed missions | Delivered units | Facilities completed | Score |
+|---|---:|---:|---:|---:|---|---:|---:|
+| [Small, 30 s](benchmarks/scale-followup/small-30.json) | 360 | 3.51 | 59.20 | 1 / 7 | 26 construction materials | 2 | 47.296 |
+| [Medium, 30 s](benchmarks/scale-followup/medium-30.json) | 360 | 8.27 | 79.84 | 1 / 21 | 15 water | 2 | 47.387 |
+| [Large, 30 s](benchmarks/scale-followup/large-30.json) | 360 | 21.88 | 148.67 | 1 / 122 | 95 construction materials | 3 | 47.345 |
+| [Extreme, 30 s](benchmarks/scale-followup/extreme-30.json) | — | 30.39 | 290.48 | — | — | — | — |
+| [Small, 120 s](benchmarks/scale-followup/small-120.json) | 360 | 2.56 | 59.17 | 1 / 7 | 26 construction materials | 2 | 47.296 |
+| [Extreme, 120 s](benchmarks/scale-followup/extreme-120.json) | 360 | 88.21 | 449.07 | 1 / 1,151 | 82 energy | 1 | 47.354 |
+
+The extreme world contained 100,000 planets, one million routes and 50,000 initial missions. The 120-second attempt processed all 71 external events due within the horizon, passed conservation, and published a validated result. The 30-second watchdog stopped the worker before a world checkpoint was available. Each completed run used six initial sites for planning and the full world for scoring. Completing one mission per run shows that transport executes at each scale. The failed missions and unserved demand also show the quality cost of this reduction. One seed provides no estimate of performance across hidden galaxies. The [raw archives](benchmarks/scale-followup) contain the complete result, control sidecar, stdout and stderr for each attempt, including the deadline failure.
+
+To repeat the scale measurements from the repository root, use a fresh output directory. The generator command below supplies the same public and private seeds used in the saved manifests. The harness verifies their hashes before launching each process.
+
+```sh
+python -m chronos_nexus generate datasets/phase12/small --size small --seed 1201 --event-seed 2201
+python -m chronos_nexus generate datasets/phase12/medium --size medium --seed 1201 --event-seed 2201
+python -m chronos_nexus generate datasets/phase12/large --size large --seed 1201 --event-seed 2201
+python -m chronos_nexus generate datasets/phase12/extreme --size extreme --seed 1201 --event-seed 2201
+python -m benchmarks.scale_followup --output datasets/repeated-scale-audit
+```
 
 ### Sources and attribution
 

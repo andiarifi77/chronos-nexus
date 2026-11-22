@@ -17,8 +17,8 @@ def unique(records, name):
     return result
 
 
-def validate_route_pairs(routes):
-    for route in routes.values():
+def validate_route_pairs(routes, additions=None):
+    for route in routes.values() if additions is None else additions:
         if route.reverse_id is not None:
             reverse = routes.get(route.reverse_id)
             check(reverse is not None and reverse.id != route.id,
@@ -44,14 +44,20 @@ class Scenario(Model):
     events: tuple[Event, ...]
 
     def _validate(self):
+        self.validate_references(self.events)
+
+    def validate_references(self, events):
         resources = unique(self.resources, "resource")
         locations = unique(self.locations, "location")
-        routes = unique(self.routes, "route")
+        from collections import ChainMap
+        from .packed_routes import PackedRoutes
+        compact = isinstance(self.routes, PackedRoutes)
+        routes = self.routes if compact else unique(self.routes, "route")
         ships = unique(self.spacecraft, "spacecraft")
         missions = unique(self.missions, "mission")
         unique(self.fleets, "fleet")
         unique(self.infrastructure, "infrastructure")
-        unique(self.events, "event")
+        unique(events, "event")
         check(self.planet_count == sum(x.kind == "planet" for x in self.locations),
               "planet_count must equal initial planet records (colonies/stations excluded)")
         check(self.route_count == len(routes), "route_count does not match initial routes")
@@ -79,9 +85,14 @@ class Scenario(Model):
 
         for location in locations.values():
             location_valid(location)
-        for route in routes.values():
-            route_valid(route)
-        validate_route_pairs(routes)
+        if compact:
+            check(all(node in locations for node in routes.nodes), "unknown route endpoint")
+            validate_route_pairs(routes, (routes[key] for key in routes.paired))
+            routes = ChainMap({}, routes)  # Private discoveries cannot mutate public input.
+        else:
+            for route in routes.values():
+                route_valid(route)
+            validate_route_pairs(routes)
         for ship in ships.values():
             check(ship.location in locations, f"{ship.id}: unknown location")
             resource_map(ship.cargo, ship.id)
@@ -118,7 +129,7 @@ class Scenario(Model):
         check(scales.resource_units.keys() == resources.keys(), "every resource needs a score unit scale")
 
         # Validate definitions chronologically, without exposing this private stream to a planner.
-        for event in sorted(self.events, key=lambda e: (e.time, e.id)):
+        for event in sorted(events, key=lambda e: (e.time, e.id)):
             if event.kind == "new_colony":
                 check(event.target not in locations, "colony ID already exists")
                 location_valid(event.colony)
@@ -127,7 +138,7 @@ class Scenario(Model):
                     check(route.id not in routes, "event route ID already exists")
                     route_valid(route)
                     routes[route.id] = route
-                validate_route_pairs(routes)
+                validate_route_pairs(routes, event.routes)
             elif event.mission is not None:
                 check(event.target not in missions, "event mission ID already exists")
                 mission_valid(event.mission)

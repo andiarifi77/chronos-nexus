@@ -5,7 +5,7 @@ import unittest
 
 from chronos_nexus.io import load,loads,dumps,to_data
 from chronos_nexus.models import Rate, Inventory, ID
-from chronos_nexus.validation import convert,shape,hints,required_fields,ValidationError
+from chronos_nexus.validation import convert,shape,hints,model_fields,ValidationError
 from chronos_nexus.simulation import Simulator
 
 
@@ -42,7 +42,7 @@ class ValidationOptimizationTests(unittest.TestCase):
     def test_metadata_caches_have_fixed_limits(self):
         self.assertEqual(shape.cache_info().maxsize,256)
         self.assertEqual(hints.cache_info().maxsize,128)
-        self.assertEqual(required_fields.cache_info().maxsize,128)
+        self.assertEqual(model_fields.cache_info().maxsize,128)
 
     def test_output_annotation_preserves_actual_checkpoint_time(self):
         from chronos_nexus.runtime import RunGuard,unavailable_result

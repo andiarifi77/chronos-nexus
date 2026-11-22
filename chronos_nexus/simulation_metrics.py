@@ -126,9 +126,13 @@ def make_result(sim, elapsed, planner):
             diagnostics += ("Allocation candidate limits omitted options; unmet demand is not proof of infeasibility.",)
     if getattr(planner,"scheduling_statistics",{}).get("incomplete_paths",0):
         diagnostics += ("Scheduling path limits discarded alternatives; missing schedules do not prove infeasibility.",)
-    if hasattr(planner, "hybrid_statistics"):
+    if hasattr(planner, "hybrid_statistics") and sim.region is None:
         diagnostics += ("Hybrid/control acceptance uses a public nominal rollout with an optional reliability penalty, not expected nonlinear stochastic utility. "
                         "Cooperative search budgets are not hard whole-run limits; trace score is not final realized score.",)
+    if sim.region:
+        diagnostics += (f"Adaptive geographic reduction admitted {len(sim.region.locations)} initial sites "
+                        f"and {len(sim.region.routes)} routes. Other sites, events and missions remain in global "
+                        "accounting and scoring. Outside-region missions can remain unserved.",)
     return Result(1,"completed",plan,score,stats,components,
                   {name:{r:float(q) for r,q in row.items()} for name,row in rows.items()},diagnostics,
                   dict(getattr(planner,"routing_stats",{})),dict(getattr(planner,"allocation_statistics",{})),

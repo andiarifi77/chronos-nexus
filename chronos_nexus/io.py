@@ -49,7 +49,12 @@ def dumps(value):
 
 
 def load(path, model=Scenario):
-    return loads(Path(path).read_text(encoding="utf-8-sig"), model)
+    path = Path(path)
+    if model is Scenario and path.stat().st_size >= 1024 * 1024:
+        from .stream_input import read_scenario
+        with path.open(encoding="utf-8-sig") as stream:
+            return read_scenario(stream)
+    return loads(path.read_text(encoding="utf-8-sig"), model)
 
 
 def save(value, path):

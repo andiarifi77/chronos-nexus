@@ -1,6 +1,6 @@
 """Strict, dependency-free schema decoding shared by constructors and JSON IO."""
 
-from dataclasses import fields, is_dataclass
+from dataclasses import MISSING, fields, is_dataclass
 from functools import lru_cache
 from math import isfinite
 from types import UnionType
@@ -23,9 +23,30 @@ def shape(annotation):
 
 
 @lru_cache(maxsize=128)
-def required_fields(cls):
-    from dataclasses import MISSING
-    return tuple(f.name for f in fields(cls) if f.default is MISSING and f.default_factory is MISSING)
+def model_fields(cls):
+    return fields(cls)
+
+
+def decoded_model(cls, raw, path):
+    """Every child has its schema checked exactly once during JSON decoding."""
+    annotations = hints(cls)
+    unknown = raw.keys() - annotations.keys()
+    if unknown:
+        raise ValidationError(f"{path}: unknown fields {sorted(unknown)}")
+    instance = object.__new__(cls)
+    for field in model_fields(cls):
+        name = field.name
+        if name in raw:
+            value = convert(raw[name], annotations[name], f"{path}.{name}", decode=True)
+        elif field.default is not MISSING:
+            value = field.default
+        elif field.default_factory is not MISSING:
+            value = field.default_factory()
+        else:
+            raise ValidationError(f"{path}.{name}: required field missing")
+        object.__setattr__(instance, name, value)
+    instance._validate()
+    return instance
 
 
 def check(condition, message):
@@ -103,14 +124,8 @@ def convert(value, annotation, path, *, decode=False):
             value.validate()
             return value
         check(decode and type(value) is dict, f"{path}: expected {annotation.__name__} object")
-        expected = hints(annotation)
-        check(not (value.keys() - expected.keys()),
-              f"{path}: unknown fields {sorted(value.keys() - expected.keys())}")
-        for name in required_fields(annotation):
-            if name not in value: raise ValidationError(f"{path}.{name}: required field missing")
         try:
-            return annotation(**{k: convert(v, expected[k], f"{path}.{k}", decode=True)
-                                 for k, v in value.items()})
+            return decoded_model(annotation, value, path)
         except ValidationError as exc:
             raise ValidationError(f"{path}: {exc}") from exc
     raise TypeError(f"Unsupported schema type: {annotation}")

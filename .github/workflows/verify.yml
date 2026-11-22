@@ -1,0 +1,33 @@
+name: Verify installed package
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  installed:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.11", "3.12", "3.13", "3.14"]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install --no-deps .
+      - name: Run suite outside source checkout
+        shell: python
+        run: |
+          import os, pathlib, shutil, subprocess, sys, tempfile
+          root = pathlib.Path.cwd()
+          with tempfile.TemporaryDirectory() as folder:
+              work = pathlib.Path(folder)
+              for name, pattern in (("tests", "*.py"), ("benchmarks", "*.py"), ("examples", "*.json")):
+                  (work / name).mkdir()
+                  for path in (root / name).glob(pattern):
+                      shutil.copyfile(path, work / name / path.name)
+              env = {k: v for k, v in os.environ.items() if k != "PYTHONPATH"}
+              subprocess.run([sys.executable, "-I", "-m", "unittest", "discover", "-s", "tests", "-t", ".", "-v"],
+                             cwd=work, env=env, check=True)

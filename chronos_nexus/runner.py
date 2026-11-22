@@ -119,7 +119,14 @@ def execute(args, *, start=None, checkpoint_path=None, configuration_path=None, 
     if sum(p.stat().st_size for p in files if p.exists()) > memory:
         raise RunLimit("loading: input bytes alone exceed declared memory allowance")
     guard.check("loading")
-    scenario = load_initial(source) if source.is_dir() else load(source)
+    initial = files[0]
+    if (args.get("scheduler") == "adaptive" and args.get("control_mode","adaptive") == "adaptive"
+            and initial.stat().st_size >= 64 * 2**20):
+        from .stream_input import read_scenario
+        with initial.open(encoding="utf-8-sig") as stream:
+            scenario = read_scenario(stream, compact=True)
+    else:
+        scenario = load_initial(source) if source.is_dir() else load(source)
     b = scenario.configuration.budget
     guard.seconds,guard.memory_bytes = min(seconds,b.run_seconds),min(memory,b.memory_bytes)
     guard.reserve = b.output_reserve_fraction
@@ -133,16 +140,20 @@ def execute(args, *, start=None, checkpoint_path=None, configuration_path=None, 
     config = replace(scenario.configuration,budget=b)
     if args.get("horizon") is not None: config = replace(config,horizon=args["horizon"])
     if args.get("planning_horizon") is not None: config = replace(config,planning_horizon=args["planning_horizon"])
-    scenario = replace(scenario,configuration=config)
     if configuration_path is not None:
         atomic_metadata(dict(seconds=guard.seconds,memory_bytes=guard.memory_bytes),configuration_path)
     guard.check("loading")
-    sim = Simulator(scenario,private_events=read_private_events(source) if source.is_dir() else None,
-                    outcome_seed=args.get("outcome_seed",0),replanning_mode=args.get("replanning","incremental"))
     planner = make_planner(args,scenario)
+    sim = Simulator._from_input(scenario, config, read_private_events(source) if source.is_dir() else None,
+                                args.get("outcome_seed",0),args.get("replanning","incremental"))
+    del scenario
+    # Full-world accounting and publication can be expensive even for a narrow
+    # search. Preserve the initial checkpoint and space later snapshots by size.
+    checkpoint_interval = (max(.5, min(guard.seconds / 2, len(sim.sites) / 150))
+                           if len(sim.sites) >= 64 else .5)
     last = [-float("inf")]
     def checkpoint(world,policy):
-        if checkpoint_path is None or perf_counter()-last[0] < .5: return
+        if checkpoint_path is None or perf_counter()-last[0] < checkpoint_interval: return
         world.assert_conservation()
         value = world.result(perf_counter()-start,policy)
         value = guard.annotate(value,"resource_limit")

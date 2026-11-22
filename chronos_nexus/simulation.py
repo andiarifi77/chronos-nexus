@@ -33,14 +33,30 @@ class Trip:
 class Simulator:
     def __init__(self, scenario, *, private_events=None, outcome_seed=0, replanning_mode="incremental"):
         scenario.validate()
-        self.config = deepcopy(scenario.configuration)
+        self._initialize(scenario, deepcopy(scenario.configuration), private_events, outcome_seed, replanning_mode, False)
+
+    @classmethod
+    def _from_input(cls, scenario, config, events, outcome_seed, replanning_mode):
+        """Take ownership of a freshly decoded, validated scenario in the CLI worker."""
+        sim = cls.__new__(cls)
+        sim._initialize(scenario, config, events, outcome_seed, replanning_mode, True)
+        return sim
+
+    def _initialize(self, scenario, config, private_events, outcome_seed, replanning_mode, owned):
+        self.config = config
+        isolate = (lambda x: x) if owned else deepcopy
+        self.region = None
+        self._local_missions = {}
+        self._settled = {}
         self.resources = {r.id: r for r in scenario.resources}
         check("fuel" in self.resources or not any(s.current_fuel or s.fuel_capacity for s in scenario.spacecraft),
               "fuel resource must be declared for spacecraft tanks")
-        self.sites = {x.id: Site.create(x) for x in deepcopy(scenario.locations)}
-        self.routes = {x.id: x for x in scenario.routes}
-        self.ships = {x.id: deepcopy(x) for x in scenario.spacecraft}
-        self.facilities = {x.id: deepcopy(x) for x in scenario.infrastructure}
+        self.sites = {x.id: Site.create(x) for x in isolate(scenario.locations)}
+        from .packed_routes import PackedRoutes
+        compact = isinstance(scenario.routes, PackedRoutes)
+        self.routes = scenario.routes if compact else {x.id: x for x in scenario.routes}
+        self.ships = {x.id: isolate(x) for x in scenario.spacecraft}
+        self.facilities = {x.id: isolate(x) for x in scenario.infrastructure}
         self.fleets = tuple(scenario.fleets)
         self.coordinated_members = frozenset(s for f in scenario.fleets if f.coordinated for s in f.spacecraft_ids)
         self._unreleased = {}
@@ -55,8 +71,9 @@ class Simulator:
         self.refueling = set()
         self.disabled, self.destroyed = set(), set()
         self.blocks = defaultdict(set)
-        for edge in self.routes.values():
-            if not edge.available: self.blocks[("route",edge.id)].add("initially_unavailable")
+        unavailable = self.routes.unavailable if compact else (e.id for e in self.routes.values() if not e.available)
+        for edge_id in unavailable:
+            self.blocks[("route",edge_id)].add("initially_unavailable")
         for site in self.sites.values():
             for r, stock in site.stock.items():
                 if not stock.available: self.blocks[("resource",(site.model.id,r))].add("initially_unavailable")
@@ -89,11 +106,17 @@ class Simulator:
             for r, q in s.cargo.items(): self.ledger.add("initial", r, q)
             if s.current_fuel: self.ledger.add("initial", "fuel", s.current_fuel)
             self._push(s.availability_time, 1, s.id, "wake", None)
-        for m in scenario.missions: self._schedule_mission(deepcopy(m))
+        for m in scenario.missions: self._schedule_mission(isolate(m))
         events = tuple(scenario.events if private_events is None else private_events)
         # Cross-record validation includes private definitions but never exposes them.
-        replace(scenario, events=events)
-        for e in events: self._push(e.time, 0, e.id, "external", deepcopy(e))
+        if private_events is not None:
+            if not owned:
+                # Direct callers may supply mutable or malformed event definitions.
+                replace(scenario, events=events)
+            else:
+                from .scenario import Scenario
+                Scenario.validate_references(scenario, events)
+        for e in events: self._push(e.time, 0, e.id, "external", isolate(e))
         self._push(0, 1, "", "wake", None)
         self._push(self.config.horizon, 1, "horizon", "wake", None)
 
@@ -111,12 +134,23 @@ class Simulator:
                    for r, w in self.config.score_scales.economic_weights.items() if r in v.stock)
 
     def observation(self):
+        self._settle_background()
+        return self._view(None)
+
+    def decision_view(self):
+        return self._view(self.region)
+
+    def _view(self, region):
         from .horizon import public_score
+        sites = tuple(self.sites[v] for v in region.locations) if region else tuple(self.sites.values())
+        edges = tuple(self.routes[k] for k in region.routes) if region else tuple(self.routes.values())
+        ships = region.ships if region else self.ships
+        facilities = region.facilities if region else self.facilities
         locations = []
         reserved = defaultdict(int)
         for a in self.pending.values(): reserved[a_origin(self, a), a.cargo_type] += a.cargo_amount
         for _,v,r,q,_ in self.scheduling.withdrawals(): reserved[v,r] += q
-        for site in self.sites.values():
+        for site in sites:
             inventory = {}
             for r, x in site.stock.items():
                 consumption = max(F(0), x.per_person * site.population + x.fixed_consumption)
@@ -131,7 +165,9 @@ class Simulator:
                          {a.spacecraft_id for a in self.pending.values()})
         fixed_busy = busy | self.scheduling.active_ships()
         busy |= self.scheduling.busy()
-        available_missions = tuple(m for m in self.missions.values() if self.status[m.id] in ("pending", "scheduled", "in_progress"))
+        mission_ids = self._local_missions if region else self.missions
+        available_missions = tuple(self.missions[mid] for mid in mission_ids
+                                   if self.status[mid] in ("pending", "scheduled", "in_progress"))
         occupancy = defaultdict(int)
         for sid, trip in self.trips.items():
             if trip.edge is not None:
@@ -143,17 +179,17 @@ class Simulator:
         # fleet records contain only frozen records, scalars and immutable tuples.
         # Reuse those proven detached/immutable values; deepcopy every other field,
         # including cargo, facility effects, schedule fuel and score configuration.
-        memo = {id(x):x for group in (locations,self.routes.values(),self.resources.values(),
+        memo = {id(x):x for group in (locations,edges,self.resources.values(),
                                      available_missions,self.fleets) for x in group}
-        return deepcopy(Observation(self.time, self.version, tuple(locations), tuple(self.routes.values()),
-                                    tuple(self.resources.values()), tuple(s for k, s in self.ships.items() if k not in self.destroyed),
-                                    available_missions, tuple(self.facilities.values()), busy,
-                                    frozenset(m for m in self.missions if self.status[m] != "pending"),
+        return deepcopy(Observation(self.time, self.version, tuple(locations), edges,
+                                    tuple(self.resources.values()), tuple(self.ships[k] for k in ships if k not in self.destroyed),
+                                    available_missions, tuple(self.facilities[k] for k in facilities), busy,
+                                    frozenset(m for m in mission_ids if self.status[m] != "pending"),
                                     frozenset(self.started), self.budget, self.config.refueling_minutes,
                                     self.coordinated_members,
                                     tuple(self.pending.values()) + tuple(t.assignment for t in self.trips.values()),
                                     self._observed_reservations(),
-                                    tuple((v.model.id,r,x.amount) for v in self.sites.values() for r,x in v.stock.items()),
+                                    tuple((v.model.id,r,x.amount) for v in sites for r,x in v.stock.items()),
                                     tuple(DeliveryPromise(a.mission_id, self.missions[a.mission_id].origin,
                                                           self.missions[a.mission_id].destination, a.cargo_type,
                                                           a.cargo_amount, a.departure,
@@ -169,12 +205,12 @@ class Simulator:
                                     tuple((self.facilities[c.infrastructure_id], c.completion)
                                           for c in self.construction_history if c.infrastructure_id not in self.finished),
                                     tuple((v.model.id, r, x.per_person, x.fixed_consumption)
-                                          for v in self.sites.values() for r, x in v.stock.items()),
+                                          for v in sites for r, x in v.stock.items()),
                                     tuple(self.config.score_scales.resource_units.items()),
                                     tuple((r.job,r.index,r.in_step,r.loaded) for r in self.scheduling.active.values()
                                           if r.index<len(r.job.steps)),
                                     frozenset(self.disabled | self.destroyed | self.refueling),
-                                    self.repair.public_changes,self.repair.reconsider,public_score(self)),memo)
+                                    self.repair.public_changes,self.repair.reconsider,None if region else public_score(self)),memo)
 
     def _promise_eta(self, assignment, loaded):
         """Nominal ETA becomes unknown after observable delay or a future block."""
@@ -211,16 +247,21 @@ class Simulator:
         """Atomic preflight then commit. Future execution still rechecks physical truth."""
         schedule = None
         if proposal.plan.jobs or proposal.plan.cancel_jobs:
-            schedule = validate_schedule(self.observation(),proposal)
+            if self.region:
+                for job in proposal.plan.jobs:
+                    check(job.id not in self.missions, "duplicate or ambiguous job ID")
+            schedule = validate_schedule(self.decision_view(),proposal)
             additions = ()
         else:
-            observed = self.observation()
+            observed = self.decision_view()
             additions = validate_proposal(observed, proposal, observed.route_reservations)
         for m in proposal.plan.transport_requests:
             check(m.id not in self.missions and m.id not in self._unreleased, "transport request ID already exists")
         for m in proposal.plan.transport_requests:
             self.missions[m.id], self.status[m.id] = m, "pending"
             self.generated_missions.add(m.id)
+            if self.region:
+                self._local_missions[m.id] = None
             self._push(m.deadline, 2, m.id, "deadline", m.id)
         self.shortage_history.extend(proposal.plan.predicted_shortages)
         self.allocation_history.extend(proposal.plan.allocation_demands)
@@ -393,10 +434,13 @@ class Simulator:
         elapsed = until - self.time
         self.scheduling.integrate(elapsed)
         essential = {r for r,x in self.resources.items() if x.essential}
-        for site in self.sites.values():
+        active_sites = self.sites if self.region is None else self.region.locations
+        mortality = F(str(self.config.mortality_per_day))
+        for site_id in active_sites:
+            site = self.sites[site_id]
             before = {r:x.amount for r,x in site.stock.items()}
             population = site.population
-            self.ledger.integrate(site, elapsed, essential, F(str(self.config.mortality_per_day)))
+            self.ledger.integrate(site, elapsed, essential, mortality)
             keys = [("inventory",(site.model.id,r)) for r,x in site.stock.items() if int(x.amount)>int(before[r])]
             if population!=site.population: keys.append(("location",site.model.id))
             if keys:
@@ -412,6 +456,21 @@ class Simulator:
                     trip.remaining -= active
         self.time = until
         self.version += 1
+
+    def _settle(self, site_id):
+        if self.region is None or site_id in self.region.location_ids:
+            return
+        previous = self._settled.get(site_id, 0)
+        if previous != self.time:
+            essential = {r for r, resource in self.resources.items() if resource.essential}
+            self.ledger.integrate(self.sites[site_id], self.time - previous, essential,
+                                  F(str(self.config.mortality_per_day)))
+        self._settled[site_id] = self.time
+
+    def _settle_background(self):
+        if self.region is not None:
+            for site_id in self.sites:
+                self._settle(site_id)
 
     def _complete_build(self, fid):
         if fid in self.finished: return
@@ -433,6 +492,8 @@ class Simulator:
 
     def _external(self, e):
         self.events_handled += 1
+        if e.kind in ("population_increase", "production_decrease", "resource_unavailable"):
+            self._settle(e.target)
         if e.kind in ("route_unavailable","pirate_blockade","wormhole_collapse","route_danger_increase"):
             keys = (("route",e.target),("occupancy",e.target))
         elif e.kind in ("spacecraft_destroyed","mechanical_failure"):
@@ -469,6 +530,7 @@ class Simulator:
             self.sites[e.target].stock[e.resource].available = False
             if e.recovery_time: self._push(e.recovery_time, 0, e.id, "recover", (*key, e.id))
         elif e.kind == "new_colony":
+            self._settled[e.target] = self.time
             self.sites[e.target] = Site.create(e.colony)
             self.discovered.add(e.target)
             self.ledger.admitted += e.colony.population
@@ -482,7 +544,9 @@ class Simulator:
         blocks.discard(eid)
         if blocks: return
         if kind == "route": self.routes[target] = replace(self.routes[target], available=True)
-        elif kind == "resource": self.sites[target[0]].stock[target[1]].available = True
+        elif kind == "resource":
+            self._settle(target[0])
+            self.sites[target[0]].stock[target[1]].available = True
         else:
             self.disabled.discard(target)
             self.scheduling.recover(target)
@@ -500,6 +564,12 @@ class Simulator:
         elif kind == "release":
             m = self._unreleased.pop(payload)
             self.missions[m.id], self.status[m.id] = m, "pending"
+            if self.region and (m.origin not in self.region.location_ids or m.destination not in self.region.location_ids):
+                # The mission remains revealed, expires normally and contributes to the global score.
+                # It cannot be assigned by this policy or displace a committed regional job.
+                return
+            if self.region:
+                self._local_missions[m.id] = None
             self.repair.note(f"release:{m.id}:{self.time}","mission_release",
                              (("location",m.origin),("location",m.destination)),
                              opportunity=True,global_opportunity=True)
@@ -527,6 +597,12 @@ class Simulator:
             control = RunGuard(self.config.budget.run_seconds,self.config.budget.memory_bytes,
                                self.config.budget.output_reserve_fraction,start=start)
         if hasattr(planner,"bind_run"): planner.bind_run(control)
+        from .control import AdaptivePlanner
+        if isinstance(planner, AdaptivePlanner) and planner.use_region(len(self.sites), self.config.budget):
+            from .region import Region
+            self.region = Region.choose(self)
+            planner.control_statistics.update(regional_sites=len(self.region.locations), world_sites=len(self.sites),
+                                              regional_routes=len(self.region.routes), world_routes=len(self.routes))
         limited = ""
         self.repair.mode = getattr(planner,"replanning_mode",self.repair.mode)
         self.repair.opportunity_limit = getattr(planner,"opportunity_limit",self.repair.opportunity_limit)
@@ -561,7 +637,7 @@ class Simulator:
                     if self.trips[sid].edge is None: self._enter(sid)
                 begin = perf_counter()
                 self.repair.process()
-                proposal = planner(self.observation())
+                proposal = planner(self.decision_view())
                 try:
                     self.submit(proposal)
                 except ValidationError as exc:
@@ -606,6 +682,7 @@ class Simulator:
         return True
 
     def assert_conservation(self):
+        self._settle_background()
         for r in self.resources:
             actual = sum(site.stock[r].amount for site in self.sites.values() if r in site.stock)
             actual += sum(s.cargo.get(r,0) for s in self.ships.values())
@@ -619,6 +696,7 @@ class Simulator:
             for stock in site.stock.values(): check(0 <= stock.amount <= stock.capacity, "inventory outside limits")
 
     def result(self, elapsed, planner):
+        self._settle_background()
         from .simulation_metrics import make_result
         return make_result(self, elapsed, planner)
 

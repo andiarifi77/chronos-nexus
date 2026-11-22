@@ -2,4 +2,4 @@ include README.md
 recursive-include examples *.json
 recursive-include docs *.md *.txt
 recursive-include tests *.py
-recursive-include benchmarks *.py *.json *.txt *.svg *.png *.zip *.prof
+recursive-include benchmarks *.py *.json *.jsonl *.txt *.svg *.png *.zip *.prof

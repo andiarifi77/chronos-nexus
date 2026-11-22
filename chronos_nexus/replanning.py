@@ -101,13 +101,13 @@ class RepairManager:
         for job in jobs:
             if job.id not in sim.scheduling.pending: continue
             stats["validations"] += 1
-            try: validate_retained_job(sim.observation(),job.id)
+            try: validate_retained_job(sim.decision_view(),job.id)
             except ValidationError as exc:
                 sim.scheduling.invalidate((job.id,),f"dependency repair: {exc}")
         for mid in sorted(m for kind,m in candidates if kind=="legacy"):
             if mid not in sim.pending: continue
             stats["validations"] += 1
-            try: validate_legacy(sim.observation(),sim.pending[mid])
+            try: validate_legacy(sim.decision_view(),sim.pending[mid])
             except ValidationError as exc:
                 sim._invalidate(mid,f"dependency repair: {exc}")
         opportunity = any(c.opportunity for c,_ in self.changes)
@@ -115,8 +115,8 @@ class RepairManager:
         if opportunity:
             contenders = [j for j,_ in sim.scheduling.pending.values()
                           if global_opportunity or ("job",j.id) in candidates]
-            if global_opportunity:
-                contenders = opportunity_jobs(sim.observation(),contenders,
+            if global_opportunity and contenders:
+                contenders = opportunity_jobs(sim.decision_view(),contenders,
                                                (key for c,_ in self.changes if c.global_opportunity for key in c.keys))
             contenders.sort(key=lambda j:(sum(mission_weight(sim.missions[m])
                                                for m in j.cargo_assignments), j.start,j.id))
@@ -136,6 +136,9 @@ class RepairManager:
     def accepted(self, proposal):
         repaired = {a.mission_id for a in proposal.plan.assignments}
         repaired.update(mid for j in proposal.plan.jobs for mid in j.cargo_assignments)
+        if not repaired:
+            self.records.clear()
+            return
         for index in self.records:
             old = self.sim.replanning[index]
             self.sim.replanning[index] = replace(old,repaired=tuple(sorted(repaired)),
