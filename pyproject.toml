@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "chronos-nexus"
-version = "0.3.1"
+version = "0.4.0"
 description = "Interstellar civilization algorithm project"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -15,3 +15,6 @@ chronos-nexus = "chronos_nexus.cli:main"
 
 [tool.setuptools.packages.find]
 include = ["chronos_nexus*"]
+
+[tool.setuptools.package-data]
+chronos_nexus = ["viewer/*.html", "viewer/*.css", "viewer/*.js"]

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chronos Nexus · Simulation replay</title>
+<style>{{style.css}}</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 42 42" width="38" height="38" aria-hidden="true">
+      <circle cx="21" cy="21" r="13" stroke="currentColor" stroke-width="2.5" fill="none"/>
+      <ellipse cx="21" cy="21" rx="21" ry="6.8" transform="rotate(-36 21 21)" stroke="currentColor" fill="none" stroke-width="2.2"/>
+      <circle cx="21" cy="21" r="4" fill="currentColor"/>
+    </svg>
+    Chronos Nexus
+  </div>
+  <span class="section">Simulation replay</span>
+  <div class="tools">
+    <span id="policy"></span>
+    <button id="report">Run report</button>
+    <button id="wide" title="Full screen" aria-label="Full screen" data-icon="expand"></button>
+  </div>
+</header>
+<main>
+  <section id="map" aria-label="Galaxy map">
+    <canvas id="sky"></canvas>
+    <canvas id="routes"></canvas>
+    <div id="objects"></div>
+    <div class="map-title">
+      <h1>Galaxy map</h1>
+      <div id="counts"></div>
+    </div>
+    <div class="zoom">
+      <button id="plus" data-icon="plus" aria-label="Zoom in" title="Zoom in"></button>
+      <button id="minus" data-icon="minus" aria-label="Zoom out" title="Zoom out"></button>
+      <button id="center" data-icon="focus" aria-label="Fit map" title="Fit map"></button>
+    </div>
+    <div id="legend">
+      <span><i></i>Route</span><span><i class="active"></i>Assigned</span>
+      <span><i class="highlight"></i>Selected / rerouted</span>
+      <span><i class="hole"></i>Wormhole</span><span><i class="blocked"></i>Blocked</span>
+      <span><b></b>Shortage forecast</span>
+    </div>
+    <div id="inspect" hidden>
+      <button id="close" data-icon="close" aria-label="Close details"></button>
+      <div id="details"></div>
+    </div>
+  </section>
+  <aside>
+    <section class="stats">
+      <div class="eyebrow">Civilization score</div>
+      <div class="score-line"><strong id="score"></strong><canvas id="trend" title="Recorded score history through the current minute"></canvas></div>
+      <div id="metrics"></div>
+    </section>
+    <nav aria-label="Simulation details">
+      <button id="log" aria-pressed="true">Event log</button>
+      <button id="fleet" aria-pressed="false">Fleet</button>
+      <button id="missions" aria-pressed="false">Missions</button>
+    </nav>
+    <div id="feed"></div>
+  </aside>
+</main>
+<footer>
+  <div class="buttons">
+    <button id="back" data-icon="back" title="Previous event (←)" aria-label="Previous event"></button>
+    <button id="play" data-icon="play" title="Play (Space)" aria-label="Play"></button>
+    <button id="next" data-icon="next" title="Next event (→)" aria-label="Next event"></button>
+  </div>
+  <span class="clock" id="now" title="Elapsed simulation time (hours and minutes)"></span>
+  <div id="track">
+    <input id="seek" min="0" max="180" step="any" type="range" value="0" aria-label="Simulation time">
+    <div id="markers"></div>
+  </div>
+  <span class="clock" id="end"></span>
+  <select id="speed" aria-label="Playback speed" title="1× = 1 simulation minute per second">
+    <option value="0.5">0.5×</option><option value="1">1×</option>
+    <option value="2" selected>2×</option><option value="4">4×</option><option value="8">8×</option>
+  </select>
+  <button id="restart" title="Restart" aria-label="Restart" data-icon="restart"></button>
+</footer>
+<dialog id="summary" aria-labelledby="report-title">
+  <form method="dialog"><button data-icon="close" aria-label="Close report" autofocus></button></form>
+  <h2 id="report-title">Run report</h2>
+  <p id="coverage"></p>
+  <div id="results"></div>
+  <p>Timing and memory include replay recording inside the simulator. Use the simulate command for budget comparisons that include input and output.</p>
+</dialog>
+<script id="replay-data" type="application/json">{{data}}</script>
+<script>
+"use strict";
+(() => {
+const $ = id => document.getElementById(id);
+const recording = JSON.parse($("replay-data").textContent);
+{{map.js}}
+{{player.js}}
+})();
+</script>
+</body>
+</html>

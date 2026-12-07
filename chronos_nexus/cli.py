@@ -19,6 +19,13 @@ def main(argv=None):
     parser = argparse.ArgumentParser(prog="chronos-nexus")
     parser.add_argument("--version", action="version", version=__version__)
     sub = parser.add_subparsers(dest="command", required=True)
+    replay = sub.add_parser("replay", help="record a small simulation as a standalone browser replay")
+    replay.add_argument("input", help="scenario JSON or generated bundle directory")
+    replay.add_argument("output", help="destination .html file")
+    replay.add_argument("--scheduler", choices=("greedy", "hybrid", "adaptive"), default="greedy")
+    replay.add_argument("--outcome-seed", type=int, default=0)
+    replay.add_argument("--planner-seed", type=int, default=0)
+    replay.add_argument("--open", action="store_true", help="open the finished replay in your browser")
     run = sub.add_parser("simulate", help="execute simulation with routing and proactive allocation")
     run.add_argument("input", help="scenario JSON or generated bundle directory")
     run.add_argument("output", help="result JSON path")
@@ -75,6 +82,15 @@ def main(argv=None):
             command.add_argument("output")
     args = parser.parse_args(argv)
     try:
+        if args.command == "replay":
+            from .replay_export import export
+            destination = export(args)
+            print(f"Replay saved to {destination}")
+            if args.open:
+                import webbrowser
+                if not webbrowser.open(destination.as_uri()):
+                    print("Open the saved HTML file in your browser.")
+            return 0
         if args.command == "route":
             from dataclasses import asdict
             from .datasets import load_initial

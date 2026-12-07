@@ -1,0 +1,1310 @@
+{
+  "schema_version": 1,
+  "planet_count": 10,
+  "configuration": {
+    "score_scales": {
+      "cost": 2600,
+      "waste": 500,
+      "risk": 70,
+      "energy": 8500,
+      "economy": 4,
+      "science": 8,
+      "resource_units": {
+        "food": 1,
+        "water": 1,
+        "energy": 1,
+        "fuel": 1,
+        "medicine": 1
+      },
+      "economic_weights": {
+        "food": 1,
+        "water": 1,
+        "energy": 1
+      }
+    },
+    "construction_budget": 120,
+    "horizon": 180,
+    "planning_horizon": 180,
+    "loading_minutes": 2
+  },
+  "resources": [
+    {
+      "id": "food",
+      "unit": "unit",
+      "cargo_volume": 1,
+      "importance": 3,
+      "essential": true
+    },
+    {
+      "id": "water",
+      "unit": "unit",
+      "cargo_volume": 1,
+      "importance": 3,
+      "essential": true
+    },
+    {
+      "id": "energy",
+      "unit": "unit",
+      "cargo_volume": 1,
+      "importance": 2,
+      "essential": true
+    },
+    {
+      "id": "fuel",
+      "unit": "unit",
+      "cargo_volume": 1,
+      "importance": 1,
+      "essential": false
+    },
+    {
+      "id": "medicine",
+      "unit": "unit",
+      "cargo_volume": 1,
+      "importance": 1,
+      "essential": false
+    }
+  ],
+  "locations": [
+    {
+      "id": "Vega",
+      "kind": "planet",
+      "coordinates": [
+        14,
+        25,
+        0
+      ],
+      "population": 18200,
+      "resources": {
+        "food": {
+          "stock": 105,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "water": {
+          "stock": 122,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "energy": {
+          "stock": 139,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "fuel": {
+          "stock": 156,
+          "capacity": 400,
+          "production": {
+            "numerator": 0
+          },
+          "consumption": {
+            "numerator": 0
+          }
+        },
+        "medicine": {
+          "stock": 173,
+          "capacity": 400,
+          "production": {
+            "numerator": 0
+          },
+          "consumption": {
+            "numerator": 0
+          }
+        }
+      },
+      "technology": 4,
+      "defense": 2,
+      "strategic_importance": 4,
+      "refueling": true
+    },
+    {
+      "id": "Selene",
+      "kind": "planet",
+      "coordinates": [
+        37,
+        13,
+        0
+      ],
+      "population": 8700,
+      "resources": {
+        "food": {
+          "stock": 134,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "water": {
+          "stock": 151,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "energy": {
+          "stock": 168,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "fuel": {
+          "stock": 185,
+          "capacity": 400,
+          "production": {
+            "numerator": 0
+          },
+          "consumption": {
+            "numerator": 0
+          }
+        },
+        "medicine": {
+          "stock": 202,
+          "capacity": 400,
+          "production": {
+            "numerator": 0
+          },
+          "consumption": {
+            "numerator": 0
+          }
+        }
+      },
+      "technology": 5,
+      "defense": 3,
+      "strategic_importance": 5,
+      "refueling": false
+    },
+    {
+      "id": "Cygnus",
+      "kind": "planet",
+      "coordinates": [
+        66,
+        18,
+        0
+      ],
+      "population": 14200,
+      "resources": {
+        "food": {
+          "stock": 163,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "water": {
+          "stock": 180,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "energy": {
+          "stock": 197,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "fuel": {
+          "stock": 214,
+          "capacity": 400,
+          "production": {
+            "numerator": 0
+          },
+          "consumption": {
+            "numerator": 0
+          }
+        },
+        "medicine": {
+          "stock": 231,
+          "capacity": 400,
+          "production": {
+            "numerator": 0
+          },
+          "consumption": {
+            "numerator": 0
+          }
+        }
+      },
+      "technology": 6,
+      "defense": 4,
+      "strategic_importance": 6,
+      "refueling": false
+    },
+    {
+      "id": "Orion",
+      "kind": "planet",
+      "coordinates": [
+        88,
+        35,
+        0
+      ],
+      "population": 6200,
+      "resources": {
+        "food": {
+          "stock": 192,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "water": {
+          "stock": 209,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "energy": {
+          "stock": 226,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "fuel": {
+          "stock": 243,
+          "capacity": 400,
+          "production": {
+            "numerator": 0
+          },
+          "consumption": {
+            "numerator": 0
+          }
+        },
+        "medicine": {
+          "stock": 260,
+          "capacity": 400,
+          "production": {
+            "numerator": 0
+          },
+          "consumption": {
+            "numerator": 0
+          }
+        }
+      },
+      "technology": 7,
+      "defense": 5,
+      "strategic_importance": 7,
+      "refueling": false
+    },
+    {
+      "id": "Terra",
+      "kind": "planet",
+      "coordinates": [
+        47,
+        42,
+        0
+      ],
+      "population": 38500,
+      "resources": {
+        "food": {
+          "stock": 320,
+          "capacity": 600,
+          "production": {
+            "numerator": 2
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "water": {
+          "stock": 238,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "energy": {
+          "stock": 255,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "fuel": {
+          "stock": 107,
+          "capacity": 400,
+          "production": {
+            "numerator": 0
+          },
+          "consumption": {
+            "numerator": 0
+          }
+        },
+        "medicine": {
+          "stock": 124,
+          "capacity": 400,
+          "production": {
+            "numerator": 0
+          },
+          "consumption": {
+            "numerator": 0
+          }
+        }
+      },
+      "technology": 3,
+      "defense": 6,
+      "strategic_importance": 9,
+      "refueling": true
+    },
+    {
+      "id": "Nyx",
+      "kind": "planet",
+      "coordinates": [
+        23,
+        58,
+        0
+      ],
+      "population": 13600,
+      "resources": {
+        "food": {
+          "stock": 250,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "water": {
+          "stock": 267,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "energy": {
+          "stock": 50,
+          "capacity": 400,
+          "production": {
+            "numerator": 0
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "fuel": {
+          "stock": 136,
+          "capacity": 400,
+          "production": {
+            "numerator": 0
+          },
+          "consumption": {
+            "numerator": 0
+          }
+        },
+        "medicine": {
+          "stock": 153,
+          "capacity": 400,
+          "production": {
+            "numerator": 0
+          },
+          "consumption": {
+            "numerator": 0
+          }
+        }
+      },
+      "technology": 4,
+      "defense": 2,
+      "strategic_importance": 5,
+      "refueling": false
+    },
+    {
+      "id": "Aster",
+      "kind": "planet",
+      "coordinates": [
+        10,
+        82,
+        0
+      ],
+      "population": 10400,
+      "resources": {
+        "food": {
+          "stock": 114,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "water": {
+          "stock": 131,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "energy": {
+          "stock": 148,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "fuel": {
+          "stock": 165,
+          "capacity": 400,
+          "production": {
+            "numerator": 0
+          },
+          "consumption": {
+            "numerator": 0
+          }
+        },
+        "medicine": {
+          "stock": 182,
+          "capacity": 400,
+          "production": {
+            "numerator": 0
+          },
+          "consumption": {
+            "numerator": 0
+          }
+        }
+      },
+      "technology": 5,
+      "defense": 3,
+      "strategic_importance": 6,
+      "refueling": true
+    },
+    {
+      "id": "Aurelia",
+      "kind": "planet",
+      "coordinates": [
+        42,
+        84,
+        0
+      ],
+      "population": 9700,
+      "resources": {
+        "food": {
+          "stock": 85,
+          "capacity": 400,
+          "production": {
+            "numerator": 0
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "water": {
+          "stock": 160,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "energy": {
+          "stock": 177,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "fuel": {
+          "stock": 194,
+          "capacity": 400,
+          "production": {
+            "numerator": 0
+          },
+          "consumption": {
+            "numerator": 0
+          }
+        },
+        "medicine": {
+          "stock": 211,
+          "capacity": 400,
+          "production": {
+            "numerator": 0
+          },
+          "consumption": {
+            "numerator": 0
+          }
+        }
+      },
+      "technology": 6,
+      "defense": 4,
+      "strategic_importance": 7,
+      "refueling": false
+    },
+    {
+      "id": "Kestrel",
+      "kind": "planet",
+      "coordinates": [
+        68,
+        72,
+        0
+      ],
+      "population": 21500,
+      "resources": {
+        "food": {
+          "stock": 172,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "water": {
+          "stock": 189,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "energy": {
+          "stock": 206,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "fuel": {
+          "stock": 223,
+          "capacity": 400,
+          "production": {
+            "numerator": 0
+          },
+          "consumption": {
+            "numerator": 0
+          }
+        },
+        "medicine": {
+          "stock": 240,
+          "capacity": 400,
+          "production": {
+            "numerator": 0
+          },
+          "consumption": {
+            "numerator": 0
+          }
+        }
+      },
+      "technology": 7,
+      "defense": 5,
+      "strategic_importance": 4,
+      "refueling": true
+    },
+    {
+      "id": "Helios",
+      "kind": "planet",
+      "coordinates": [
+        82,
+        56,
+        0
+      ],
+      "population": 4500,
+      "resources": {
+        "food": {
+          "stock": 201,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "water": {
+          "stock": 57,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "energy": {
+          "stock": 235,
+          "capacity": 400,
+          "production": {
+            "numerator": 1
+          },
+          "consumption": {
+            "numerator": 1
+          }
+        },
+        "fuel": {
+          "stock": 252,
+          "capacity": 400,
+          "production": {
+            "numerator": 0
+          },
+          "consumption": {
+            "numerator": 0
+          }
+        },
+        "medicine": {
+          "stock": 269,
+          "capacity": 400,
+          "production": {
+            "numerator": 0
+          },
+          "consumption": {
+            "numerator": 0
+          }
+        }
+      },
+      "technology": 3,
+      "defense": 6,
+      "strategic_importance": 5,
+      "refueling": false
+    }
+  ],
+  "routes": [
+    {
+      "id": "Vega-Terra",
+      "origin": "Vega",
+      "destination": "Terra",
+      "distance": 30,
+      "travel_time": 25,
+      "fuel": 12,
+      "risk": 0.03,
+      "capacity": 160,
+      "reliability": 1,
+      "wormhole": false
+    },
+    {
+      "id": "Vega-Selene",
+      "origin": "Vega",
+      "destination": "Selene",
+      "distance": 24,
+      "travel_time": 19,
+      "fuel": 9,
+      "risk": 0.03,
+      "capacity": 160,
+      "reliability": 1,
+      "wormhole": false
+    },
+    {
+      "id": "Selene-Terra",
+      "origin": "Selene",
+      "destination": "Terra",
+      "distance": 24,
+      "travel_time": 19,
+      "fuel": 9,
+      "risk": 0.03,
+      "capacity": 160,
+      "reliability": 1,
+      "wormhole": false
+    },
+    {
+      "id": "Terra-Cygnus",
+      "origin": "Terra",
+      "destination": "Cygnus",
+      "distance": 26,
+      "travel_time": 21,
+      "fuel": 10,
+      "risk": 0.03,
+      "capacity": 160,
+      "reliability": 1,
+      "wormhole": false
+    },
+    {
+      "id": "Cygnus-Selene",
+      "origin": "Cygnus",
+      "destination": "Selene",
+      "distance": 28,
+      "travel_time": 23,
+      "fuel": 11,
+      "risk": 0.03,
+      "capacity": 160,
+      "reliability": 1,
+      "wormhole": false
+    },
+    {
+      "id": "Nyx-Vega",
+      "origin": "Nyx",
+      "destination": "Vega",
+      "distance": 26,
+      "travel_time": 21,
+      "fuel": 10,
+      "risk": 0.03,
+      "capacity": 160,
+      "reliability": 1,
+      "wormhole": false
+    },
+    {
+      "id": "Nyx-Terra",
+      "origin": "Nyx",
+      "destination": "Terra",
+      "distance": 24,
+      "travel_time": 19,
+      "fuel": 9,
+      "risk": 0.03,
+      "capacity": 160,
+      "reliability": 1,
+      "wormhole": false
+    },
+    {
+      "id": "Terra-Aurelia",
+      "origin": "Terra",
+      "destination": "Aurelia",
+      "distance": 33,
+      "travel_time": 28,
+      "fuel": 14,
+      "risk": 0.03,
+      "capacity": 160,
+      "reliability": 1,
+      "wormhole": false
+    },
+    {
+      "id": "Aurelia-Kestrel",
+      "origin": "Aurelia",
+      "destination": "Kestrel",
+      "distance": 29,
+      "travel_time": 24,
+      "fuel": 12,
+      "risk": 0.03,
+      "capacity": 160,
+      "reliability": 1,
+      "wormhole": false
+    },
+    {
+      "id": "Kestrel-Terra",
+      "origin": "Kestrel",
+      "destination": "Terra",
+      "distance": 30,
+      "travel_time": 25,
+      "fuel": 12,
+      "risk": 0.03,
+      "capacity": 160,
+      "reliability": 1,
+      "wormhole": false
+    },
+    {
+      "id": "Aster-Nyx",
+      "origin": "Aster",
+      "destination": "Nyx",
+      "distance": 26,
+      "travel_time": 21,
+      "fuel": 10,
+      "risk": 0.03,
+      "capacity": 160,
+      "reliability": 1,
+      "wormhole": false
+    },
+    {
+      "id": "Aurelia-Aster",
+      "origin": "Aurelia",
+      "destination": "Aster",
+      "distance": 32,
+      "travel_time": 27,
+      "fuel": 13,
+      "risk": 0.03,
+      "capacity": 160,
+      "reliability": 1,
+      "wormhole": false
+    },
+    {
+      "id": "Cygnus-Orion",
+      "origin": "Cygnus",
+      "destination": "Orion",
+      "distance": 27,
+      "travel_time": 22,
+      "fuel": 11,
+      "risk": 0.03,
+      "capacity": 160,
+      "reliability": 1,
+      "wormhole": false
+    },
+    {
+      "id": "Orion-Helios",
+      "origin": "Orion",
+      "destination": "Helios",
+      "distance": 23,
+      "travel_time": 18,
+      "fuel": 9,
+      "risk": 0.03,
+      "capacity": 160,
+      "reliability": 1,
+      "wormhole": false
+    },
+    {
+      "id": "Helios-Kestrel",
+      "origin": "Helios",
+      "destination": "Kestrel",
+      "distance": 21,
+      "travel_time": 16,
+      "fuel": 8,
+      "risk": 0.03,
+      "capacity": 160,
+      "reliability": 1,
+      "wormhole": false
+    },
+    {
+      "id": "Terra-Orion",
+      "origin": "Terra",
+      "destination": "Orion",
+      "distance": 19,
+      "travel_time": 14,
+      "fuel": 7,
+      "risk": 0.12,
+      "capacity": 160,
+      "reliability": 1,
+      "wormhole": true
+    },
+    {
+      "id": "Helios-Terra",
+      "origin": "Helios",
+      "destination": "Terra",
+      "distance": 33,
+      "travel_time": 28,
+      "fuel": 14,
+      "risk": 0.03,
+      "capacity": 160,
+      "reliability": 1,
+      "wormhole": false
+    }
+  ],
+  "spacecraft": [
+    {
+      "id": "Meridian",
+      "location": "Vega",
+      "cargo_capacity": 120,
+      "fuel_capacity": 160,
+      "speed": 1,
+      "current_fuel": 160,
+      "availability_time": 36,
+      "reliability": 1,
+      "operating_cost": 1,
+      "capabilities": [
+        "chilled"
+      ]
+    },
+    {
+      "id": "Peregrine",
+      "location": "Cygnus",
+      "cargo_capacity": 120,
+      "fuel_capacity": 160,
+      "speed": 1,
+      "current_fuel": 160,
+      "availability_time": 0,
+      "reliability": 1,
+      "operating_cost": 1,
+      "capabilities": [
+        "sterile"
+      ]
+    },
+    {
+      "id": "Comet",
+      "location": "Kestrel",
+      "cargo_capacity": 120,
+      "fuel_capacity": 160,
+      "speed": 1,
+      "current_fuel": 160,
+      "availability_time": 0,
+      "reliability": 1,
+      "operating_cost": 1,
+      "capabilities": [
+        "sterile"
+      ]
+    },
+    {
+      "id": "Solace",
+      "location": "Terra",
+      "cargo_capacity": 120,
+      "fuel_capacity": 160,
+      "speed": 1,
+      "current_fuel": 160,
+      "availability_time": 0,
+      "reliability": 1,
+      "operating_cost": 1,
+      "capabilities": [
+        "bulk"
+      ]
+    },
+    {
+      "id": "Vesper",
+      "location": "Aster",
+      "cargo_capacity": 120,
+      "fuel_capacity": 160,
+      "speed": 1,
+      "current_fuel": 160,
+      "availability_time": 0,
+      "reliability": 1,
+      "operating_cost": 1,
+      "capabilities": [
+        "grid"
+      ]
+    }
+  ],
+  "fleets": [],
+  "missions": [
+    {
+      "id": "Ice relay",
+      "origin": "Vega",
+      "destination": "Terra",
+      "cargo_type": "water",
+      "cargo_amount": 70,
+      "deadline": 100,
+      "priority": 5,
+      "importance": 2,
+      "release_time": 0,
+      "required_capabilities": [
+        "chilled"
+      ]
+    },
+    {
+      "id": "Clinic resupply",
+      "origin": "Cygnus",
+      "destination": "Orion",
+      "cargo_type": "medicine",
+      "cargo_amount": 48,
+      "deadline": 45,
+      "priority": 4,
+      "importance": 2,
+      "release_time": 0,
+      "required_capabilities": [
+        "sterile"
+      ]
+    },
+    {
+      "id": "Harvest run",
+      "origin": "Kestrel",
+      "destination": "Terra",
+      "cargo_type": "food",
+      "cargo_amount": 55,
+      "deadline": 50,
+      "priority": 3,
+      "importance": 2,
+      "release_time": 0,
+      "required_capabilities": []
+    },
+    {
+      "id": "Grid support",
+      "origin": "Aster",
+      "destination": "Nyx",
+      "cargo_type": "energy",
+      "cargo_amount": 85,
+      "deadline": 62,
+      "priority": 3,
+      "importance": 2,
+      "release_time": 0,
+      "required_capabilities": [
+        "grid"
+      ]
+    },
+    {
+      "id": "Hydroponics",
+      "origin": "Nyx",
+      "destination": "Vega",
+      "cargo_type": "food",
+      "cargo_amount": 52,
+      "deadline": 72,
+      "priority": 2,
+      "importance": 2,
+      "release_time": 32,
+      "required_capabilities": [
+        "grid"
+      ]
+    },
+    {
+      "id": "Solar stores",
+      "origin": "Orion",
+      "destination": "Helios",
+      "cargo_type": "energy",
+      "cargo_amount": 35,
+      "deadline": 80,
+      "priority": 2,
+      "importance": 2,
+      "release_time": 39,
+      "required_capabilities": []
+    },
+    {
+      "id": "Glacier run",
+      "origin": "Aurelia",
+      "destination": "Aster",
+      "cargo_type": "water",
+      "cargo_amount": 36,
+      "deadline": 95,
+      "priority": 2,
+      "importance": 2,
+      "release_time": 55,
+      "required_capabilities": [
+        "bulk"
+      ]
+    },
+    {
+      "id": "Lunar supplies",
+      "origin": "Vega",
+      "destination": "Selene",
+      "cargo_type": "food",
+      "cargo_amount": 26,
+      "deadline": 115,
+      "priority": 2,
+      "importance": 2,
+      "release_time": 70,
+      "required_capabilities": [
+        "grid"
+      ]
+    },
+    {
+      "id": "Lab supplies",
+      "origin": "Terra",
+      "destination": "Cygnus",
+      "cargo_type": "medicine",
+      "cargo_amount": 36,
+      "deadline": 120,
+      "priority": 2,
+      "importance": 2,
+      "release_time": 82,
+      "required_capabilities": [
+        "chilled"
+      ]
+    },
+    {
+      "id": "Power transfer",
+      "origin": "Helios",
+      "destination": "Kestrel",
+      "cargo_type": "energy",
+      "cargo_amount": 54,
+      "deadline": 136,
+      "priority": 2,
+      "importance": 2,
+      "release_time": 89,
+      "required_capabilities": []
+    },
+    {
+      "id": "Outpost supply",
+      "origin": "Aster",
+      "destination": "Nyx",
+      "cargo_type": "food",
+      "cargo_amount": 46,
+      "deadline": 135,
+      "priority": 2,
+      "importance": 2,
+      "release_time": 100,
+      "required_capabilities": [
+        "bulk"
+      ]
+    },
+    {
+      "id": "Water reserve",
+      "origin": "Kestrel",
+      "destination": "Terra",
+      "cargo_type": "water",
+      "cargo_amount": 35,
+      "deadline": 161,
+      "priority": 2,
+      "importance": 2,
+      "release_time": 120,
+      "required_capabilities": []
+    },
+    {
+      "id": "Medical stores",
+      "origin": "Cygnus",
+      "destination": "Selene",
+      "cargo_type": "medicine",
+      "cargo_amount": 43,
+      "deadline": 160,
+      "priority": 2,
+      "importance": 2,
+      "release_time": 125,
+      "required_capabilities": [
+        "chilled"
+      ]
+    },
+    {
+      "id": "Station stores",
+      "origin": "Nyx",
+      "destination": "Terra",
+      "cargo_type": "energy",
+      "cargo_amount": 40,
+      "deadline": 177,
+      "priority": 2,
+      "importance": 2,
+      "release_time": 144,
+      "required_capabilities": [
+        "bulk"
+      ]
+    },
+    {
+      "id": "Orbital supply",
+      "origin": "Terra",
+      "destination": "Orion",
+      "cargo_type": "food",
+      "cargo_amount": 20,
+      "deadline": 180,
+      "priority": 2,
+      "importance": 2,
+      "release_time": 150,
+      "required_capabilities": []
+    }
+  ],
+  "infrastructure": [
+    {
+      "id": "Solar array",
+      "location": "Kestrel",
+      "kind": "energy_plant",
+      "construction_cost": 55,
+      "construction_time": 46,
+      "production_delta": {
+        "energy": {
+          "numerator": 1
+        }
+      },
+      "consumption_delta": {},
+      "population_impact": 0,
+      "strategic_value": 6
+    },
+    {
+      "id": "Observatory",
+      "location": "Selene",
+      "kind": "research_station",
+      "construction_cost": 55,
+      "construction_time": 104,
+      "production_delta": {},
+      "consumption_delta": {},
+      "population_impact": 0,
+      "strategic_value": 4,
+      "technology_delta": 4
+    }
+  ],
+  "events": [
+    {
+      "id": "Route closure",
+      "kind": "route_unavailable",
+      "time": 28,
+      "target": "Vega-Terra",
+      "severity": 1,
+      "recovery_time": 114
+    },
+    {
+      "id": "Medical emergency",
+      "kind": "emergency_medicine",
+      "time": 43,
+      "target": "Rapid response",
+      "severity": 1,
+      "mission": {
+        "id": "Rapid response",
+        "origin": "Terra",
+        "destination": "Orion",
+        "cargo_type": "medicine",
+        "cargo_amount": 40,
+        "deadline": 72,
+        "priority": 9,
+        "importance": 2,
+        "release_time": 43,
+        "required_capabilities": [
+          "sterile"
+        ]
+      }
+    },
+    {
+      "id": "Pump failure",
+      "kind": "production_decrease",
+      "time": 50,
+      "target": "Helios",
+      "severity": 0.6,
+      "resource": "water"
+    },
+    {
+      "id": "Port closure",
+      "kind": "resource_unavailable",
+      "time": 68,
+      "target": "Kestrel",
+      "severity": 1,
+      "resource": "fuel",
+      "recovery_time": 86
+    },
+    {
+      "id": "Engine fault",
+      "kind": "mechanical_failure",
+      "time": 97,
+      "target": "Peregrine",
+      "severity": 1,
+      "recovery_time": 109
+    },
+    {
+      "id": "Gates unstable",
+      "kind": "route_danger_increase",
+      "time": 124,
+      "target": "Terra-Orion",
+      "severity": 0.35
+    },
+    {
+      "id": "Wormhole collapse",
+      "kind": "wormhole_collapse",
+      "time": 138,
+      "target": "Terra-Orion",
+      "severity": 1
+    }
+  ],
+  "route_count": 17
+}

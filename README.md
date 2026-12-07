@@ -1,6 +1,6 @@
 # Chronos Nexus
 
-**Design of Algorithms · Python 3.11+ · Version 0.3.1**
+**Design and Analysis of Algorithms · Python 3.11+ · Version 0.4.0**
 
 A colony needs food. Where should it come from, which ship can deliver it in time, and what happens if its route closes? Chronos Nexus makes these decisions using the information available at each simulation event. Its central design choice is to break one difficult optimization problem into smaller ones. Flow proposes a transfer, scheduling tests whether a ship can execute it, and a project-specific hybrid can revise both decisions when they conflict with construction.
 
@@ -8,7 +8,15 @@ A colony needs food. Where should it come from, which ship can deliver it in tim
 
 ## Run a presentation demo
 
-Open the project folder in PyCharm and enter these commands in its **Terminal**. Python and the standard library are sufficient. The example gives the ship 60 minutes to deliver 50 units of food from Earth to a colony.
+Open the project folder in PyCharm and run this in its **Terminal**. Python and the standard library are sufficient.
+
+```sh
+python -m chronos_nexus replay examples/orbital.json datasets/Chronos-Nexus.html --open
+```
+
+Press **Play** and select **Nyx** to see the energy forecast. Click the **00:28** diamond to pause when the direct Vega–Terra route closes. The event log shows why *Ice relay* switches to the yellow path through Selene. At **01:37**, Peregrine stops mid-flight and resumes at **01:49**.
+
+The HTML file works offline. Inventories, decisions and scores update at event boundaries. Only ship motion is interpolated. **Run report** shows all 19 statistics for the entire recording, including reasons for unavailable values. Use `replay` for small examples and `simulate` for benchmarks because recording adds overhead. To show one delivery in detail, run the 60-minute example below.
 
 ```sh
 python -m chronos_nexus route examples/minimal.json supply ship --algorithm astar
@@ -289,7 +297,7 @@ python -m unittest discover -v
 python -m compileall -q chronos_nexus benchmarks tests
 ```
 
-For offline installation, use `python -m pip install --no-index --no-deps benchmarks/scale-followup/artifacts/chronos_nexus-0.3.1-py3-none-any.whl`. Both the [wheel and source distribution](benchmarks/scale-followup/artifacts) are available. Run the simulator directly from the checkout using `python -m chronos_nexus`, or use `chronos-nexus` after installation.
+Run the current version directly from the checkout with `python -m chronos_nexus`, or use `chronos-nexus` after installation. The [archived 0.3.1 packages](benchmarks/scale-followup/artifacts) reproduce the scale study and predate the replay command. To install that historical build offline, use `python -m pip install --no-index --no-deps benchmarks/scale-followup/artifacts/chronos_nexus-0.3.1-py3-none-any.whl`.
 
 To repeat the current six scale attempts, generate missing datasets with the original seeds. Each generator destination and the final results directory must be new. Existing matching input bundles can be reused. The harness checks the input hashes before each launch.
 
